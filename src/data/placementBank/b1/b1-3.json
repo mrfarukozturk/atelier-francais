@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "B1.3-MC-001",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Je pense que cette réforme ___ une véritable amélioration pour les transports.",
+    "options": ["est", "soit", "serait", "fût"],
+    "correctIndex": 0,
+    "explanation": "Olumlu biçimde kullanılan 'penser que' görüş fiili kesinlik eğilimi taşıdığından indicatif présent (est) ile devam eder."
+  },
+  {
+    "id": "B1.3-MC-002",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Je ne pense pas que Julien ___ prêt à présenter son mémoire demain matin.",
+    "options": ["est", "soit", "sera", "était"],
+    "correctIndex": 1,
+    "explanation": "Olumsuz biçimdeki 'ne pas penser que' kalıbı şüphe ve belirsizlik bildirdiği için subjonctif présent (soit) gerektirir."
+  },
+  {
+    "id": "B1.3-MC-003",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Croyez-vous que cette entreprise ___ résoudre la crise en quelques mois ?",
+    "options": ["peut", "pourra", "puisse", "pouvait"],
+    "correctIndex": 2,
+    "explanation": "Devrik soru biçimindeki 'croyez-vous que' olasılık ve tereddüt taşıdığından subjonctif présent (puisse) alır."
+  },
+  {
+    "id": "B1.3-MC-004",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "J'espère sincèrement qu'il ___ beau pendant votre séjour à Marseille.",
+    "options": ["fasse", "ferait", "ait fait", "fera"],
+    "correctIndex": 3,
+    "explanation": "'Espérer que' olumlu biçimde subjonctif yerine daima indicatif (burada futur simple: fera) ile kullanılır."
+  },
+  {
+    "id": "B1.3-MC-005",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il est certain que nos collègues ___ tout leur possible pour livrer le projet vendredi.",
+    "options": ["feront", "fassent", "faisaient", "aient fait"],
+    "correctIndex": 0,
+    "explanation": "Kesinlik bildiren 'il est certain que' yapısı indicatif (feront) ister; subjonctif yalnızca olumsuz veya soru biçiminde gelir."
+  },
+  {
+    "id": "B1.3-MC-006",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il se peut que nous ___ obligés de reporter la conférence à la semaine prochaine.",
+    "options": ["sommes", "soyons", "serons", "étions"],
+    "correctIndex": 1,
+    "explanation": "Olasılık bildiren 'il se peut que' kalıbı her zaman subjonctif présent (soyons) ile kullanılır."
+  },
+  {
+    "id": "B1.3-MC-007",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Dès que j'___ relu tout le contrat, je vous l'enverrai par courriel.",
+    "options": ["ai", "avais", "aurai", "aurais"],
+    "correctIndex": 2,
+    "explanation": "Gelecekteki bir eylemden (enverrai) önce tamamlanacak eylem için 'dès que' sonrası futur antérieur (aurai relu) kullanılır."
+  },
+  {
+    "id": "B1.3-MC-008",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Quand les randonneurs ___ au sommet, ils admireront la vallée.",
+    "options": ["sont arrivés", "arrivaient", "arriveront", "seront arrivés"],
+    "correctIndex": 3,
+    "explanation": "'Arriver' fiili être ile çekildiğinden, zirveye varma eyleminin önceliğini belirtmek için futur antérieur (seront arrivés) seçilir."
+  },
+  {
+    "id": "B1.3-MC-009",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "D'ici la fin du mois, les ouvriers ___ la rénovation de la façade.",
+    "options": ["auront terminé", "ont terminé", "terminaient", "auraient terminé"],
+    "correctIndex": 0,
+    "explanation": "Gelecekte belirli bir sınıra kadar ('d'ici la fin du mois') tamamlanmış olacak işler futur antérieur (auront terminé) ile anlatılır."
+  },
+  {
+    "id": "B1.3-MC-010",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Luc n'est pas encore là ; il ___ oublié notre rendez-vous de quatorze heures.",
+    "options": ["a dû", "aura", "serait", "ait"],
+    "correctIndex": 1,
+    "explanation": "Futur antérieur (aura oublié), geçmişte gerçekleşmiş olası bir duruma dair tahmin yürütmek için de kullanılır."
+  },
+  {
+    "id": "B1.3-MC-011",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu ___ dû me prévenir avant d'annuler la réservation du restaurant !",
+    "options": ["as", "avais", "aurais", "serais"],
+    "correctIndex": 2,
+    "explanation": "Geçmişe yönelik sitem ve uyarı ifade etmek için 'devoir' fiili conditionnel passé (aurais dû) biçiminde kullanılır."
+  },
+  {
+    "id": "B1.3-MC-012",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "J'___ beaucoup aimé visiter le musée d'Orsay avec vous, mais j'étais malade.",
+    "options": ["ai", "avais", "aurai", "aurais"],
+    "correctIndex": 3,
+    "explanation": "Geçmişte gerçekleşemeyen bir isteği ve pişmanlığı dile getirmek için conditionnel passé (aurais aimé) kullanılır."
+  },
+  {
+    "id": "B1.3-MC-013",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Sans les conseils précieux de ma sœur, je n'___ jamais réussi cet entretien.",
+    "options": ["aurais", "aurai", "ai", "avais"],
+    "correctIndex": 0,
+    "explanation": "Geçmişte gerçekleşmemiş bir koşulun ('sans...') varsayımsal sonucu conditionnel passé (n'aurais jamais réussi) ile kurulur."
+  },
+  {
+    "id": "B1.3-MC-014",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ils ___ arrivés à l'heure s'ils avaient pris le train précédent.",
+    "options": ["auraient", "seraient", "sont", "étaient"],
+    "correctIndex": 1,
+    "explanation": "'Arriver' fiili être yardımcı fiili aldığı için conditionnel passé çekiminde 'seraient arrivés' olur."
+  },
+  {
+    "id": "B1.3-MC-015",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La salle de conférence ___ se déroulera le séminaire est équipée d'un vidéoprojecteur.",
+    "options": ["dans lequel", "auquel", "dans laquelle", "duquel"],
+    "correctIndex": 2,
+    "explanation": "'La salle' dişil tekil olduğu için 'dans' edatından sonra bileşik ilgi zamiri 'dans laquelle' getirilir."
+  },
+  {
+    "id": "B1.3-MC-016",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le concours international ___ Camille participe aura lieu au mois de mai.",
+    "options": ["duquel", "dans lequel", "à laquelle", "auquel"],
+    "correctIndex": 3,
+    "explanation": "'Participer à' fiili 'à' edatı alır; 'le concours' eril tekil olduğundan 'à + lequel' kaynaşarak 'auquel' olur."
+  },
+  {
+    "id": "B1.3-MC-017",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les raisons ___ il a démissionné restent encore assez floues.",
+    "options": ["pour lesquelles", "pour lesquels", "auxquelles", "desquelles"],
+    "correctIndex": 0,
+    "explanation": "'Les raisons' dişil çoğul isimdir; 'pour' edatıyla birlikte bileşik ilgi zamiri 'pour lesquelles' kullanılır."
+  },
+  {
+    "id": "B1.3-MC-018",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le jardin public en face ___ j'ai loué un studio est très fleuri au printemps.",
+    "options": ["de lequel", "duquel", "auquel", "de laquelle"],
+    "correctIndex": 1,
+    "explanation": "'En face de' yer edatı eril tekil 'le jardin' ile birleşince 'de + lequel' kaynaşarak 'duquel' biçimini alır."
+  },
+  {
+    "id": "B1.3-MC-019",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ce ___ j'ai vraiment besoin en ce moment, c'est d'une semaine de repos.",
+    "options": ["qui", "que", "dont", "où"],
+    "correctIndex": 2,
+    "explanation": "'Avoir besoin de' yapısı 'de' edatı gerektirdiğinden nötr ilgi kalıbı 'ce dont' kullanılır."
+  },
+  {
+    "id": "B1.3-MC-020",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ qui m'inquiète le plus dans ce rapport, ce sont les chiffres du dernier trimestre.",
+    "options": ["C'est", "Celui", "Ceux", "Ce"],
+    "correctIndex": 3,
+    "explanation": "Soyut veya belirsiz bir durumu özne olarak vurgulamak için 'ce qui + fiil' yapısı kurulur."
+  },
+  {
+    "id": "B1.3-MC-021",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ mes voisins qui ont arrosé nos plantes pendant notre voyage en Grèce.",
+    "options": ["Ce sont", "C'est", "Ils sont", "Ce font"],
+    "correctIndex": 0,
+    "explanation": "Vurgulama (mise en relief) yapısında 3. çoğul isim (mes voisins) öne çıkarılırken ölçünlü dilde 'ce sont ... qui' kullanılır."
+  },
+  {
+    "id": "B1.3-MC-022",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Nous devions dîner ensemble à vingt heures, mais il m'a ___ : il n'est jamais venu.",
+    "options": [
+      "donné un coup de main",
+      "posé un lapin",
+      "fait la grasse matinée",
+      "coûté les yeux de la tête"
+    ],
+    "correctIndex": 1,
+    "explanation": "Haber vermeden randevuya gelmemek veya birini ekmek anlamındaki deyim 'poser un lapin à quelqu'un'dür."
+  },
+  {
+    "id": "B1.3-MC-023",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Juste avant de monter sur scène pour son premier discours, Clara avait vraiment ___.",
+    "options": [
+      "mis les pieds dans le plat",
+      "tombé dans les pommes",
+      "le trac",
+      "un coup de foudre"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sahneye çıkmadan veya topluluk önünde konuşmadan önce hissedilen heyecan ve korku 'avoir le trac' deyimiyle anlatılır."
+  },
+  {
+    "id": "B1.3-MC-024",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Cette voiture électrique est très silencieuse ; ___, son autonomie reste encore limitée sur autoroute.",
+    "options": ["par conséquent", "en effet", "de plus", "en revanche"],
+    "correctIndex": 3,
+    "explanation": "Olumlu bir özelliğin ardından zıt veya sınırlayıcı bir yönü dengeli biçimde sunmak için 'en revanche' (buna karşılık) kullanılır."
+  },
+  {
+    "id": "B1.3-MC-025",
+    "subLevel": "B1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Je comprends votre point de vue ; ___, je ne suis pas convaincu que cette solution fonctionne à long terme.",
+    "options": ["toutefois", "c'est pourquoi", "grâce à cela", "d'ailleurs"],
+    "correctIndex": 0,
+    "explanation": "Bir görüşü kısmen kabul edip nazikçe karşıt argümana geçmek için 'toutefois' (ancak/bununla birlikte) bağlacı seçilir."
+  },
+  {
+    "id": "B1.3-FB-001",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je suis convaincu que ce candidat ___ (être – indicatif présent) parfaitement qualifié pour le poste.",
+    "acceptedAnswers": ["est"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumlu biçimde kesinlik bildiren 'être convaincu que' kalıbı indicatif présent (est) gerektirir."
+  },
+  {
+    "id": "B1.3-FB-002",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je ne crois pas que cette méthode ___ (être – subjonctif présent) adaptée à notre public.",
+    "acceptedAnswers": ["soit"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumsuz 'ne pas croire que' görüş fiili şüphe belirttiğinden subjonctif présent (soit) alır."
+  },
+  {
+    "id": "B1.3-FB-003",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "J'espère que tu ___ (réussir – futur simple) brillamment ton concours d'entrée.",
+    "acceptedAnswers": ["réussiras"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Espérer que' olumlu kullanımda gelecek zamana dair umut bildirirken futur simple (réussiras) alır."
+  },
+  {
+    "id": "B1.3-FB-004",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Penses-tu que nos amis ___ (pouvoir – subjonctif présent) nous rejoindre avant minuit ?",
+    "acceptedAnswers": ["puissent"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Devrik soru 'penses-tu que' belirsizlik ifade ettiği için 'pouvoir' fiili subjonctif présent çoğul çekimiyle 'puissent' olur."
+  },
+  {
+    "id": "B1.3-FB-005",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il est évident que vous ___ (avoir – indicatif présent) besoin d'un peu plus d'informations.",
+    "acceptedAnswers": ["avez"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Açıklık ve kesinlik bildiren 'il est évident que' yapısı indicatif présent (avez) ile devam eder."
+  },
+  {
+    "id": "B1.3-FB-006",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Quand tu ___ (terminer – futur antérieur) ton rapport, envoie-le à la direction.",
+    "acceptedAnswers": ["auras terminé"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Gelecekteki emirden önce bitmiş olması gereken eylem için futur antérieur (auras terminé) kullanılır."
+  },
+  {
+    "id": "B1.3-FB-007",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Aussitôt qu'elles ___ (partir – futur antérieur), nous rangerons la salle de réunion.",
+    "acceptedAnswers": ["seront parties"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Partir' fiili être yardımcı fiiliyle çekilir ve dişil çoğul 'elles' öznesine göre 'seront parties' olur."
+  },
+  {
+    "id": "B1.3-FB-008",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "D'ici demain soir, j'___ (lire – futur antérieur) tous les articles du dossier.",
+    "acceptedAnswers": ["aurai lu"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Lire' fiilinin 1. tekil şahıs futur antérieur çekimi 'aurai lu' şeklindedir."
+  },
+  {
+    "id": "B1.3-FB-009",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "J'___ (devoir – conditionnel passé) vérifier l'horaire du train avant de partir.",
+    "acceptedAnswers": ["aurais dû"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişe dair pişmanlık bildiren 'devoir' fiilinin ortacı inceltme işaretiyle 'dû' yazılır (aurais dû)."
+  },
+  {
+    "id": "B1.3-FB-010",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Vous ___ (pouvoir – conditionnel passé) nous prévenir plus tôt que la route était fermée !",
+    "acceptedAnswers": ["auriez pu"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişe dönük sitem bildiren 'pouvoir' conditionnel passé çekiminde 'auriez pu' olur."
+  },
+  {
+    "id": "B1.3-FB-011",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Claire ___ (venir – conditionnel passé) volontiers à notre soirée, mais elle avait de la fièvre.",
+    "acceptedAnswers": ["serait venue"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Venir' fiili être ile çekildiği için conditionnel passé'da dişil özneye göre 'serait venue' olur."
+  },
+  {
+    "id": "B1.3-FB-012",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La chaise sur ___ (bileşik ilgi zamiri: dişil tekil) tu es assis est un peu fragile.",
+    "acceptedAnswers": ["laquelle"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'La chaise' dişil tekil olduğundan 'sur' edatının ardından 'laquelle' bileşik ilgi zamiri gelir."
+  },
+  {
+    "id": "B1.3-FB-013",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le projet ___ (à + bileşik ilgi zamiri: eril tekil, tek sözcük) je pense depuis des mois va enfin démarrer.",
+    "acceptedAnswers": ["auquel"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Penser à' fiilinin gerektirdiği 'à' edatı eril tekil 'lequel' ile birleşerek 'auquel' olur."
+  },
+  {
+    "id": "B1.3-FB-014",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La gare près ___ (de + bileşik ilgi zamiri: dişil tekil) il habite vient d'être entièrement rénovée.",
+    "acceptedAnswers": ["de laquelle"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Près de' edatından sonra dişil tekil isim (la gare) için 'de laquelle' biçimi kaynaşmadan kullanılır."
+  },
+  {
+    "id": "B1.3-FB-015",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les outils avec ___ (bileşik ilgi zamiri: eril çoğul) les artisans travaillent sont très anciens.",
+    "acceptedAnswers": ["lesquels"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Les outils' eril çoğul isim olduğundan 'avec' edatı sonrasında 'lesquels' seçilir."
+  },
+  {
+    "id": "B1.3-FB-016",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (nötr ilgi yapısı: özne — beni şaşırtan şey) m'étonne le plus, c'est sa patience incroyable.",
+    "acceptedAnswers": ["Ce qui"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Yan cümlenin öznesi konumundaki 'şey' anlamı 'ce qui' ile verilir."
+  },
+  {
+    "id": "B1.3-FB-017",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Fais exactement ___ (nötr ilgi yapısı: dolaysız nesne — sana anlattığım şey) je t'ai expliqué hier.",
+    "acceptedAnswers": ["ce que"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Yan cümlenin dolaysız nesnesi görevindeki 'şey' için 'ce que' kullanılır."
+  },
+  {
+    "id": "B1.3-FB-018",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Dis-moi franchement ___ (nötr ilgi yapısı: 'de' alan nesne — hayal ettiğin şey) tu rêves pour ton avenir.",
+    "acceptedAnswers": ["ce dont"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Rêver de' fiili 'de' edatı aldığı için nötr ilgi zamiri olarak 'ce dont' getirilir."
+  },
+  {
+    "id": "B1.3-FB-019",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (vurgulu giriş: çoğul özne için iki kelime) mes parents qui m'ont encouragé à poursuivre mes études.",
+    "acceptedAnswers": ["Ce sont"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Vurgulama yapısında çoğul bir özneyi (mes parents) öne çıkarırken 'Ce sont ... qui' kalıbı kullanılır."
+  },
+  {
+    "id": "B1.3-FB-020",
+    "subLevel": "B1.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "D'un côté le télétravail offre plus de souplesse ; ___ (buna karşılık — 2 kelime), il réduit parfois les échanges humains.",
+    "acceptedAnswers": ["en revanche", "par contre"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "İki yönlü bir tartışmada karşıtlık ve denge kurmak için 'en revanche' veya 'par contre' bağlacı kullanılır."
+  },
+  {
+    "id": "B1.3-WO-001",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Bu önerinin kabul edilebilir olduğunu düşünmüyorum.)",
+    "tokens": ["acceptable", "pense", "Je", "proposition", "ne", "soit", "pas", "cette", "que", "."],
+    "correctOrder": ["Je", "ne", "pense", "pas", "que", "cette", "proposition", "soit", "acceptable", "."],
+    "explanation": "Olumsuz 'Je ne pense pas que' görüş yapısı subjonctif fiil (soit) ile devam eder."
+  },
+  {
+    "id": "B1.3-WO-002",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir soru cümlesi oluşturun. (Anlam: Yarınki toplantıya yetişebileceğine inanıyor musun?)",
+    "tokens": ["demain", "puisses", "Crois-tu", "à", "réunion", "arriver", "la", "que", "tu", "?"],
+    "correctOrder": ["Crois-tu", "que", "tu", "puisses", "arriver", "à", "la", "réunion", "demain", "?"],
+    "explanation": "Devrik soru 'Crois-tu que' ardından özne (tu) ve subjonctif présent (puisses) gelir."
+  },
+  {
+    "id": "B1.3-WO-003",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Umarım yeni işinde çok mutlu olursun.)",
+    "tokens": ["travail", "J'espère", "dans", "seras", "que", "nouveau", "heureux", "ton", "tu", "."],
+    "correctOrder": ["J'espère", "que", "tu", "seras", "heureux", "dans", "ton", "nouveau", "travail", "."],
+    "explanation": "Olumlu 'J'espère que' ardından subjonctif yerine futur simple (seras) gelir."
+  },
+  {
+    "id": "B1.3-WO-004",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Mektubu bitirdiğimde hemen postaya vereceğim.)",
+    "tokens": ["posterai", "Quand", "fini", "la", "lettre,", "je", "j'aurai", "la", "."],
+    "correctOrder": ["Quand", "j'aurai", "fini", "la", "lettre,", "je", "la", "posterai", "."],
+    "explanation": "'Quand + futur antérieur' (aurai fini) tamamlandıktan sonra ana cümle futur simple (posterai) ile gelir."
+  },
+  {
+    "id": "B1.3-WO-005",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Ay sonuna kadar tüm sınavlarımızı geçmiş olacağız.)",
+    "tokens": ["mois,", "aurons", "D'ici", "nos", "la", "passé", "tous", "fin", "du", "nous", "examens", "."],
+    "correctOrder": ["D'ici", "la", "fin", "du", "mois,", "nous", "aurons", "passé", "tous", "nos", "examens", "."],
+    "explanation": "'D'ici la fin du mois,' zaman belirtecinden sonra gelecekte tamamlanmış eylem için futur antérieur (aurons passé) kullanılır."
+  },
+  {
+    "id": "B1.3-WO-006",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak pişmanlık bildiren bir cümle oluşturun. (Anlam: Bileti daha erken ayırtmalıydım.)",
+    "tokens": ["tôt", "dû", "J'aurais", "plus", "billet", "réserver", "mon", "."],
+    "correctOrder": ["J'aurais", "dû", "réserver", "mon", "billet", "plus", "tôt", "."],
+    "explanation": "Geçmişe yönelik pişmanlık 'conditionnel passé de devoir + mastar' (J'aurais dû réserver) kalıbıyla kurulur."
+  },
+  {
+    "id": "B1.3-WO-007",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak sitem bildiren bir cümle oluşturun. (Anlam: Bize gerçeği çoktan söyleyebilirdin!)",
+    "tokens": ["vérité", "aurais", "Tu", "la", "dire", "nous", "pu", "!"],
+    "correctOrder": ["Tu", "aurais", "pu", "nous", "dire", "la", "vérité", "!"],
+    "explanation": "'Tu aurais pu' ardından dolaylı nesne zamiri 'nous' mastar (dire) önüne yerleşir."
+  },
+  {
+    "id": "B1.3-WO-008",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Sen olmasaydın bu sorunu asla çözemezdim.)",
+    "tokens": ["problème", "résolu", "Sans", "jamais", "n'aurais", "ce", "toi,", "je", "."],
+    "correctOrder": ["Sans", "toi,", "je", "n'aurais", "jamais", "résolu", "ce", "problème", "."],
+    "explanation": "'Sans toi,' koşulunun ardından olumsuz conditionnel passé'da 'jamais' yardımcı fiille ortaç arasına girer."
+  },
+  {
+    "id": "B1.3-WO-009",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak bileşik ilgi zamirli bir cümle oluşturun. (Anlam: Üzerinde çalıştığımız proje gelecek ay başlayacak.)",
+    "tokens": ["prochain", "travaillons", "Le", "commencera", "le", "sur", "lequel", "nous", "mois", "projet", "."],
+    "correctOrder": ["Le", "projet", "sur", "lequel", "nous", "travaillons", "commencera", "le", "mois", "prochain", "."],
+    "explanation": "'Travailler sur' fiili nedeniyle eril tekil 'le projet' sonrası 'sur lequel' bileşik ilgi zamiri getirilir."
+  },
+  {
+    "id": "B1.3-WO-010",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak bileşik ilgi zamirli bir cümle oluşturun. (Anlam: Katıldığım konferans oldukça öğreticiydi.)",
+    "tokens": ["instructive", "assisté", "La", "à", "conférence", "très", "laquelle", "j'ai", "était", "."],
+    "correctOrder": ["La", "conférence", "à", "laquelle", "j'ai", "assisté", "était", "très", "instructive", "."],
+    "explanation": "'Assister à' yapısında dişil tekil isim (la conférence) sonrasında 'à laquelle' kullanılır."
+  },
+  {
+    "id": "B1.3-WO-011",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak bileşik ilgi zamirli bir cümle oluşturun. (Anlam: Yanıtladığım sorular kolay değildi.)",
+    "tokens": ["faciles", "répondu", "Les", "auxquelles", "n'étaient", "questions", "pas", "j'ai", "."],
+    "correctOrder": ["Les", "questions", "auxquelles", "j'ai", "répondu", "n'étaient", "pas", "faciles", "."],
+    "explanation": "'Répondre à' fiili ve dişil çoğul 'les questions' isim öbeği birlikte 'auxquelles' ilgi zamirini oluşturur."
+  },
+  {
+    "id": "B1.3-WO-012",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak vurgulu (mise en relief) bir cümle oluşturun. (Anlam: Bu fikri bulan kişi Clara'dır.)",
+    "tokens": ["idée", "qui", "C'est", "eu", "Clara", "a", "cette", "."],
+    "correctOrder": ["C'est", "Clara", "qui", "a", "eu", "cette", "idée", "."],
+    "explanation": "Özne vurgusunda 'C'est + isim + qui + fiil' dizilimi kullanılır."
+  },
+  {
+    "id": "B1.3-WO-013",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak vurgulu (mise en relief) bir cümle oluşturun. (Anlam: Birbirimizle tanıştığımız yer Marsilya'dır.)",
+    "tokens": ["rencontrés", "à", "C'est", "nous", "Marseille", "sommes", "nous", "que", "."],
+    "correctOrder": ["C'est", "à", "Marseille", "que", "nous", "nous", "sommes", "rencontrés", "."],
+    "explanation": "Yer vurgusunda 'C'est à Marseille que' ardından dönüşlü geçmiş zaman (nous nous sommes rencontrés) gelir."
+  },
+  {
+    "id": "B1.3-WO-014",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Beni en çok mutlu eden şey senin dürüstlüğün.)",
+    "tokens": ["honnêteté", "plaît", "Ce", "plus,", "ton", "me", "le", "c'est", "qui", "."],
+    "correctOrder": ["Ce", "qui", "me", "plaît", "le", "plus,", "c'est", "ton", "honnêteté", "."],
+    "explanation": "'Ce qui' özne vurgusu kurar ve ikinci bölüm 'c'est + isim' ile tamamlanır."
+  },
+  {
+    "id": "B1.3-WO-015",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: En çok korktuğum şey treni kaçırmak.)",
+    "tokens": ["train", "dont", "Ce", "le", "plus", "peur,", "de", "c'est", "j'ai", "le", "rater", "."],
+    "correctOrder": ["Ce", "dont", "j'ai", "le", "plus", "peur,", "c'est", "de", "rater", "le", "train", "."],
+    "explanation": "'Avoir peur de' yapısı 'de' edatı aldığı için nötr ilgi kalıbı 'ce dont' ile kurulur."
+  },
+  {
+    "id": "B1.3-WO-016",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Bize söylediğin şey hiç mantıklı değil.)",
+    "tokens": ["sens", "que", "Ce", "aucun", "n'a", "dis", "tu", "nous", "."],
+    "correctOrder": ["Ce", "que", "tu", "nous", "dis", "n'a", "aucun", "sens", "."],
+    "explanation": "Dolaysız nesne konumunda 'Ce que tu nous dis' öbeği temel cümlenin öznesini oluşturur."
+  },
+  {
+    "id": "B1.3-WO-017",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Bu durumdan gerçekten bıktım!)",
+    "tokens": ["situation", "ai", "J'en", "vraiment", "de", "cette", "marre", "!"],
+    "correctOrder": ["J'en", "ai", "vraiment", "marre", "de", "cette", "situation", "!"],
+    "explanation": "'En avoir marre de' bıkkınlık deyiminde zarf (vraiment) fiille 'marre' arasına yerleşir."
+  },
+  {
+    "id": "B1.3-WO-018",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Bence bu kararı daha uzun süre ertelememeliyiz.)",
+    "tokens": ["décision", "avis,", "À", "devrions", "cette", "reporter", "mon", "nous", "ne", "pas", "."],
+    "correctOrder": ["À", "mon", "avis,", "nous", "ne", "devrions", "pas", "reporter", "cette", "décision", "."],
+    "explanation": "Görüş bildiren 'À mon avis,' başa konduktan sonra olumsuz conditionnel (ne devrions pas) sırası izlenir."
+  },
+  {
+    "id": "B1.3-WO-019",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Bir yandan merkezde yaşamak pratik, öte yandan kiralar çok yüksek.)",
+    "tokens": ["élevés", "part,", "D'une", "pratique,", "d'autre", "centre", "très", "part", "vivre", "au", "est", "les", "loyers", "sont", "."],
+    "correctOrder": ["D'une", "part,", "vivre", "au", "centre", "est", "pratique,", "d'autre", "part", "les", "loyers", "sont", "très", "élevés", "."],
+    "explanation": "'D'une part ... d'autre part' tartışma kalıbı iki karşıt yönü dengeli bir sözdizimiyle bağlar."
+  },
+  {
+    "id": "B1.3-WO-020",
+    "subLevel": "B1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Toplantıda yine yanlışlıkla pot kırdım.)",
+    "tokens": ["plat", "les", "J'ai", "le", "encore", "dans", "mis", "pieds", "."],
+    "correctOrder": ["J'ai", "encore", "mis", "les", "pieds", "dans", "le", "plat", "."],
+    "explanation": "'Mettre les pieds dans le plat' (pot kırmak) deyimi passé composé yapısında 'J'ai encore mis les pieds dans le plat' biçiminde kurulur."
+  },
+  {
+    "id": "B1.3-MT-001",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Görüş ve olasılık ifadelerini gerektirdikleri kiple uyumlu devamlarla eşleştirin.",
+    "pairs": [
+      { "left": "Je pense qu'il", "right": "a entièrement raison." },
+      { "left": "Je ne pense pas qu'il", "right": "soit prêt à négocier." },
+      { "left": "J'espère qu'il", "right": "fera beau samedi." },
+      { "left": "Il est possible qu'il", "right": "vienne un peu plus tard." }
+    ],
+    "explanation": "Olumlu 'penser que' ve 'espérer que' indicatif alırken, olumsuz görüş ve olasılık ifadeleri subjonctif gerektirir."
+  },
+  {
+    "id": "B1.3-MT-002",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bileşik ilgi zamirlerini uyumlu isim ve fiil yapılarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Le séminaire auquel", "right": "j'ai participé hier" },
+      { "left": "La table sur laquelle", "right": "j'ai posé les dossiers" },
+      { "left": "L'immeuble en face duquel", "right": "se trouve la pharmacie" },
+      { "left": "Les collègues avec lesquels", "right": "je déjeune souvent" }
+    ],
+    "explanation": "Bileşik ilgi zamirleri hem niteledikleri ismin cinsiyet/sayısına hem de fiilin veya yer öbeğinin gerektirdiği edata uyar."
+  },
+  {
+    "id": "B1.3-MT-003",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "'Ce qui / ce que / ce dont / c'est...qui' cümle başlangıçlarını uygun devamlarla eşleştirin.",
+    "pairs": [
+      { "left": "Ce qui m'agace,", "right": "c'est son manque de ponctualité." },
+      { "left": "Ce que je souhaite,", "right": "c'est changer de quartier." },
+      { "left": "Ce dont je me souviens,", "right": "c'est de notre premier voyage." },
+      { "left": "Ce sont mes amis", "right": "qui ont organisé cette surprise." }
+    ],
+    "explanation": "'Ce qui' özneyi, 'ce que' nesneyi, 'ce dont' 'de' alan tümleci, 'ce sont...qui' ise çoğul özneyi vurgular."
+  },
+  {
+    "id": "B1.3-MT-004",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Fransızca deyimleri anlam karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "poser un lapin à quelqu'un", "right": "ne pas venir à un rendez-vous" },
+      { "left": "coûter les yeux de la tête", "right": "être extrêmement cher" },
+      { "left": "tomber dans les pommes", "right": "perdre connaissance, s'évanouir" },
+      { "left": "mettre les pieds dans le plat", "right": "faire une gaffe embarrassante" }
+    ],
+    "explanation": "Bu deyimler B1-B2 düzeyindeki günlük Fransızca konuşma dilinde çok sık kullanılır."
+  },
+  {
+    "id": "B1.3-MT-005",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tartışma ve fikir belirtme ifadelerini işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Je partage tout à fait votre avis.", "right": "Exprimer un accord total" },
+      { "left": "En revanche, il faut noter un inconvénient.", "right": "Introduire un point opposé" },
+      { "left": "Je comprends, mais je ne suis pas sûr que ce soit juste.", "right": "Exprimer un désaccord poli" },
+      { "left": "Pour conclure, cette réforme semble positive.", "right": "Résumer et clore son propos" }
+    ],
+    "explanation": "Tartışma ortamında onay, karşıtlık, nazik itiraz ve sonuç ifadeleri düzenli söylem kurmayı sağlar."
+  },
+  {
+    "id": "B1.3-MT-006",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Conditionnel passé cümlelerini taşıdıkları anlamsal işleve göre eşleştirin.",
+    "pairs": [
+      { "left": "J'aurais aimé vivre à Paris en 1920.", "right": "Un souhait irréalisé dans le passé" },
+      { "left": "Tu aurais pu me prévenir avant !", "right": "Un reproche" },
+      { "left": "J'aurais dû écouter tes conseils.", "right": "Un regret personnel" },
+      { "left": "Sans la pluie, nous serions sortis.", "right": "Une conséquence hypothétique passée" }
+    ],
+    "explanation": "Conditionnel passé bağlama göre gerçekleşmemiş dilek, sitem, pişmanlık veya geçmiş varsayım sonucu bildirir."
+  },
+  {
+    "id": "B1.3-MT-007",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Gelecek zaman önceliği kuran cümleleri uygun zaman uyumlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Dès que tu auras signé le contrat,", "right": "tu recevras les clés." },
+      { "left": "Quand elle sera arrivée à Lyon,", "right": "elle nous enverra un message." },
+      { "left": "Il n'est pas venu ;", "right": "il aura sûrement oublié la date." },
+      { "left": "D'ici vendredi midi,", "right": "nous aurons fini toutes les corrections." }
+    ],
+    "explanation": "Futur antérieur hem gelecekteki başka bir eylemden önce bitmiş işi hem de geçmişe dair tahmini ifade eder."
+  },
+  {
+    "id": "B1.3-MT-008",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Diğer Fransızca deyimleri anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "avoir le trac", "right": "avoir peur avant de parler en public" },
+      { "left": "donner un coup de main", "right": "aider quelqu'un" },
+      { "left": "faire la grasse matinée", "right": "dormir tard le matin" },
+      { "left": "changer d'avis", "right": "modifier son opinion ou sa décision" }
+    ],
+    "explanation": "Günlük konuşmada duygu, yardım, uyku ve karar değişimini anlatan yaygın Fransızca deyimlerdir."
+  },
+  {
+    "id": "B1.3-MT-009",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Fiilleri aldıkları edatlarla ve buna karşılık gelen bileşik ilgi zamiriyle eşleştirin.",
+    "pairs": [
+      { "left": "s'intéresser à (un sujet)", "right": "auquel" },
+      { "left": "assister à (une conférence)", "right": "à laquelle" },
+      { "left": "se trouver près de (un parc)", "right": "duquel" },
+      { "left": "répondre à (des questions)", "right": "auxquelles" }
+    ],
+    "explanation": "Bileşik ilgi zamiri, önceki edatın ('à' veya 'de') ve adın cinsiyet-sayı özelliklerinin birleşiminden doğar."
+  },
+  {
+    "id": "B1.3-MT-010",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tartışma bağlaçlarını söylemdeki görevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "d'une part ... d'autre part", "right": "présenter deux aspects d'un sujet" },
+      { "left": "à vrai dire", "right": "nuancer avec franchise" },
+      { "left": "quant à", "right": "introduire un nouveau point précis" },
+      { "left": "néanmoins", "right": "exprimer une concession forte" }
+    ],
+    "explanation": "Bu bağlaçlar B1 sonundan B2 düzeyine geçişte düzenli ve akıcı argümantasyon kurmaya yardımcı olur."
+  },
+  {
+    "id": "B1.3-MT-011",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Vurgulanan ögeye göre doğru 'mise en relief' cümlelerini eşleştirin.",
+    "pairs": [
+      { "left": "Souligner la personne qui agit", "right": "C'est Nadia qui a rédigé le texte." },
+      { "left": "Souligner l'objet direct", "right": "C'est ce roman que je veux lire." },
+      { "left": "Souligner le lieu", "right": "C'est à Nantes que je travaille." },
+      { "left": "Souligner la cause prépositionnelle", "right": "C'est de ce problème que nous parlons." }
+    ],
+    "explanation": "Yalnızca özne vurgulanırken 'qui', nesne veya edatlı tümleç vurgulanırken ise 'que' kullanılır."
+  },
+  {
+    "id": "B1.3-MT-012",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Tartışma ve fikir metinlerinde geçen sözcükleri eş anlamlılarıyla eşleştirin.",
+    "pairs": [
+      { "left": "un atout", "right": "un avantage" },
+      { "left": "un inconvénient", "right": "un point faible" },
+      { "left": "envisager", "right": "considérer une possibilité" },
+      { "left": "soutenir une idée", "right": "défendre une opinion" }
+    ],
+    "explanation": "Avantaj, dezavantaj ve görüş savunması ifade eden bu sözcükler B1-B2 tartışma dilinin temelidir."
+  },
+  {
+    "id": "B1.3-MT-013",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Diyalogdaki durumları en uygun deyimsel ifadeyle eşleştirin.",
+    "pairs": [
+      { "left": "Ce restaurant est beaucoup trop cher !", "right": "Oui, l'addition coûte les yeux de la tête." },
+      { "left": "J'ai attendu Paul une heure au café.", "right": "Quelle horreur, il t'a posé un lapin !" },
+      { "left": "Tu dois porter ces cartons tout seul ?", "right": "Attends, je vais te donner un coup de main." },
+      { "left": "Pourquoi es-tu si pâle avant l'exposé ?", "right": "Désolé, j'ai vraiment le trac." }
+    ],
+    "explanation": "Bağlama uygun deyim seçimi B1.3 düzeyinde doğal konuşma yetkinliğini gösterir."
+  },
+  {
+    "id": "B1.3-MT-014",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İfadeleri 'indicatif' veya 'subjonctif' alma durumlarına göre sınıflandırın.",
+    "pairs": [
+      { "left": "Il est certain que", "right": "toujours indicatif" },
+      { "left": "Il se peut que", "right": "toujours subjonctif" },
+      { "left": "J'espère que", "right": "indicatif (présent ou futur)" },
+      { "left": "Je ne crois pas que", "right": "subjonctif" }
+    ],
+    "explanation": "Kesinlik ve umut bildiren olumlu ifadeler indicatif alırken olasılık ve olumsuz inanç fiilleri subjonctif gerektirir."
+  },
+  {
+    "id": "B1.3-MT-015",
+    "subLevel": "B1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Kısa cümleleri temsil ettikleri B1.3 dil işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Tu aurais dû me le dire plus tôt.", "right": "Faire un reproche sur le passé" },
+      { "left": "D'ici lundi, j'aurai fini ce projet.", "right": "Fixer une échéance future accomplie" },
+      { "left": "Ce qui compte, c'est la qualité.", "right": "Mettre une idée en relief" },
+      { "left": "Je ne suis pas sûr qu'il ait raison.", "right": "Nuancer son désaccord" }
+    ],
+    "explanation": "Bu yapılar B1.3 seviyesinde geçmiş eleştirisi, gelecek planı, vurgulama ve incelikli tartışma işlevlerini taşır."
+  },
+  {
+    "id": "B1.3-ES-001",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Je ne pense pas",
+      "qu'il a assez de temps",
+      "pour terminer ce dossier",
+      "avant demain soir."
+    ],
+    "errorIndex": 1,
+    "correction": "qu'il ait assez de temps",
+    "explanation": "Olumsuz 'Je ne pense pas que' yapısı subjonctif présent gerektirir; 'a' yerine 'ait' kullanılmalıdır."
+  },
+  {
+    "id": "B1.3-ES-002",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "J'espère",
+      "sincèrement",
+      "qu'il fasse beau",
+      "dimanche prochain."
+    ],
+    "errorIndex": 2,
+    "correction": "qu'il fera beau",
+    "explanation": "'Espérer que' olumlu biçimde subjonctif değil indicatif (futur simple: fera) ile kullanılır."
+  },
+  {
+    "id": "B1.3-ES-003",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "La réunion",
+      "à lequel j'ai assisté",
+      "ce matin a duré",
+      "plus de deux heures."
+    ],
+    "errorIndex": 1,
+    "correction": "à laquelle j'ai assisté",
+    "explanation": "'La réunion' dişil tekil olduğu için 'à' edatından sonra 'à laquelle' bileşik ilgi zamiri gelmelidir."
+  },
+  {
+    "id": "B1.3-ES-004",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Depuis le début",
+      "de la séance,",
+      "c'est de ce problème",
+      "dont nous discutons."
+    ],
+    "errorIndex": 3,
+    "correction": "que nous discutons.",
+    "explanation": "'De' edatı zaten ilk bölümde ('de ce problème') yer aldığı için vurgulama 'dont' ile değil 'que' ile tamamlanmalıdır."
+  },
+  {
+    "id": "B1.3-ES-005",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ce que",
+      "m'intéresse le plus",
+      "dans cet article,",
+      "c'est la conclusion."
+    ],
+    "errorIndex": 0,
+    "correction": "Ce qui",
+    "explanation": "Yan cümlede 'm'intéresse' fiilinin öznesi konumunda olduğu için 'ce que' yerine 'ce qui' kullanılmalıdır."
+  },
+  {
+    "id": "B1.3-ES-006",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ce que j'ai besoin",
+      "pour ce voyage,",
+      "c'est d'un grand",
+      "sac à dos étanche."
+    ],
+    "errorIndex": 0,
+    "correction": "Ce dont j'ai besoin",
+    "explanation": "'Avoir besoin de' fiili 'de' edatı aldığı için nötr ilgi yapısı 'Ce dont j'ai besoin' olmalıdır."
+  },
+  {
+    "id": "B1.3-ES-007",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Nous avons déjeuné",
+      "dans un petit café",
+      "en face",
+      "de lequel se trouve le musée."
+    ],
+    "errorIndex": 3,
+    "correction": "duquel se trouve le musée.",
+    "explanation": "Eril tekil 'le musée' önünde 'de + lequel' ayrı yazılmaz, zorunlu olarak 'duquel' biçiminde kaynaşır."
+  },
+  {
+    "id": "B1.3-ES-008",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Tu as oublié",
+      "ton parapluie ;",
+      "tu aurais dû de vérifier",
+      "la météo ce matin."
+    ],
+    "errorIndex": 2,
+    "correction": "tu aurais dû vérifier",
+    "explanation": "'Devoir' fiili başka bir mastarla doğrudan birleşir; araya 'de' edatı konmaz."
+  },
+  {
+    "id": "B1.3-ES-009",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Nous appellerons un taxi",
+      "dès que nous",
+      "aurons finis",
+      "de préparer nos valises."
+    ],
+    "errorIndex": 2,
+    "correction": "aurons fini",
+    "explanation": "Avoir yardımcı fiiliyle çekilen 'aurons fini' yapısında ortaç özneyle (nous) çoğul uyumu almaz."
+  },
+  {
+    "id": "B1.3-ES-010",
+    "subLevel": "B1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ne t'inquiète pas,",
+      "c'est mes collègues",
+      "qui s'occupent",
+      "de toute l'organisation."
+    ],
+    "errorIndex": 1,
+    "correction": "ce sont mes collègues",
+    "explanation": "Ölçünlü dilde çoğul bir isim (mes collègues) vurgulanırken 'c'est' yerine 'ce sont' kullanılır."
+  },
+  {
+    "id": "B1.3-DR-001",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "A : « Tu penses que Julie acceptera ce poste à Toulouse ? »\nB : « Honnêtement, je ne crois pas qu'elle soit prête à quitter Lyon cette année. En revanche, j'espère qu'elle trouvera une belle opportunité ici. »",
+    "prompt": "B kişisinin Julie hakkındaki düşüncesi nedir?",
+    "options": [
+      "Julie'nin Toulouse'daki teklifi kesinlikle kabul edeceğini düşünmektedir.",
+      "Julie'nin bu yıl Lyon'dan ayrılmaya hazır olduğunu sanmamaktadır ama burada iyi bir fırsat bulmasını ummaktadır.",
+      "Julie'nin Lyon'dan zaten taşındığını belirtmektedir.",
+      "Toulouse'da hiçbir iş fırsatı olmadığını savunmaktadır."
+    ],
+    "correctIndex": 1,
+    "explanation": "B kişisi 'je ne crois pas qu'elle soit prête' ile olumsuz görüşünü, 'j'espère qu'elle trouvera' ile umudunu ifade eder."
+  },
+  {
+    "id": "B1.3-DR-002",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« D'ici la fin de la semaine, la mairie aura installé des bornes pour vélos électriques sur toute l'avenue. Toutefois, certains commerçants regrettent que cette mesure réduise le nombre de places de stationnement. »",
+    "prompt": "Metne göre esnafın şikâyeti nedir?",
+    "options": [
+      "Bisiklet istasyonlarının hafta sonuna kadar yetişmemesi",
+      "Elektrikli bisikletlerin çok gürültülü olması",
+      "Bu istasyonların otomobil park yerlerini azaltması",
+      "Caddedeki dükkânların tamamen kapanacak olması"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Toutefois' bağlacıyla eklenen cümlede esnafın park yeri sayısının azalmasından şikâyet ettiği belirtilmektedir."
+  },
+  {
+    "id": "B1.3-DR-003",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Ami : « J'ai acheté ce vélo sans demander l'avis de personne, et il est tombé en panne dès le premier jour ! »\nVous : « ___ »",
+    "prompt": "Geçmişe dönük nazik bir sitem ve tavsiye içeren en doğal yanıt hangisidir?",
+    "options": [
+      "« Tu aurais dû vérifier les avis en ligne avant de l'acheter ! »",
+      "« J'espère que le vélo coûtera les yeux de la tête hier. »",
+      "« Ce sont le magasin auquel tu t'es posé un lapin. »",
+      "« Dès que tu auras réparé le vélo, tu serais parti. »"
+    ],
+    "correctIndex": 0,
+    "explanation": "İlk seçenek conditionnel passé (tu aurais dû vérifier) ile duruma tam uyan geçmişe yönelik uyarıyı verir."
+  },
+  {
+    "id": "B1.3-DR-004",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "A : « Comment s'est passé ton dîner avec Antoine hier ? »\nB : « Ne m'en parle pas ! Il m'a posé un lapin. J'ai attendu quarante minutes devant le restaurant, puis je suis rentré chez moi. »",
+    "prompt": "Dün akşam B kişisinin başına ne gelmiştir?",
+    "options": [
+      "Antoine ona restoranın önünde sürpriz bir hediye vermiştir.",
+      "Yemek çok pahalı geldiği için hesabı ödeyememişlerdir.",
+      "Restoranda yer bulamadıkları için kırk dakika beklemişlerdir.",
+      "Antoine randevuya hiç gelmediği için B kişisi eve dönmüştür."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Poser un lapin' randevuya gelmemek demektir; B kişisi kırk dakika bekledikten sonra eve döndüğünü söyler."
+  },
+  {
+    "id": "B1.3-DR-005",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Ce qui rend ce projet particulièrement intéressant, c'est la collaboration entre l'université et les artisans locaux. C'est grâce à ce partenariat que l'exposition a pu ouvrir dans les délais. »",
+    "prompt": "Metne göre serginin zamanında açılmasını sağlayan temel unsur nedir?",
+    "options": [
+      "Üniversite öğrencilerinin sergiyi tek başına finanse etmesi",
+      "Üniversite ile yerel zanaatkârlar arasındaki iş birliği",
+      "Serginin açılış tarihinin iki ay ertelenmesi",
+      "Yalnızca uluslararası sanatçıların davet edilmesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Metin 'c'est grâce à ce partenariat que...' vurgusuyla serginin bu ortaklık sayesinde zamanında açıldığını belirtir."
+  },
+  {
+    "id": "B1.3-DR-006",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Collègue : « D'après moi, il faudrait supprimer complètement les réunions du lundi matin. Qu'en penses-tu ? »\nVous : « ___ »",
+    "prompt": "Fikre kısmen katılıp dengeli bir karşı görüş sunan en olgun yanıt hangisidir?",
+    "options": [
+      "« Je comprends ton idée ; toutefois, une courte réunion reste utile pour organiser la semaine. »",
+      "« J'aurais aimé que lundi matin soit tombé dans les pommes. »",
+      "« C'est de cette réunion dont j'ai posé un lapin. »",
+      "« Dès que j'aurai supprimé lundi, il ne pense pas qu'il pleuve. »"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Toutefois' ile dengeli bir karşı argüman sunan ilk seçenek tartışma diline tamamen uygundur."
+  },
+  {
+    "id": "B1.3-DR-007",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Message : « Salut Marc, dès que j'aurai récupéré les clés de l'appartement auprès du propriétaire, je passerai te les montrer. Sans ton aide pour le dossier, je n'aurais jamais obtenu ce logement ! »",
+    "prompt": "Bu mesaja göre aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Mesajı yazan kişi daireyi henüz kiralayamamıştır.",
+      "Marc ev sahibinin ta kendisidir.",
+      "Mesajı yazan kişi, Marc'ın dosya konusundaki yardımı sayesinde daireyi almıştır ve anahtarları alınca ona gösterecektir.",
+      "Anahtarlar geçen hafta Marc'a teslim edilmiştir."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Dès que j'aurai récupéré' henüz anahtarların alınmadığını, 'sans ton aide... je n'aurais jamais obtenu' ise Marc sayesinde dairenin tutulduğunu gösterir."
+  },
+  {
+    "id": "B1.3-DR-008",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« La réforme des horaires scolaires suscite de nombreux débats. D'un côté, les parents apprécient la souplesse offerte le mercredi ; de l'autre, certains enseignants estiment que le rythme hebdomadaire reste trop lourd pour les plus jeunes. »",
+    "prompt": "Parçada sözü edilen tartışmanın iki tarafı nasıl özetlenebilir?",
+    "options": [
+      "Hem veliler hem de öğretmenler reformu tamamen reddetmektedir.",
+      "Veliler çarşamba günkü esneklikten memnunken bazı öğretmenler haftalık temponun küçük öğrenciler için hâlâ ağır olduğunu düşünmektedir.",
+      "Öğretmenler çarşamba günleri daha fazla ders eklenmesini istemektedir.",
+      "Veliler haftalık ders saatlerinin artırılmasını savunmaktadır."
+    ],
+    "correctIndex": 1,
+    "explanation": "'D'un côté ... de l'autre' yapısı velilerin memnuniyetiyle bazı öğretmenlerin eleştirisini karşıtlık içinde sunar."
+  },
+  {
+    "id": "B1.3-DR-009",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "A : « Tu as vu la réaction de Paul quand Léa a mentionné l'ancien directeur devant son successeur ? »\nB : « Oui, la pauvre ! Elle ne savait pas qu'ils étaient en conflit ; elle a vraiment mis les pieds dans le plat. »",
+    "prompt": "Léa neden zor bir duruma düşmüştür?",
+    "options": [
+      "Yeni müdürle kavga etmeyi önceden planladığı için",
+      "Toplantıya yanlışlıkla çok geç katıldığı için",
+      "Aralarındaki anlaşmazlıktan habersiz şekilde yeni müdürün önünde eski müdürden söz ederek pot kırdığı için",
+      "Yemeği müdürün ayakkabısının üzerine döktüğü için"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mettre les pieds dans le plat' deyimi, farkında olmadan hassas bir konuda pot kırmak anlamına gelir."
+  },
+  {
+    "id": "B1.3-DR-010",
+    "subLevel": "B1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Étudiant : « J'ai le trac avant ma soutenance de stage cet après-midi, j'ai peur de perdre mes mots devant le jury. »\nTuteur : « ___ »",
+    "prompt": "Öğrenciyi rahatlatıp destekleyen en doğal danışman yanıtı hangisidir?",
+    "options": [
+      "« Tu aurais dû ne pas présenter ton stage l'année prochaine. »",
+      "« C'est le jury auquel j'ai coûté les yeux de la tête. »",
+      "« Je ne crois pas que tu as déjà fini avant-hier. »",
+      "« Ne t'inquiète pas, tu t'es bien préparé : ce qui compte, c'est de parler calmement de ce que tu as accompli. »"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Ce qui compte, c'est de...' yapısıyla öğrenciye güven veren tek mantıklı ve dilbilgisel olarak kusursuz yanıttır."
+  }
+]

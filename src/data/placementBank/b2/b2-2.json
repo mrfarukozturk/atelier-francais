@@ -1,0 +1,2009 @@
+[
+  {
+    "id": "B2.2-MC-001",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ les contraintes budgétaires imposées par la crise, la municipalité a maintenu les aides culturelles.",
+    "options": [
+      "Malgré",
+      "Bien que",
+      "Quoique",
+      "Tandis que"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bir ad grubu ('les contraintes budgétaires') önünde ödünleşim belirtmek için 'malgré' edatı kullanılır; 'bien que' ve 'quoique' çekimli yan cümle ister."
+  },
+  {
+    "id": "B2.2-MC-002",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Quoique le calendrier de production ___ extrêmement serré, les ingénieurs ont livré la version bêta sans retard.",
+    "options": [
+      "est",
+      "soit",
+      "était",
+      "sera"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Quoique' (rağmen) bağlacı, tıpkı 'bien que' gibi daima 'subjonctif' kipi gerektirir."
+  },
+  {
+    "id": "B2.2-MC-003",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La direction validera le télétravail à temps plein, ___ chaque équipe atteigne ses objectifs trimestriels.",
+    "options": [
+      "en dépit que",
+      "au cas où",
+      "à condition que",
+      "tandis que"
+    ],
+    "correctIndex": 2,
+    "explanation": "Özne farklı olduğunda koşul ve 'subjonctif' ('atteigne') gerektiren doğru bağlaç 'à condition que'dir."
+  },
+  {
+    "id": "B2.2-MC-004",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le lancement du satellite aura lieu vendredi matin, ___ une tempête solaire ne perturbe les transmissions.",
+    "options": [
+      "pourvu qu'",
+      "afin qu'",
+      "bien qu'",
+      "à moins qu'"
+    ],
+    "correctIndex": 3,
+    "explanation": "Olumsuz bir istisna koşulu ('olmadıkça / -medikçe') anlatmak için 'à moins que (+ ne explétif) + subjonctif' kullanılır."
+  },
+  {
+    "id": "B2.2-MC-005",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Nous avons préparé un serveur de secours ___ la plateforme principale connaîtrait une panne soudaine.",
+    "options": [
+      "au cas où",
+      "pour que",
+      "afin que",
+      "à moins que"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Au cas où' olasılık bildiren koşul bağlacı daima 'conditionnel' ('connaîtrait') ile kullanılır."
+  },
+  {
+    "id": "B2.2-MC-006",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le service juridique a simplifié les formulaires ___ les nouveaux clients puissent s'inscrire en cinq minutes.",
+    "options": [
+      "afin de",
+      "afin que",
+      "malgré",
+      "tandis que"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ana cümle ve yan cümle özneleri farklı olduğunda amaç bildirmek için 'afin de + mastar' değil 'afin que + subjonctif' kullanılır."
+  },
+  {
+    "id": "B2.2-MC-007",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le secteur des énergies solaires connaît une croissance rapide, ___ les investissements dans le charbon reculent partout en Europe.",
+    "options": [
+      "afin que",
+      "pourvu que",
+      "tandis que",
+      "en dépit de"
+    ],
+    "correctIndex": 2,
+    "explanation": "İki olgu arasındaki eşzamanlı karşıtlığı belirtmek için 'tandis que + indicatif' kullanılır."
+  },
+  {
+    "id": "B2.2-MC-008",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'usine a continué de tourner à plein régime ___ une baisse sensible de la demande extérieure.",
+    "options": [
+      "bien que",
+      "alors que",
+      "quoique",
+      "en dépit d'"
+    ],
+    "correctIndex": 3,
+    "explanation": "'En dépit de' edatı, 'malgré' ile eşanlamlıdır ve çekimli cümle değil ad öbeği ('une baisse sensible') alır."
+  },
+  {
+    "id": "B2.2-MC-009",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les chercheurs conservent une copie chiffrée de leurs données de peur que le disque dur ___ endommagé lors du transport.",
+    "options": [
+      "ne soit",
+      "est",
+      "serait",
+      "sera"
+    ],
+    "correctIndex": 0,
+    "explanation": "'De peur que' bağlacı sakınılan bir sonucu anlatır ve 'subjonctif' ('ne soit') ister."
+  },
+  {
+    "id": "B2.2-MC-010",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'avocate a présenté une plaidoirie si ___ que le tribunal a immédiatement suspendu la sanction.",
+    "options": [
+      "convainquante",
+      "convaincante",
+      "convainquant",
+      "convaincants"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nitelik bildiren sıfat-fiil (adjectif verbal) '-cant' ile yazılır ve 'une plaidoirie' ile dişil tekil uyumlanır: 'convaincante'."
+  },
+  {
+    "id": "B2.2-MC-011",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "En ___ les signaux d'alerte émis par le capteur, l'opérateur a provoqué l'arrêt de la chaîne.",
+    "options": [
+      "négligent",
+      "négligente",
+      "négligeant",
+      "négligents"
+    ],
+    "correctIndex": 2,
+    "explanation": "Doğrudan nesne ('les signaux') alan eylem biçimi 'participe présent'dir; değişmez ve '-geant' ile yazılır."
+  },
+  {
+    "id": "B2.2-MC-012",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ces réunions interminables sont particulièrement ___ pour les équipes qui travaillent en décalage horaire.",
+    "options": [
+      "fatiguantes",
+      "fatiguant",
+      "fatiguants",
+      "fatigantes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sıfat-fiil olan 'fatigant' harfi 'u' içermez ve dişil çoğul 'ces réunions' ile 'fatigantes' olarak uyumlanır."
+  },
+  {
+    "id": "B2.2-MC-013",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les facteurs ___ directement sur la qualité de l'air urbain feront l'objet d'un suivi mensuel.",
+    "options": [
+      "influant",
+      "influent",
+      "influents",
+      "influentes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eylem bildiren ve 'sur' tümleci alan 'participe présent' değişmez ve '-uant' ile yazılır: 'influant'."
+  },
+  {
+    "id": "B2.2-MC-014",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Lors de la séance ___, les élus avaient déjà adopté le plan d'aménagement du port.",
+    "options": [
+      "précédant",
+      "précédente",
+      "précédante",
+      "précédents"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Séance' adını niteleyen sıfat-fiil '-ent' son ekiyle yazılır ve dişil uyum alır: 'précédente'."
+  },
+  {
+    "id": "B2.2-MC-015",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ses propos ___ souvent de vives réactions, ce chroniqueur reste très suivi dans les médias.",
+    "options": [
+      "provocant",
+      "provocants",
+      "provoquant",
+      "provoquants"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bir zarf ('souvent') ve nesne ('de vives réactions') alan şimdiki zaman ortacı 'provoquant' değişmezdir."
+  },
+  {
+    "id": "B2.2-MC-016",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Nous avons reçu deux propositions ___ sur le plan technique mais très proches quant au tarif.",
+    "options": [
+      "différant",
+      "différantes",
+      "différent",
+      "différentes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Durum ve nitelik bildiren sıfat-fiil 'différent' dişil çoğul 'propositions' ile 'différentes' olarak uyumlanır."
+  },
+  {
+    "id": "B2.2-MC-017",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "À l'issue du trimestre, la directrice financière devra ___ un bilan complet devant les actionnaires.",
+    "options": [
+      "dresser",
+      "combler",
+      "démentir",
+      "enrayer"
+    ],
+    "correctIndex": 0,
+    "explanation": "İş Fransızcasında bilanço veya rapor hazırlamak/çıkarmak için yerleşik eşdizim 'dresser un bilan' kullanılır."
+  },
+  {
+    "id": "B2.2-MC-018",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Pour la construction du nouvel hôpital, la région vient de lancer un ___ ouvert aux entreprises européennes.",
+    "options": [
+      "ordre du jour",
+      "appel d'offres",
+      "état des lieux",
+      "chiffre d'affaires"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kurumsal projelerde firmaların teklif sunması için ihale açmak 'lancer un appel d'offres' ifadesiyle karşılanır."
+  },
+  {
+    "id": "B2.2-MC-019",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "La fuite de ce document confidentiel a ___ une vive polémique dans la presse nationale.",
+    "options": [
+      "assoupli",
+      "comblé",
+      "suscité",
+      "dissuadé"
+    ],
+    "correctIndex": 2,
+    "explanation": "Basın dilinde yoğun bir tartışma doğurmak/uyandırmak anlamında 'susciter une vive polémique' eşdizimi kullanılır."
+  },
+  {
+    "id": "B2.2-MC-020",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Les climatologues tirent la ___ face à l'accélération de la fonte des glaciers alpins.",
+    "options": [
+      "mise en œuvre",
+      "ligne éditoriale",
+      "prise de conscience",
+      "sonnette d'alarme"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tehlikeye karşı uyarıda bulunmak deyimi Fransızcada 'tirer la sonnette d'alarme' şeklindedir."
+  },
+  {
+    "id": "B2.2-MC-021",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Une mise à jour urgente a été déployée ce matin pour corriger une ___ de sécurité critique.",
+    "options": [
+      "faille",
+      "pénurie",
+      "échéance",
+      "rentabilité"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bilişim ve siber güvenlik bağlamında 'güvenlik açığı' terimi 'faille de sécurité' ile ifade edilir."
+  },
+  {
+    "id": "B2.2-MC-022",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "L'entreprise s'est engagée à réduire son ___ carbone de 40 % d'ici cinq ans grâce au fret ferroviaire.",
+    "options": [
+      "essor",
+      "empreinte",
+      "déficit",
+      "enjeu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Çevre terminolojisinde 'karbon ayak izi' kavramı 'empreinte carbone' olarak adlandırılır."
+  },
+  {
+    "id": "B2.2-MC-023",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le ministère a formellement ___ les rumeurs annonçant une hausse immédiate des tarifs ferroviaires.",
+    "options": [
+      "régi",
+      "entériné",
+      "démenti",
+      "soulevé"
+    ],
+    "correctIndex": 2,
+    "explanation": "Söylentileri resmen yalanlamak için medya ve kurum dilinde 'démentir formellement une rumeur' kullanılır."
+  },
+  {
+    "id": "B2.2-MC-024",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "L'intelligence artificielle soulève des questions éthiques majeures, ___ la protection des données biométriques.",
+    "options": [
+      "en dépit de",
+      "à l'instar d'",
+      "faute de",
+      "en l'occurrence"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tartışmada 'özellikle şu örnekte / söz konusu durumda' vurgusu yapmak için 'en l'occurrence' bağlacı kullanılır."
+  },
+  {
+    "id": "B2.2-MC-025",
+    "subLevel": "B2.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Lors de la négociation, la direction a accepté d'___ certaines conditions pour parvenir à un accord syndical.",
+    "options": [
+      "assouplir",
+      "enrayer",
+      "combler",
+      "aggraver"
+    ],
+    "correctIndex": 0,
+    "explanation": "Müzakerelerde kuralları veya koşulları yumuşatmak/esnetmek 'assouplir des conditions' fiiliyle ifade edilir."
+  },
+  {
+    "id": "B2.2-FB-001",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Bien que cette solution ___ (paraître — subjonctif présent) coûteuse à court terme, elle reste la plus durable.",
+    "acceptedAnswers": [
+      "paraisse"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Bien que' bağlacından sonra 'paraître' fiilinin 3. tekil şahıs 'subjonctif présent' çekimi 'paraisse' gelir."
+  },
+  {
+    "id": "B2.2-FB-002",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (ödünleşim edatı: ad grubundan önce '-e rağmen', 'en dépit de' değil) son inexpérience initiale, Clara a mené à bien ce projet complexe.",
+    "acceptedAnswers": [
+      "Malgré"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Ad öbeğinin ('son inexpérience') başında kullanılan tek sözcüklü ödünleşim edatı 'malgré'dir."
+  },
+  {
+    "id": "B2.2-FB-003",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous publierons le cahier des charges dès demain ___ (amaç bağlacı: '-sın diye / için', 'pour que' değil, + subjonctif) les prestataires préparent leurs offres.",
+    "acceptedAnswers": [
+      "afin que"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Özneler farklı olduğunda amaç bildiren resmî bağlaç 'afin que'dir."
+  },
+  {
+    "id": "B2.2-FB-004",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je ne signerai pas l'avenant à moins que vous ne ___ (modifier — subjonctif présent) l'article relatif aux pénalités.",
+    "acceptedAnswers": [
+      "modifiiez"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'À moins que' sonrası 'vous' öznesiyle 'modifier' fiilinin 'subjonctif présent' biçimi çift 'i' ile 'modifiiez' yazılır."
+  },
+  {
+    "id": "B2.2-FB-005",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Au cas où le trafic ferroviaire ___ (subir — conditionnel présent) des perturbations, un service de navettes sera déployé.",
+    "acceptedAnswers": [
+      "subirait"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Au cas où' olasılık koşulundan sonra fiil 'conditionnel présent' ('subirait') ile çekimlenir."
+  },
+  {
+    "id": "B2.2-FB-006",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le comité autorisera la reprise du chantier pourvu que toutes les normes ___ (être — subjonctif présent) respectées.",
+    "acceptedAnswers": [
+      "soient"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Pourvu que' bağlacı 'subjonctif' ister; çoğul özne 'toutes les normes' ile 'soient' kullanılır."
+  },
+  {
+    "id": "B2.2-FB-007",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les régions côtières misent sur l'éolien en mer, ___ (eşzamanlı karşıtlık bağlacı: 'alors que' değil, '-iken / buna karşın') les zones montagneuses privilégient l'hydroélectricité.",
+    "acceptedAnswers": [
+      "tandis que"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "İki durumu yan yana getirerek karşıtlık kuran bağlaç 'tandis que'dir."
+  },
+  {
+    "id": "B2.2-FB-008",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "En ___ (« En ... de » yapısında ad öbeğinden önce '-e rağmen' anlamı katan tek sözcük) des prévisions pessimistes, l'exportation a progressé de 6 %.",
+    "acceptedAnswers": [
+      "dépit"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'En dépit de' deyimsel edatı 'malgré' ile aynı anlamda ad öbeğinden önce gelir."
+  },
+  {
+    "id": "B2.2-FB-009",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le candidat a fourni des chiffres ___ (sıfat-fiil / adjectif verbal — 'convaincre', eril çoğul).",
+    "acceptedAnswers": [
+      "convaincants"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Des chiffres' adını niteleyen sıfat-fiil 'convaincant' eril çoğul uyumla 'convaincants' olur ('qu' yok)."
+  },
+  {
+    "id": "B2.2-FB-010",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "En ___ (participe présent — 'convaincre') les investisseurs par sa rigueur, la start-up a doublé ses fonds propres.",
+    "acceptedAnswers": [
+      "convainquant"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'En + participe présent' (gérondif) yapısında değişmeyen eylem biçimi 'convainquant' şeklinde 'qu' ile yazılır."
+  },
+  {
+    "id": "B2.2-FB-011",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Un gestionnaire ___ (sıfat-fiil / adjectif verbal — 'négliger', eril tekil) risque d'entraîner des pertes importantes.",
+    "acceptedAnswers": [
+      "négligent"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'İhmalkâr' anlamındaki sıfat-fiil '-ent' ile yazılır: 'négligent' (fiil ortacı ise 'négligeant')."
+  },
+  {
+    "id": "B2.2-FB-012",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Une journée de formation aussi ___ (sıfat-fiil / adjectif verbal — 'fatiguer', dişil tekil) impose une vraie pause.",
+    "acceptedAnswers": [
+      "fatigante"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Sıfat-fiil 'fatigant' harfi 'u'suz yazılır ve 'une journée' ile dişil tekil uyumlanır: 'fatigante'."
+  },
+  {
+    "id": "B2.2-FB-013",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les trois jours ___ (participe présent — 'précéder') le scrutin ont été marqués par d'intenses débats télévisés.",
+    "acceptedAnswers": [
+      "précédant"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Doğrudan nesne ('le scrutin') alan şimdiki zaman ortacı 'précédant' değişmez ve '-ant' ile yazılır."
+  },
+  {
+    "id": "B2.2-FB-014",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (participe présent — 'exceller') dans l'analyse de données, Élise a été nommée directrice technique.",
+    "acceptedAnswers": [
+      "Excellant"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Eylem bildiren 'participe présent' '-ant' ile 'excellant' yazılırken sıfat olanı 'excellent' biçimindedir."
+  },
+  {
+    "id": "B2.2-FB-015",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Afin de ___ (fiil mastarı: bütçe açığını 'kapatmak / gidermek' — ... un déficit) le déficit public, l'État révise ses dépenses.",
+    "acceptedAnswers": [
+      "combler"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Ekonomi ve bütçe bağlamında 'açığı kapatmak' için 'combler un déficit' fiili kullanılır."
+  },
+  {
+    "id": "B2.2-FB-016",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les économistes cherchent des solutions pour ___ (fiil mastarı: enflasyonu veya gerilemeyi 'durdurmak / önünü kesmek') le déclin industriel de la vallée.",
+    "acceptedAnswers": [
+      "enrayer"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumsuz bir gidişatın veya gerilemenin önünü kesmek için B2 düzeyinde 'enrayer le déclin' eşdizimi kullanılır."
+  },
+  {
+    "id": "B2.2-FB-017",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le projet d'extension du tramway est inscrit à l'___ (toplantı 'gündemi': « à l'... du jour ») du conseil municipal.",
+    "acceptedAnswers": [
+      "ordre"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Toplantılarda görüşülecek konular listesi 'l'ordre du jour' olarak adlandırılır."
+  },
+  {
+    "id": "B2.2-FB-018",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les autorités européennes souhaitent renforcer la ___ (tek sözcük: dijital 'egemenlik' — la ... numérique) face aux géants du cloud.",
+    "acceptedAnswers": [
+      "souveraineté"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Teknoloji politikalarında 'dijital egemenlik' kavramı 'souveraineté numérique' terimiyle karşılanır."
+  },
+  {
+    "id": "B2.2-FB-019",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Cette enquête journalistique met en ___ (tek sözcük: '... lumière' = gün ışığına çıkarmak / aydınlatmak) les conditions de travail dans les entrepôts.",
+    "acceptedAnswers": [
+      "lumière"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Basın ve araştırma dilinde bir gerçeği ortaya çıkarmak/vurgulamak için 'mettre en lumière' deyimi kullanılır."
+  },
+  {
+    "id": "B2.2-FB-020",
+    "subLevel": "B2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (bağlaç öbeği: '-i göz önünde bulundurarak / dikkate alarak', 3 sözcük: 'compte ... de') de la hausse des matières premières, nos tarifs seront révisés.",
+    "acceptedAnswers": [
+      "Compte tenu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Resmî ve ticari yazışmalarda gerekçe sunarken 'compte tenu de' (... göz önüne alındığında) edatı kullanılır."
+  },
+  {
+    "id": "B2.2-WO-001",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak ödünleşim cümlesini oluşturun. (Anlam: Pazar daralmasına rağmen şirket cirosu arttı.)",
+    "tokens": [
+      "progressé",
+      "le chiffre d'affaires",
+      "du marché,",
+      "Malgré",
+      "a",
+      "le ralentissement",
+      "."
+    ],
+    "correctOrder": [
+      "Malgré",
+      "le ralentissement",
+      "du marché,",
+      "le chiffre d'affaires",
+      "a",
+      "progressé",
+      "."
+    ],
+    "explanation": "'Malgré' edatı ad öbeğiyle birlikte cümle başında yer alır, ardından ana cümle gelir."
+  },
+  {
+    "id": "B2.2-WO-002",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Sözleşme şartları katı olsa da tedarikçi teklifi kabul etti.)",
+    "tokens": [
+      "le fournisseur",
+      "soient",
+      "Bien que",
+      "a accepté",
+      "strictes,",
+      "les clauses",
+      "l'offre",
+      "."
+    ],
+    "correctOrder": [
+      "Bien que",
+      "les clauses",
+      "soient",
+      "strictes,",
+      "le fournisseur",
+      "a accepté",
+      "l'offre",
+      "."
+    ],
+    "explanation": "'Bien que' bağlacı özne ve 'subjonctif' fiil ('soient') ile yan cümleyi kurar."
+  },
+  {
+    "id": "B2.2-WO-003",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Ekip zamanında bilgi sahibi olsun diye raporu erkenden paylaştık.)",
+    "tokens": [
+      "soit",
+      "Nous avons",
+      "informée",
+      "afin que",
+      "diffusé",
+      "à temps",
+      "le rapport",
+      "l'équipe",
+      "."
+    ],
+    "correctOrder": [
+      "Nous avons",
+      "diffusé",
+      "le rapport",
+      "afin que",
+      "l'équipe",
+      "soit",
+      "informée",
+      "à temps",
+      "."
+    ],
+    "explanation": "'Afin que' amaç bağlacı farklı bir özneyle ('l'équipe') 'subjonctif' ('soit informée') alır."
+  },
+  {
+    "id": "B2.2-WO-004",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak koşul cümlesini oluşturun. (Anlam: Bu fon sağlanmadıkça araştırma durdurulacak.)",
+    "tokens": [
+      "ne soit",
+      "La recherche",
+      "à moins que",
+      "interrompue,",
+      "sera",
+      "alloué",
+      "ce financement",
+      "."
+    ],
+    "correctOrder": [
+      "La recherche",
+      "sera",
+      "interrompue,",
+      "à moins que",
+      "ce financement",
+      "ne soit",
+      "alloué",
+      "."
+    ],
+    "explanation": "'À moins que' bağlacı 'ne explétif' ve 'subjonctif' ('ne soit alloué') ile istisna koşulu kurar."
+  },
+  {
+    "id": "B2.2-WO-005",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Gecikme yaşanması ihtimaline karşı yedek bir plan hazırladık.)",
+    "tokens": [
+      "surviendrait",
+      "un plan B",
+      "un retard",
+      "Nous avons",
+      "au cas où",
+      "préparé",
+      "."
+    ],
+    "correctOrder": [
+      "Nous avons",
+      "préparé",
+      "un plan B",
+      "au cas où",
+      "un retard",
+      "surviendrait",
+      "."
+    ],
+    "explanation": "'Au cas où' olasılık yan cümlesinde yüklem 'conditionnel présent' ('surviendrait') olur."
+  },
+  {
+    "id": "B2.2-WO-006",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak sıfat-fiil içeren cümleyi oluşturun. (Anlam: Müfettiş jüri önünde özellikle ikna edici kanıtlar sundu.)",
+    "tokens": [
+      "L'inspectrice",
+      "des preuves",
+      "présenté",
+      "particulièrement",
+      "a",
+      "convaincantes",
+      "devant le jury",
+      "."
+    ],
+    "correctOrder": [
+      "L'inspectrice",
+      "a",
+      "présenté",
+      "des preuves",
+      "particulièrement",
+      "convaincantes",
+      "devant le jury",
+      "."
+    ],
+    "explanation": "Nitelik bildiren sıfat-fiil 'convaincantes' harfi 'qu'suz yazılır ve dişil çoğul 'des preuves' ile uyumlanır."
+  },
+  {
+    "id": "B2.2-WO-007",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak 'participe présent' içeren cümleyi oluşturun. (Anlam: Ayrıntıları ihmal ederek müşterilerin güvenini kaybetti.)",
+    "tokens": [
+      "la confiance",
+      "En négligeant",
+      "il a",
+      "des clients",
+      "perdu",
+      "ces détails,",
+      "."
+    ],
+    "correctOrder": [
+      "En négligeant",
+      "ces détails,",
+      "il a",
+      "perdu",
+      "la confiance",
+      "des clients",
+      "."
+    ],
+    "explanation": "Gérondif 'En négligeant ces détails,' baştaki yan cümle olarak ana cümleden virgülle ayrılır."
+  },
+  {
+    "id": "B2.2-WO-008",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak karşıtlık cümlesini oluşturun. (Anlam: Bazı şirketler otomasyonu hızlandırırken diğerleri eğitime yatırım yapıyor.)",
+    "tokens": [
+      "tandis que",
+      "Certaines firmes",
+      "investissent",
+      "l'automatisation,",
+      "d'autres",
+      "accélèrent",
+      "dans la formation",
+      "."
+    ],
+    "correctOrder": [
+      "Certaines firmes",
+      "accélèrent",
+      "l'automatisation,",
+      "tandis que",
+      "d'autres",
+      "investissent",
+      "dans la formation",
+      "."
+    ],
+    "explanation": "'Tandis que' iki zıt stratejiyi eşit ağırlıklı olarak birbirine bağlar."
+  },
+  {
+    "id": "B2.2-WO-009",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Görüş ayrılıklarına karşın ekip ortak bir bildiride uzlaştı.)",
+    "tokens": [
+      "En dépit",
+      "sur un texte",
+      "l'équipe",
+      "des divergences,",
+      "commun",
+      "s'est accordée",
+      "."
+    ],
+    "correctOrder": [
+      "En dépit",
+      "des divergences,",
+      "l'équipe",
+      "s'est accordée",
+      "sur un texte",
+      "commun",
+      "."
+    ],
+    "explanation": "'En dépit de' edatı ad öbeğini ('des divergences') yönetir ve ana cümlenin önüne gelir."
+  },
+  {
+    "id": "B2.2-WO-010",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Bütçe dengelendiği sürece yeni istihdam yapılacaktır.)",
+    "tokens": [
+      "reste",
+      "De nouveaux postes",
+      "pourvu que",
+      "seront",
+      "équilibré",
+      "créés",
+      "le budget",
+      "."
+    ],
+    "correctOrder": [
+      "De nouveaux postes",
+      "seront",
+      "créés",
+      "pourvu que",
+      "le budget",
+      "reste",
+      "équilibré",
+      "."
+    ],
+    "explanation": "'Pourvu que' bağlacı olumlu bir koşul koyar ve ardından 'subjonctif' ('reste') gelir."
+  },
+  {
+    "id": "B2.2-WO-011",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Bütün önlemlere karşın verimlilik henüz istenen düzeye ulaşmadı.)",
+    "tokens": [
+      "n'a pas encore",
+      "Quoique",
+      "la productivité",
+      "multiplié",
+      "nous ayons",
+      "les mesures,",
+      "décollé",
+      "."
+    ],
+    "correctOrder": [
+      "Quoique",
+      "nous ayons",
+      "multiplié",
+      "les mesures,",
+      "la productivité",
+      "n'a pas encore",
+      "décollé",
+      "."
+    ],
+    "explanation": "'Quoique' bağlacı burada geçmişteki çabayı vurgulamak için 'subjonctif passé' ('ayons multiplié') alır."
+  },
+  {
+    "id": "B2.2-WO-012",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Güncelleme kritik bir güvenlik açığını gidermeyi mümkün kıldı.)",
+    "tokens": [
+      "une faille",
+      "de corriger",
+      "a permis",
+      "La mise à jour",
+      "critique",
+      "de sécurité",
+      "."
+    ],
+    "correctOrder": [
+      "La mise à jour",
+      "a permis",
+      "de corriger",
+      "une faille",
+      "de sécurité",
+      "critique",
+      "."
+    ],
+    "explanation": "'Permettre de + mastar' ardından ad tamlaması 'une faille de sécurité critique' gelir."
+  },
+  {
+    "id": "B2.2-WO-013",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: İhale duyurusu geçen hafta resmî gazetede yayımlandı.)",
+    "tokens": [
+      "a été",
+      "L'appel",
+      "la semaine",
+      "publié",
+      "d'offres",
+      "dernière",
+      "."
+    ],
+    "correctOrder": [
+      "L'appel",
+      "d'offres",
+      "a été",
+      "publié",
+      "la semaine",
+      "dernière",
+      "."
+    ],
+    "explanation": "'L'appel d'offres' tamlaması cümlenin öznesini oluşturur ve edilgen geçmiş zamanla sürer."
+  },
+  {
+    "id": "B2.2-WO-014",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Enerji dönüşümü büyük bir ekonomik meydan okuma teşkil etmektedir.)",
+    "tokens": [
+      "représente",
+      "La transition",
+      "majeur",
+      "économique",
+      "un enjeu",
+      "énergétique",
+      "."
+    ],
+    "correctOrder": [
+      "La transition",
+      "énergétique",
+      "représente",
+      "un enjeu",
+      "économique",
+      "majeur",
+      "."
+    ],
+    "explanation": "Sıfatların adların ardından geldiği resmî dizilim: 'La transition énergétique' ve 'un enjeu économique majeur'."
+  },
+  {
+    "id": "B2.2-WO-015",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Yöneticinin kararları etkilemesi çalışanları şaşırttı — 'participe présent' kullanımı).",
+    "tokens": [
+      "sur le vote",
+      "Ces remarques",
+      "l'assemblée",
+      "influant",
+      "ont divisé",
+      "final",
+      "."
+    ],
+    "correctOrder": [
+      "Ces remarques",
+      "influant",
+      "sur le vote",
+      "final",
+      "ont divisé",
+      "l'assemblée",
+      "."
+    ],
+    "explanation": "Edatsal tümleç ('sur le vote final') alan 'influant' ortacı özneyi niteler ve değişmez kalır."
+  },
+  {
+    "id": "B2.2-WO-016",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Raporun sızmasından korkulduğu için toplantı gizli tutuldu.)",
+    "tokens": [
+      "La réunion",
+      "de peur que",
+      "a été",
+      "confidentielle",
+      "le rapport",
+      "maintenue",
+      "ne soit divulgué",
+      "."
+    ],
+    "correctOrder": [
+      "La réunion",
+      "a été",
+      "maintenue",
+      "confidentielle",
+      "de peur que",
+      "le rapport",
+      "ne soit divulgué",
+      "."
+    ],
+    "explanation": "'De peur que' bağlacı sakınılan sonucu belirtmek için 'ne explétif' ve 'subjonctif' ('ne soit divulgué') alır."
+  },
+  {
+    "id": "B2.2-WO-017",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Sözleşme şartları üzerinde uzlaşılmadığı takdirde görüşmeler askıya alınacak.)",
+    "tokens": [
+      "seront",
+      "à condition que",
+      "acceptées",
+      "Les négociations",
+      "nos garanties",
+      "poursuivies",
+      "soient",
+      "."
+    ],
+    "correctOrder": [
+      "Les négociations",
+      "seront",
+      "poursuivies",
+      "à condition que",
+      "nos garanties",
+      "soient",
+      "acceptées",
+      "."
+    ],
+    "explanation": "'À condition que' sonrası edilgen 'subjonctif' yapı ('soient acceptées') dişil çoğul 'nos garanties' ile uyumlanır."
+  },
+  {
+    "id": "B2.2-WO-018",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Gazeteci kamuoyu baskısına boyun eğmeyerek tartışmayı aydınlattı.)",
+    "tokens": [
+      "mis en lumière",
+      "La journaliste",
+      "ce scandale",
+      "a",
+      "financier",
+      "sans céder",
+      "."
+    ],
+    "correctOrder": [
+      "La journaliste",
+      "a",
+      "mis en lumière",
+      "ce scandale",
+      "financier",
+      "sans céder",
+      "."
+    ],
+    "explanation": "'Mettre en lumière' bileşik zamanlı çekimde 'a mis en lumière' biçiminde kurulur."
+  },
+  {
+    "id": "B2.2-WO-019",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Yüksek enerji maliyetleri göz önüne alındığında tasarruf şarttır.)",
+    "tokens": [
+      "des coûts",
+      "Compte tenu",
+      "s'impose",
+      "de l'énergie,",
+      "la sobriété",
+      "énergétique",
+      "."
+    ],
+    "correctOrder": [
+      "Compte tenu",
+      "des coûts",
+      "de l'énergie,",
+      "la sobriété",
+      "énergétique",
+      "s'impose",
+      "."
+    ],
+    "explanation": "'Compte tenu de' öbeği cümle başında gerekçeyi kurduktan sonra ana özne ve yüklem gelir."
+  },
+  {
+    "id": "B2.2-WO-020",
+    "subLevel": "B2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Uzmanlar bu algoritmanın yanlı kararlar üretebileceği konusunda uyardı.)",
+    "tokens": [
+      "des biais",
+      "que",
+      "Les chercheurs",
+      "reproduire",
+      "pouvait",
+      "cet algorithme",
+      "ont averti",
+      "."
+    ],
+    "correctOrder": [
+      "Les chercheurs",
+      "ont averti",
+      "que",
+      "cet algorithme",
+      "pouvait",
+      "reproduire",
+      "des biais",
+      "."
+    ],
+    "explanation": "'Avertir que' fiilinin ardından teknoloji bağlamında 'reproduire des biais' (önyargıları/sapmaları yinelemek) gelir."
+  },
+  {
+    "id": "B2.2-MT-001",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bağlaçları kendilerinden sonra gerektirdikleri yapı veya kiple eşleştirin.",
+    "pairs": [
+      {
+        "left": "bien que / quoique",
+        "right": "+ subjonctif (ödünleşim)"
+      },
+      {
+        "left": "malgré / en dépit de",
+        "right": "+ groupe nominal (ad öbeği)"
+      },
+      {
+        "left": "au cas où",
+        "right": "+ conditionnel (olasılık)"
+      },
+      {
+        "left": "tandis que / alors que",
+        "right": "+ indicatif (karşıtlık)"
+      }
+    ],
+    "explanation": "B2 düzeyinde doğru bağlaç seçimi, ardından gelen yapının ad grubu mu yoksa çekimli kip mi olduğuna bağlıdır."
+  },
+  {
+    "id": "B2.2-MT-002",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Participe présent ile adjectif verbal arasındaki yazım farklarını doğru örnekle eşleştirin.",
+    "pairs": [
+      {
+        "left": "convainquant",
+        "right": "Des arguments convainquant l'auditoire (eylem)"
+      },
+      {
+        "left": "convaincante",
+        "right": "Une démonstration très convaincante (nitelik)"
+      },
+      {
+        "left": "négligeant",
+        "right": "Un pilote négligeant les alertes (eylem)"
+      },
+      {
+        "left": "négligent",
+        "right": "Un fournisseur trop négligent (nitelik)"
+      }
+    ],
+    "explanation": "Nesne alan şimdiki zaman ortaçları değişmez; adları niteleyen sıfat-fiiller ise hem yazılış değiştirir hem de cinsiyet/sayı uyumu alır."
+  },
+  {
+    "id": "B2.2-MT-003",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İş ve ekonomi Fransızcasındaki fiil-ad eşdizimlerini eşleştirin.",
+    "pairs": [
+      {
+        "left": "lancer",
+        "right": "un appel d'offres"
+      },
+      {
+        "left": "dresser",
+        "right": "un bilan financier"
+      },
+      {
+        "left": "combler",
+        "right": "un déficit budgétaire"
+      },
+      {
+        "left": "assouplir",
+        "right": "une réglementation stricte"
+      }
+    ],
+    "explanation": "Profesyonel Fransızcada bu dört fiil, belirtilen kurumsal adlarla kalıplaşmış eşdizimler oluşturur."
+  },
+  {
+    "id": "B2.2-MT-004",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Basın ve kamuoyu tartışması deyimlerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "susciter une polémique",
+        "right": "Yoğun bir tartışma başlatmak"
+      },
+      {
+        "left": "tirer la sonnette d'alarme",
+        "right": "Yaklaşan tehlikeye karşı uyarmak"
+      },
+      {
+        "left": "démentir une rumeur",
+        "right": "Bir söylentiyi resmen yalanlamak"
+      },
+      {
+        "left": "passer sous silence",
+        "right": "Bir konuyu kasıtlı olarak görmezden gelmek"
+      }
+    ],
+    "explanation": "Bu deyimler gazete başyazılarında ve analiz metinlerinde sıkça yer alır."
+  },
+  {
+    "id": "B2.2-MT-005",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Çevre ve teknoloji terimlerini açıklamalarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "l'empreinte carbone",
+        "right": "Sera gazı salım miktarı ölçütü"
+      },
+      {
+        "left": "l'obsolescence programmée",
+        "right": "Ürünlerin kullanım ömrünün kasıtlı kısaltılması"
+      },
+      {
+        "left": "une faille de sécurité",
+        "right": "Yazılım veya sistemdeki koruma açığı"
+      },
+      {
+        "left": "la biodiversité",
+        "right": "Bir ekosistemdeki canlı türlerinin çeşitliliği"
+      }
+    ],
+    "explanation": "B2 argümantasyon konularının başında çevre politikaları ve dijital dönüşüm kavramları gelir."
+  },
+  {
+    "id": "B2.2-MT-006",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Amaç ve koşul cümlesi başlangıçlarını doğru devamlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Nous avons simplifié la notice afin que",
+        "right": "chaque usager puisse l'appliquer."
+      },
+      {
+        "left": "Je garde un double des clés au cas où",
+        "right": "vous égareriez les vôtres."
+      },
+      {
+        "left": "L'accord sera signé à condition que",
+        "right": "les garanties écrites soient fournies."
+      },
+      {
+        "left": "Nous partirons à l'aube à moins que",
+        "right": "la route ne soit fermée par la neige."
+      }
+    ],
+    "explanation": "'Afin que', 'à condition que', 'à moins que' subjonctif isterken 'au cas où' conditionnel gerektirir."
+  },
+  {
+    "id": "B2.2-MT-007",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Diğer participe présent / adjectif verbal çiftlerini örnek bağlamlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "fatigant",
+        "right": "Un travail physique très fatigant"
+      },
+      {
+        "left": "fatiguant",
+        "right": "Un bruit continu fatiguant les riverains"
+      },
+      {
+        "left": "précédente",
+        "right": "La version précédente du logiciel"
+      },
+      {
+        "left": "précédant",
+        "right": "Les heures précédant l'ouverture des urnes"
+      }
+    ],
+    "explanation": "Sıfat-fiiller (-ant/-ent) isimleri nitelendirir, ortaçlar (-uant/-ant) ise doğrudan eylemi sürdürür."
+  },
+  {
+    "id": "B2.2-MT-008",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tartışma ve toplantı bağlaçlarını söylemsel işlevleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "en revanche",
+        "right": "Karşıt bir durum veya dengeleyici görüş sunma"
+      },
+      {
+        "left": "à l'instar de",
+        "right": "Başka bir örnek veya modelle benzerlik kurma"
+      },
+      {
+        "left": "compte tenu de",
+        "right": "Bir kısıt veya veriyi gerekçe olarak gösterme"
+      },
+      {
+        "left": "en l'occurrence",
+        "right": "Tam da söz konusu somut örneğe odaklanma"
+      }
+    ],
+    "explanation": "İleri düzey bağlaçlar argümanlar arasındaki mantıksal ilişkiyi netleştirir."
+  },
+  {
+    "id": "B2.2-MT-009",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Kurumsal yazışma ifadelerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "prendre acte d'une décision",
+        "right": "Bir kararı resmen kayda geçirip kabullenmek"
+      },
+      {
+        "left": "mener à bien une mission",
+        "right": "Bir görevi başarıyla sonuca ulaştırmak"
+      },
+      {
+        "left": "être inscrit à l'ordre du jour",
+        "right": "Toplantı gündeminde yer almak"
+      },
+      {
+        "left": "dresser un état des lieux",
+        "right": "Mevcut durumun kapsamlı tespitini yapmak"
+      }
+    ],
+    "explanation": "İş dünyasında toplantı tutanakları ve raporlar bu sabit ifadelerle yapılandırılır."
+  },
+  {
+    "id": "B2.2-MT-010",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Aynı özneli (mastarlı) ve farklı özneli (subjonctif) amaç yapıları eşleştirin.",
+    "pairs": [
+      {
+        "left": "afin de convaincre le jury",
+        "right": "Tek özneli amaç anlatımı"
+      },
+      {
+        "left": "afin que le jury soit convaincu",
+        "right": "Farklı özneli amaç anlatımı"
+      },
+      {
+        "left": "de peur de manquer l'avion",
+        "right": "Tek özneli sakınma anlatımı"
+      },
+      {
+        "left": "de peur que l'avion ne décolle sans eux",
+        "right": "Farklı özneli sakınma anlatımı"
+      }
+    ],
+    "explanation": "Özne aynıysa 'de + infinitif', farklıysa 'que + subjonctif' seçimi Fransızca sözdiziminin temel kuralıdır."
+  },
+  {
+    "id": "B2.2-MT-011",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İş ve çevre alanındaki zıt anlamlı sözcük çiftlerini eşleştirin.",
+    "pairs": [
+      {
+        "left": "essor",
+        "right": "déclin"
+      },
+      {
+        "left": "rentable",
+        "right": "déficitaire"
+      },
+      {
+        "left": "pénurie",
+        "right": "abondance"
+      },
+      {
+        "left": "assouplir",
+        "right": "durcir"
+      }
+    ],
+    "explanation": "Ekonomi ve politika haberlerinde bu zıtlıklar büyüme/küçülme ve kural esnetme/sıkılaştırma ekseninde kullanılır."
+  },
+  {
+    "id": "B2.2-MT-012",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Doğru cümle dönüşümlerini ('malgré' <-> 'bien que') eşleştirin.",
+    "pairs": [
+      {
+        "left": "Malgré la pluie battante,",
+        "right": "Bien qu'il pleuve à verse,"
+      },
+      {
+        "left": "Malgré son manque d'expérience,",
+        "right": "Bien qu'il manque d'expérience,"
+      },
+      {
+        "left": "En dépit de la hausse des prix,",
+        "right": "Quoique les prix aient augmenté,"
+      },
+      {
+        "left": "Malgré leur fatigue évidente,",
+        "right": "Bien qu'ils soient visiblement fatigués,"
+      }
+    ],
+    "explanation": "Adlaştırma yapıları olan 'malgré + nom' ifadeleri çekimli cümleye çevrildiğinde 'bien que / quoique + subjonctif' olur."
+  },
+  {
+    "id": "B2.2-MT-013",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Dijital dönüşüm ve teknoloji terimlerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "la dématérialisation",
+        "right": "İşlemlerin kâğıtsız dijital ortama aktarılması"
+      },
+      {
+        "left": "le chiffrement des données",
+        "right": "Verilerin şifrelenerek korunması"
+      },
+      {
+        "left": "l'interopérabilité",
+        "right": "Farklı sistemlerin birbiriyle uyumlu çalışabilmesi"
+      },
+      {
+        "left": "la souveraineté numérique",
+        "right": "Dijital altyapı ve veriler üzerinde özerk denetim"
+      }
+    ],
+    "explanation": "Kurumsal ve hukuki B2 metinlerinde bu terimler dijital politikaları tartışmak için kullanılır."
+  },
+  {
+    "id": "B2.2-MT-014",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Bir tartışmada karşı görüş bildiren ifadeleri tonuyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Je comprends votre inquiétude, mais les chiffres montrent l'inverse.",
+        "right": "Anlayış gösterip veriye dayalı nazikçe karşı çıkma"
+      },
+      {
+        "left": "Certes ce projet est ambitieux ; toutefois son coût reste élevé.",
+        "right": "Bir artıyı teslim edip ardından kısıtı vurgulama"
+      },
+      {
+        "left": "Il convient de nuancer ce constat.",
+        "right": "Genellemeye karşı ölçülü ve akademik düzeltme getirme"
+      },
+      {
+        "left": "On ne saurait réduire ce problème à un seul facteur.",
+        "right": "Tek boyutlu açıklamayı resmî dille reddetme"
+      }
+    ],
+    "explanation": "B2 düzeyinde tartışma dili, doğrudan reddetmek yerine 'certes... toutefois' gibi dengeli ödünleşim kalıplarına dayanır."
+  },
+  {
+    "id": "B2.2-MT-015",
+    "subLevel": "B2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İleri bağlaçları taşıdıkları mantıksal ilişki kategorisiyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "dans la mesure où",
+        "right": "Koşul ve sınırlandırılmış gerekçe"
+      },
+      {
+        "left": "quand bien même",
+        "right": "Varsayımsal güçlü ödünleşim (+ conditionnel)"
+      },
+      {
+        "left": "faute de",
+        "right": "Yokluk / eksiklik nedeniyle sebep (+ ad)"
+      },
+      {
+        "left": "à seule fin de",
+        "right": "Tek ve belirgin amaç (+ mastar)"
+      }
+    ],
+    "explanation": "Bu bağlaçlar yazılı argümantasyonda sebep, amaç, koşul ve varsayımsal ödünleşimi hassas biçimde ayırır."
+  },
+  {
+    "id": "B2.2-ES-001",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Malgré qu'il pleut",
+      "sans interruption depuis ce matin,",
+      "la livraison des matériaux",
+      "se déroule comme prévu."
+    ],
+    "errorIndex": 0,
+    "correction": "Bien qu'il pleuve",
+    "explanation": "Standart Fransızcada 'malgré que' kullanılmaz; çekimli fiille ödünleşim kurarken 'bien que + subjonctif' (Bien qu'il pleuve) gerekir."
+  },
+  {
+    "id": "B2.2-ES-002",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "La directrice commerciale",
+      "a présenté une stratégie",
+      "extrêmement convainquante",
+      "devant le conseil d'administration."
+    ],
+    "errorIndex": 2,
+    "correction": "extrêmement convaincante",
+    "explanation": "'Stratégie' adını niteleyen sözcük sıfat-fiil olduğu için 'convainquante' değil, 'convaincante' biçiminde yazılır."
+  },
+  {
+    "id": "B2.2-ES-003",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Nous avons organisé",
+      "une réunion préparatoire",
+      "afin de les partenaires",
+      "comprennent bien les enjeux."
+    ],
+    "errorIndex": 2,
+    "correction": "afin que les partenaires",
+    "explanation": "Özneler farklı olduğunda mastarlı 'afin de' yerine çekimli 'subjonctif' isteyen 'afin que' bağlacı kullanılmalıdır."
+  },
+  {
+    "id": "B2.2-ES-004",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les audits internes",
+      "seront maintenus",
+      "à moins que la direction",
+      "ne prend une autre mesure."
+    ],
+    "errorIndex": 3,
+    "correction": "ne prenne une autre mesure.",
+    "explanation": "'À moins que' bağlacı daima 'subjonctif' gerektirir; 'prendre' fiilinin 3. tekil subjonctif çekimi 'prenne' olmalıdır."
+  },
+  {
+    "id": "B2.2-ES-005",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede yazım veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Cet employé est",
+      "beaucoup trop négligeant",
+      "dans la vérification",
+      "des factures mensuelles."
+    ],
+    "errorIndex": 1,
+    "correction": "beaucoup trop négligent",
+    "explanation": "'İhmalkâr' anlamındaki sıfat-fiil '-ent' son ekiyle 'négligent' olarak yazılır ('négligeant' yalnız eylem ortacıdır)."
+  },
+  {
+    "id": "B2.2-ES-006",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Au cas où le serveur",
+      "tombera en panne",
+      "pendant la nuit,",
+      "une alerte automatique partira."
+    ],
+    "errorIndex": 1,
+    "correction": "tomberait en panne",
+    "explanation": "'Au cas où' olasılık bağlacından sonra gelecek zaman değil 'conditionnel présent' ('tomberait') kullanılır."
+  },
+  {
+    "id": "B2.2-ES-007",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede yazım veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les déplacements quotidiens",
+      "en train bondé",
+      "deviennent vite très fatiguants",
+      "pour les navetteurs."
+    ],
+    "errorIndex": 2,
+    "correction": "deviennent vite très fatigants",
+    "explanation": "Nitelik bildiren sıfat-fiil 'fatigant' harfi 'u'suz yazılır ve çoğul özneyle 'fatigants' biçiminde uyumlanır."
+  },
+  {
+    "id": "B2.2-ES-008",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Bien que nous avons",
+      "réduit nos dépenses fixes,",
+      "la marge bénéficiaire",
+      "demeure encore fragile."
+    ],
+    "errorIndex": 0,
+    "correction": "Bien que nous ayons",
+    "explanation": "'Bien que' bağlacı indicatif değil subjonctif ('ayons') gerektirir."
+  },
+  {
+    "id": "B2.2-ES-009",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede kelime veya eşdizim hatası içeren bölümü seçin.",
+    "segments": [
+      "Pour résoudre cette crise,",
+      "la ministre a décidé",
+      "de lancer un bilan",
+      "d'offres international."
+    ],
+    "errorIndex": 2,
+    "correction": "de lancer un appel",
+    "explanation": "İhale açmak anlamındaki doğru eşdizim 'lancer un appel d'offres'tır; 'bilan' ise 'dresser un bilan' yapısında kullanılır."
+  },
+  {
+    "id": "B2.2-ES-010",
+    "subLevel": "B2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les mesures écologiques",
+      "porteront leurs fruits",
+      "à condition que chacun",
+      "fait sa part d'effort."
+    ],
+    "errorIndex": 3,
+    "correction": "fasse sa part d'effort.",
+    "explanation": "'À condition que' bağlacı 'subjonctif' gerektirir; 'faire' fiilinin 3. tekil subjonctif biçimi 'fasse'dir."
+  },
+  {
+    "id": "B2.2-DR-001",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Bien que la numérisation des dossiers administratifs ait réduit les délais de traitement de moitié, elle a toutefois creusé l'écart d'accès pour les usagers les plus âgés. »",
+    "prompt": "Metne göre idari dosyaların dijitalleştirilmesinin etkisi nedir?",
+    "options": [
+      "İşlem sürelerini yarıya indirse de yaşlı kullanıcılar için erişim eşitsizliğini artırmıştır.",
+      "Hem işlem sürelerini hızlandırmış hem de yaşlıların erişimini kolaylaştırmıştır.",
+      "İşlem sürelerini iki katına çıkarmıştır.",
+      "Yaşlı kullanıcılar tarafından yoğun biçimde benimsenmiştir."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Bien que ... ait réduit' olumlu etkiyi, 'toutefois creusé l'écart' ise eşitsizliği derinleştiren olumsuz sonucu bildirir."
+  },
+  {
+    "id": "B2.2-DR-002",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Directeur : « Pourquoi maintenez-vous cet investissement dans le solaire alors que nos marges baissent ? »\nResponsable RSE : « Justement, à moyen terme, cette transition réduira notre facture énergétique, à condition que l'État maintienne les aides à l'installation. »",
+    "prompt": "Sorumlu kişinin yatırım konusundaki temel dayanağı nedir?",
+    "options": [
+      "Kâr marjlarının hemen bu ay yükseleceği inancı",
+      "Devlet kurulum destekleri sürdüğü takdirde güneş enerjisinin orta vadede enerji faturasını düşüreceği öngörüsü",
+      "Devlet desteği olmasa bile yatırımın kârsız kalacağı düşüncesi",
+      "Güneş enerjisi projesini tamamen erteleme isteği"
+    ],
+    "correctIndex": 1,
+    "explanation": "'À moyen terme... réduira... à condition que' orta vadeli tasarrufu devlet desteklerinin devamı koşuluna bağlar."
+  },
+  {
+    "id": "B2.2-DR-003",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Malgré les démentis répétés du groupe industriel, l'enquête publiée ce matin met en lumière plusieurs failles de sécurité passées sous silence lors du dernier audit. »",
+    "prompt": "Gazetecilik araştırması neyi ortaya koymaktadır?",
+    "options": [
+      "Şirketin tüm güvenlik açıklarını daha önceki denetimde şeffaf biçimde açıkladığını",
+      "Denetim raporunun tamamen olumlu olduğunu",
+      "Şirketin yalanlamalarına rağmen son denetimde gizlenen güvenlik açıklarının bulunduğunu",
+      "Araştırmanın şirket yönetimi tarafından sipariş edildiğini"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Malgré les démentis' ve 'passées sous silence' ifadeleri şirketin yalanlamasına karşın açıkların gizlendiğini gösterir."
+  },
+  {
+    "id": "B2.2-DR-004",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Négociateur syndical : « Nous sommes prêts à signer l'accord salarial dès aujourd'hui, à moins que la direction ne revienne sur la clause concernant les heures supplémentaires. »",
+    "prompt": "Sendika temsilcisinin tutumu nasıl özetlenebilir?",
+    "options": [
+      "Ücret anlaşmasını hiçbir koşulda imzalamayacağını söylemektedir.",
+      "Fazla mesai maddesinin mutlaka iptal edilmesini talep etmektedir.",
+      "İmzayı gelecek aya ertelemek istemektedir.",
+      "Yönetim fazla mesai maddesinden geri adım atmadığı sürece anlaşmayı bugün imzalamaya hazırdır."
+    ],
+    "correctIndex": 3,
+    "explanation": "'À moins que ... ne revienne sur' ifadesi yönetim bu maddeden vazgeçmedikçe anlaşmanın imzalanacağını belirtir."
+  },
+  {
+    "id": "B2.2-DR-005",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Tandis que les grandes métropoles attirent la majorité des jeunes diplômés du numérique, plusieurs villes moyennes parviennent à combler leur déficit de compétences grâce au télétravail. »",
+    "prompt": "Metne göre orta büyüklükteki kentler beceri açığını nasıl kapatmaktadır?",
+    "options": [
+      "Uzaktan çalışma olanakları sayesinde",
+      "Genç mezunların metropolleri tamamen terk etmesiyle",
+      "Üniversiteleri kapatarak",
+      "Dijital sektör şirketlerini yasaklayarak"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Combler leur déficit de compétences grâce au télétravail' uzaktan çalışmanın rolünü açıklar."
+  },
+  {
+    "id": "B2.2-DR-006",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Cheffe de projet : « Ton rapport est très documenté ; en revanche, tes conclusions manquent d'exemples concrets pour convaincre le client. »",
+    "prompt": "Proje yöneticisi rapor hakkında nasıl bir geri bildirim vermektedir?",
+    "options": [
+      "Raporun tamamen yeniden yazılması gerektiğini ve belgelerin yetersiz olduğunu söylemektedir.",
+      "Raporun veri açısından güçlü olduğunu ancak müşteriyi ikna etmek için sonuç kısmında somut örneklere ihtiyaç duyduğunu belirtmektedir.",
+      "Müşterinin raporu çok beğendiğini aktarmaktadır.",
+      "Raporun gereğinden fazla örnek içerdiğini eleştirmektedir."
+    ],
+    "correctIndex": 1,
+    "explanation": "'En revanche' bağlacı ilk kısımdaki övgüyü ('très documenté') karşıt eksiklikle ('manquent d'exemples concrets') dengeler."
+  },
+  {
+    "id": "B2.2-DR-007",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les biologistes ont tiré la sonnette d'alarme sur le déclin des insectes pollinisateurs, soulignant qu'il reste encore temps d'enrayer ce phénomène pourvu que l'usage des pesticides soit drastiquement réduit. »",
+    "prompt": "Biyologların tozlaşmayı sağlayan böceklerle ilgili mesajı nedir?",
+    "options": [
+      "Gerilemenin durdurulması artık tamamen imkânsızdır.",
+      "Böcek popülasyonu son yıllarda artış göstermiştir.",
+      "Tarım ilaçlarının kullanımı ciddi biçimde azaltıldığı sürece bu gerileme hâlâ durdurulabilir.",
+      "Tarım ilaçlarının böcekler üzerinde hiçbir etkisi yoktur."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Enrayer ce phénomène pourvu que...' ilaç azaltımı koşuluyla gerilemenin hâlâ durdurulabileceğini bildirir."
+  },
+  {
+    "id": "B2.2-DR-008",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Avocat : « Nous avons joint l'ensemble des pièces justificatives dès aujourd'hui afin que le dossier soit examiné sans renvoi au mois prochain. »",
+    "prompt": "Avukatın tüm kanıt belgelerini bugünden ekleme amacı nedir?",
+    "options": [
+      "Davanın gelecek aya ertelenmesini sağlamak",
+      "Dosyanın incelenmesini geciktirmek",
+      "Belgeleri yalnızca mahkeme sonrasında sunmak",
+      "Dosyanın gelecek aya ertelenmeden incelenmesini sağlamak"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Afin que ... soit examiné sans renvoi' amacı net olarak ertelenmeden incelemeyi garantilemektir."
+  },
+  {
+    "id": "B2.2-DR-009",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Compte tenu de l'obsolescence rapide des équipements informatiques, la collectivité a lancé un appel d'offres privilégiant les fournisseurs capables d'assurer dix ans de maintenance. »",
+    "prompt": "Yerel yönetimin ihalede özellikle aradığı kriter nedir?",
+    "options": [
+      "On yıl boyunca bakım hizmeti sağlayabilecek tedarikçilere öncelik vermek",
+      "En ucuz ekipmanı hiçbir bakım garantisi olmadan almak",
+      "Donanımları her yıl yenilemeyi zorunlu kılmak",
+      "İhaleyi yalnızca tek bir yerel şirkete kapalı tutmak"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Privilégiant les fournisseurs capables d'assurer dix ans de maintenance' açıkça on yıllık bakım şartını belirtir."
+  },
+  {
+    "id": "B2.2-DR-010",
+    "subLevel": "B2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Présidente de séance : « Je prends acte de vos réserves concernant l'algorithme de tri ; toutefois, nous procéderons à une phase pilote au cas où certains dysfonctionnements apparaîtraient en conditions réelles. »",
+    "prompt": "Oturum başkanının yaklaşımı nedir?",
+    "options": [
+      "Çekinceleri tamamen yok sayıp sistemi doğrudan tüm ülkeye yaymaktadır.",
+      "Çekinceleri dikkate almakta, ancak gerçek koşullarda aksaklık çıkması ihtimaline karşı pilot uygulama başlatmaktadır.",
+      "Algoritmayı tamamen iptal ettiğini duyurmaktadır.",
+      "Pilot uygulamanın gereksiz olduğunu savunmaktadır."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Prendre acte' çekinceleri kayda geçmeyi, 'toutefois... au cas où...' ise olası aksaklıkları sınamak için pilot aşamaya geçmeyi ifade eder."
+  }
+]

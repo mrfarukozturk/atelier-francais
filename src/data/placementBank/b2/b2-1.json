@@ -1,0 +1,2033 @@
+[
+  {
+    "id": "B2.1-MC-001",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Si nous avions réservé les billets deux semaines plus tôt, nous ___ beaucoup moins cher.",
+    "options": [
+      "aurions payé",
+      "paierions",
+      "avons payé",
+      "avions payé"
+    ],
+    "correctIndex": 0,
+    "explanation": "Geçmişte gerçekleşmemiş bir koşulun geçmişteki sonucunu anlatırken 'si + plus-que-parfait' ardından 'conditionnel passé' kullanılır."
+  },
+  {
+    "id": "B2.1-MC-002",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Si Marc avait accepté ce poste à Lyon l'an dernier, il ___ aujourd'hui dans une multinationale.",
+    "options": [
+      "aurait travaillé",
+      "travaillerait",
+      "a travaillé",
+      "travaillera"
+    ],
+    "correctIndex": 1,
+    "explanation": "Geçmişteki bir koşulun bugünkü sonucunu ifade eden karma koşulda (conditionnel mixte) 'conditionnel présent' kullanılır."
+  },
+  {
+    "id": "B2.1-MC-003",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Claire ne serait pas arrivée en retard à la soutenance si son réveil ___ à l'heure.",
+    "options": [
+      "sonnait",
+      "a sonné",
+      "avait sonné",
+      "sonnerait"
+    ],
+    "correctIndex": 2,
+    "explanation": "Üçüncü tip koşul cümlesinin 'si' yan cümleciğinde geçmişteki gerçek dışı şart için 'plus-que-parfait' kullanılır."
+  },
+  {
+    "id": "B2.1-MC-004",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Sans votre intervention rapide hier soir, l'incendie ___ tout le rez-de-chaussée.",
+    "options": [
+      "détruirait",
+      "a détruit",
+      "détruisait",
+      "aurait détruit"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Sans + ad grubu' yapısı geçmişe yönelik gerçek dışı bir koşul belirttiğinde ana cümlede 'conditionnel passé' gerekir."
+  },
+  {
+    "id": "B2.1-MC-005",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Si tu n'étais pas si distrait d'habitude, tu ___ tes clés à l'hôtel la semaine dernière.",
+    "options": [
+      "n'aurais pas oublié",
+      "n'oublierais pas",
+      "n'avais pas oublié",
+      "n'as pas oublié"
+    ],
+    "correctIndex": 0,
+    "explanation": "Genel bir özelliğin (imparfait) geçmişteki bir olaya etkisini anlatan karma koşulda ana cümle 'conditionnel passé' alır."
+  },
+  {
+    "id": "B2.1-MC-006",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Vous ___ nous prévenir de ce changement de programme dès lundi ; cela aurait évité bien des malentendus.",
+    "options": [
+      "devez",
+      "auriez dû",
+      "devriez",
+      "avez dû"
+    ],
+    "correctIndex": 1,
+    "explanation": "Geçmişte yapılmamış bir sorumlulukla ilgili sitem veya pişmanlık bildirmek için 'auriez dû + mastar' kullanılır."
+  },
+  {
+    "id": "B2.1-MC-007",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Je suis ravi que Sophie ___ à décrocher cette bourse de recherche dès sa première tentative.",
+    "options": [
+      "a réussi",
+      "réussisse",
+      "ait réussi",
+      "avait réussi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Duygu bildiren 'être ravi que' ardından geçmişte tamamlanmış bir eylem anlatılırken 'subjonctif passé' kullanılır."
+  },
+  {
+    "id": "B2.1-MC-008",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il est regrettable que nos partenaires ___ sans signer le protocole d'accord.",
+    "options": [
+      "sont partis",
+      "partent",
+      "aient parti",
+      "soient partis"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Partir' fiili 'être' yardımcı fiiliyle çekimlendiği için 'subjonctif passé' biçimi özneye göre uyumlanır: 'soient partis'."
+  },
+  {
+    "id": "B2.1-MC-009",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Je doute que les journalistes ___ l'intégralité du rapport confidentiel avant la conférence.",
+    "options": [
+      "aient lu",
+      "ont lu",
+      "soient lus",
+      "lisaient"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kuşku bildiren 'douter que' ifadesinden sonra geçmişte tamamlanma anlamı için 'subjonctif passé' (aient lu) kullanılır."
+  },
+  {
+    "id": "B2.1-MC-010",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bien qu'elle ___ plusieurs mois au Québec, Élodie garde encore quelques hésitations à l'oral.",
+    "options": [
+      "a vécu",
+      "ait vécu",
+      "soit vécue",
+      "vivait"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Bien que' bağlacı daima subjonctif ister; geçmişte tamamlanmış bir deneyim için 'ait vécu' gerekir."
+  },
+  {
+    "id": "B2.1-MC-011",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le jury ne rendra pas sa décision avant que tous les candidats ___ leur dossier complet.",
+    "options": [
+      "déposent",
+      "ont déposé",
+      "aient déposé",
+      "déposeront"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Avant que' sonrası gelecekteki bir eylemin diğerinden önce tamamlanacağını vurgulamak için 'subjonctif passé' kullanılır."
+  },
+  {
+    "id": "B2.1-MC-012",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La réforme ___ le ministre faisait allusion lors de son discours entrera en vigueur en septembre.",
+    "options": [
+      "duquel",
+      "sur laquelle",
+      "dont",
+      "à laquelle"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Faire allusion à' yapısında 'à' edatı bulunduğu ve 'la réforme' dişil tekil olduğu için 'à laquelle' kullanılır."
+  },
+  {
+    "id": "B2.1-MC-013",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les arguments ___ s'appuie cette étude sociologique méritent un examen approfondi.",
+    "options": [
+      "sur lesquels",
+      "auxquels",
+      "desquels",
+      "dans lesquels"
+    ],
+    "correctIndex": 0,
+    "explanation": "'S'appuyer sur' fiiliyle birlikte eril çoğul 'les arguments' sözcüğüne gönderme yapmak için 'sur lesquels' seçilir."
+  },
+  {
+    "id": "B2.1-MC-014",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le bâtiment en face ___ se trouve la station de métro vient d'être classé monument historique.",
+    "options": [
+      "dont",
+      "duquel",
+      "auquel",
+      "lequel"
+    ],
+    "correctIndex": 1,
+    "explanation": "'En face de' gibi 'de' içeren bileşik edatlardan sonra 'dont' değil, 'duquel / de laquelle' biçimleri kullanılır."
+  },
+  {
+    "id": "B2.1-MC-015",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Voici la subvention européenne grâce ___ le laboratoire a pu acquérir ce microscope.",
+    "options": [
+      "à qui",
+      "de laquelle",
+      "à laquelle",
+      "pour laquelle"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Grâce à' edatı dişil tekil 'la subvention' ismiyle birleştiğinde 'grâce à laquelle' olur."
+  },
+  {
+    "id": "B2.1-MC-016",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "C'est un outil numérique indispensable sans ___ notre service logistique ne pourrait plus fonctionner.",
+    "options": [
+      "duquel",
+      "auquel",
+      "qui",
+      "lequel"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Sans' edatından sonra eril tekil cansız isim ('un outil') için 'lequel' bileşik ilgi zamiri kullanılır."
+  },
+  {
+    "id": "B2.1-MC-017",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les directives ___ nous devons nous conformer figurent à la page quatre du règlement.",
+    "options": [
+      "auxquelles",
+      "desquelles",
+      "avec lesquelles",
+      "par lesquelles"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Se conformer à' yapısı dişil çoğul 'les directives' ismine 'auxquelles' ilgi zamiriyle bağlanır."
+  },
+  {
+    "id": "B2.1-MC-018",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "En rentrant du théâtre, Julien ___ voler son portefeuille dans une rame bondée.",
+    "options": [
+      "s'est vu",
+      "s'est fait",
+      "s'est faite",
+      "a été fait"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kişinin başına gelen olumsuz veya istemsiz bir durumu edilgen biçimde anlatmak için 'se faire + mastar' kullanılır ve 'fait' değişmez."
+  },
+  {
+    "id": "B2.1-MC-019",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Après trois mois de négociations, l'association ___ attribuer une subvention exceptionnelle par la mairie.",
+    "options": [
+      "s'est faite",
+      "s'est vue",
+      "s'est vu",
+      "a vu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Resmî bağlamlarda 'se voir + mastar' edilgen yerine geçer; dolaylı nesne konumundaki 'se' nedeniyle 'vu' ortacı uyumlanmaz."
+  },
+  {
+    "id": "B2.1-MC-020",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Dans ce quartier très animé, ces appartements rénovés ___ en moins d'une semaine.",
+    "options": [
+      "se font louer",
+      "ont loué",
+      "sont louant",
+      "se louent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Genel bir özelliği veya edilgen süreci anlatırken Fransızcada dönüşlü edilgen yapı ('se louer') sıkça tercih edilir."
+  },
+  {
+    "id": "B2.1-MC-021",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Hangi cümle, resmî bir pasif yapı yerine doğal ve yaygın Fransızca 'on' kullanımını doğru gösterir?",
+    "options": [
+      "On vient de m'annoncer que mon contrat a été prolongé.",
+      "Je suis annoncé que mon contrat a été prolongé.",
+      "On a été annoncé que mon contrat prolonge.",
+      "Il se fait annoncé que mon contrat est prolongé."
+    ],
+    "correctIndex": 0,
+    "explanation": "Fransızcada 'annoncer à quelqu'un' fiili dolaylı nesne aldığı için edilgen yerine 'On m'a annoncé...' yapısı kullanılır."
+  },
+  {
+    "id": "B2.1-MC-022",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La porte-parole a assuré à la presse que le bilan définitif ___ dès le lendemain matin.",
+    "options": [
+      "sera publié",
+      "serait publié",
+      "avait été publié",
+      "est publié"
+    ],
+    "correctIndex": 1,
+    "explanation": "Geçmiş zamanlı aktarma fiilinden ('a assuré') sonra gelecek eylem 'futur simple' değil 'conditionnel présent' (serait publié) olur."
+  },
+  {
+    "id": "B2.1-MC-023",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Thomas m'a confié qu'il avait déposé sa candidature ___, car la date limite approchait.",
+    "options": [
+      "hier",
+      "demain",
+      "la veille",
+      "le lendemain"
+    ],
+    "correctIndex": 2,
+    "explanation": "Geçmiş zamanlı dolaylı anlatımda doğrudan söylemdeki 'hier' zaman belirteci 'la veille' olarak dönüşür."
+  },
+  {
+    "id": "B2.1-MC-024",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le témoin a affirmé aux enquêteurs qu'il ___ un bruit suspect dans le couloir peu avant minuit.",
+    "options": [
+      "a entendu",
+      "entend",
+      "entendra",
+      "avait entendu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aktarma fiili geçmişte olduğunda doğrudan anlatımdaki 'passé composé' dolaylı anlatımda 'plus-que-parfait'ye (avait entendu) kayar."
+  },
+  {
+    "id": "B2.1-MC-025",
+    "subLevel": "B2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La directrice a précisé qu'elle ___ en déplacement à Bruxelles toute la semaine suivante.",
+    "options": [
+      "serait",
+      "sera",
+      "soit",
+      "eût été"
+    ],
+    "correctIndex": 0,
+    "explanation": "'La semaine prochaine' ifadesinin 'la semaine suivante'e dönüştüğü geçmiş zamanlı dolaylı anlatımda 'conditionnel présent' (serait) kullanılır."
+  },
+  {
+    "id": "B2.1-FB-001",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Si la météo avait été plus clémente, les randonneurs ___ (atteindre — conditionnel passé) le refuge avant la nuit.",
+    "acceptedAnswers": [
+      "auraient atteint"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Üçüncü tip koşulun ana cümlesinde 'atteindre' fiili 'avoir' ile 'auraient atteint' biçiminde çekimlenir."
+  },
+  {
+    "id": "B2.1-FB-002",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Si Claire n'avait pas manqué sa correspondance à Lyon, elle ___ (arriver — conditionnel passé) à Marseille dès midi.",
+    "acceptedAnswers": [
+      "serait arrivée"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Arriver' fiili 'être' ile çekimlendiği için dişil özne 'Claire' ile uyumlanarak 'serait arrivée' olur."
+  },
+  {
+    "id": "B2.1-FB-003",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Si vous ___ (suivre — plus-que-parfait) les consignes de sécurité dès le départ, la panne ne se serait pas produite.",
+    "acceptedAnswers": [
+      "aviez suivi"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Si' yan cümleciğinde geçmişteki gerçek dışı koşul 'plus-que-parfait' (aviez suivi) ile kurulur."
+  },
+  {
+    "id": "B2.1-FB-004",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Si j'avais suivi des cours de comptabilité à l'université, je ___ (savoir — conditionnel présent) analyser ce bilan aujourd'hui.",
+    "acceptedAnswers": [
+      "saurais"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmiş koşulun ('avait suivi') bugünkü sonucunu anlatan karma koşulda 'conditionnel présent' (saurais) kullanılır."
+  },
+  {
+    "id": "B2.1-FB-005",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il est dommage que Lucas ___ (ne ... pas + pouvoir — subjonctif passé) assister à la remise des prix hier.",
+    "acceptedAnswers": [
+      "n'ait pas pu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumsuz 'subjonctif passé' yapısında 'ne ... pas' yardımcı fiili çevreler ve ünlü önünde 'n'ait pas pu' biçimini alır."
+  },
+  {
+    "id": "B2.1-FB-006",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je suis soulagée que mes cousines ___ (rentrer — subjonctif passé) saines et sauves avant l'orage.",
+    "acceptedAnswers": [
+      "soient rentrées"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dişil çoğul özne 'mes cousines' ile 'rentrer' fiili 'être' yardımcı fiiliyle 'soient rentrées' şeklinde uyumlanır."
+  },
+  {
+    "id": "B2.1-FB-007",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le comité exige que chaque chercheur ___ (rédiger — subjonctif passé) un résumé avant de soumettre l'article.",
+    "acceptedAnswers": [
+      "ait rédigé"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Exiger que' sonrası eylemin önceden tamamlanmasını belirtmek için 'subjonctif passé' (ait rédigé) kullanılır."
+  },
+  {
+    "id": "B2.1-FB-008",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous ne pensons pas que les techniciens ___ (recevoir — subjonctif passé) les pièces de rechange à temps.",
+    "acceptedAnswers": [
+      "aient reçu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumsuz 'ne pas penser que' kalıbı 'subjonctif' gerektirir; geçmiş tamamlanma için 'aient reçu' yazılır."
+  },
+  {
+    "id": "B2.1-FB-009",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le concours ___ (edat + bileşik ilgi zamiri: 'participer à') notre équipe s'est préparée aura lieu en mai.",
+    "acceptedAnswers": [
+      "auquel"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Participer à' fiili ve eril tekil 'le concours' birleştiğinde 'auquel' bileşik ilgi zamiri kullanılır."
+  },
+  {
+    "id": "B2.1-FB-010",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les archives à côté ___ (bileşik ilgi zamiri: 'de + les archives') se dresse la mairie datent du XVIIIe siècle.",
+    "acceptedAnswers": [
+      "desquelles"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'À côté de' edatından sonra dişil çoğul 'les archives' için 'desquelles' kullanılır."
+  },
+  {
+    "id": "B2.1-FB-011",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La clause sur ___ (bileşik ilgi zamiri: 'la clause') portent nos réserves concerne les délais de livraison.",
+    "acceptedAnswers": [
+      "laquelle"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Porter sur' yapısındaki 'sur' edatı ardından dişil tekil 'la clause' için 'laquelle' gelir."
+  },
+  {
+    "id": "B2.1-FB-012",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les critères grâce ___ (edat + bileşik ilgi zamiri: 'à + les critères') le logiciel trie les dossiers sont transparents.",
+    "acceptedAnswers": [
+      "auxquels"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Grâce à' edatı eril çoğul 'les critères' ismine gönderme yaparken 'auxquels' biçimini alır."
+  },
+  {
+    "id": "B2.1-FB-013",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le lac au bord ___ (bileşik ilgi zamiri: 'de + le lac') nous avons pique-niqué est protégé par le parc national.",
+    "acceptedAnswers": [
+      "duquel"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Au bord de' bileşik edatından sonra eril tekil 'le lac' için 'duquel' kullanılır."
+  },
+  {
+    "id": "B2.1-FB-014",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "En gare de Lyon, Camille s'est ___ (faire — geçmiş zaman ortacı, edilgen alternatif) contrôler son billet deux fois.",
+    "acceptedAnswers": [
+      "fait"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Se faire + mastar' yapısında 'fait' ortacı dişil özneye göre asla uyumlanmaz ve değişmez kalır."
+  },
+  {
+    "id": "B2.1-FB-015",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce romancier débutant s'est ___ (voir — resmî edilgen alternatif, geçmiş zaman ortacı) décerner un prix prestigieux.",
+    "acceptedAnswers": [
+      "vu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Resmî dilde 'se voir décerner quelque chose' kalıbında 'se' dolaylı nesne olduğu için 'vu' değişmez."
+  },
+  {
+    "id": "B2.1-FB-016",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Suite à un incident technique, les passagers se sont vus ___ (contraindre — geçmiş zaman ortacı, eril çoğul) de patienter.",
+    "acceptedAnswers": [
+      "contraints"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Burada 'contraints' sıfat-ortaç işlevinde özne 'les passagers' ile eril çoğul olarak uyumlanır."
+  },
+  {
+    "id": "B2.1-FB-017",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le fournisseur a promis qu'il ___ (expédier — dolaylı anlatım zaman uyumu) la commande avant vendredi.",
+    "acceptedAnswers": [
+      "expédierait"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişte verilen bir söz ('a promis') aktarılırken gelecek zaman 'conditionnel présent' (expédierait) olur."
+  },
+  {
+    "id": "B2.1-FB-018",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Paul a expliqué qu'il avait envoyé le devis ___ (dolaylı anlatımda 'avant-hier' karşılığı, iki gün önceki değil bir önceki günün öncesi: « l'avant-... »).",
+    "acceptedAnswers": [
+      "l'avant-veille"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmiş zamanlı dolaylı anlatımda 'avant-hier' zaman belirteci 'l'avant-veille' biçimine dönüşür."
+  },
+  {
+    "id": "B2.1-FB-019",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La candidate a précisé qu'elle ___ (obtenir — plus-que-parfait) son diplôme d'ingénieur à Toulouse trois ans plus tôt.",
+    "acceptedAnswers": [
+      "avait obtenu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Trois ans plus tôt' ile anlatılan önceki geçmiş eylem dolaylı anlatımda 'plus-que-parfait' (avait obtenu) gerektirir."
+  },
+  {
+    "id": "B2.1-FB-020",
+    "subLevel": "B2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La responsable m'a confirmé que l'atelier aurait lieu ___ (dolaylı anlatımda 'demain' karşılığı, iki sözcük).",
+    "acceptedAnswers": [
+      "le lendemain"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişteki aktarımda 'demain' zaman ifadesi 'le lendemain' olarak değiştirilir."
+  },
+  {
+    "id": "B2.1-WO-001",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak üçüncü tip koşul cümlesini oluşturun. (Anlam: Eğer bana daha önce haber verseydin sana yardım ederdim.)",
+    "tokens": [
+      "t'aurais",
+      "plus tôt,",
+      "prévenu",
+      "Si",
+      "m'avais",
+      "je",
+      "tu",
+      "aidé",
+      "."
+    ],
+    "correctOrder": [
+      "Si",
+      "tu",
+      "m'avais",
+      "prévenu",
+      "plus tôt,",
+      "je",
+      "t'aurais",
+      "aidé",
+      "."
+    ],
+    "explanation": "'Si + plus-que-parfait' yan cümlesi ardından 'conditionnel passé' ana cümlesi gelir."
+  },
+  {
+    "id": "B2.1-WO-002",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak karma koşul cümlesini oluşturun. (Anlam: Eğer bu evi satın almış olsaydık şu an sahilde yaşıyor olurduk.)",
+    "tokens": [
+      "maintenant",
+      "acheté",
+      "nous",
+      "cette maison,",
+      "Si",
+      "avions",
+      "vivrions",
+      "nous",
+      "au bord de la mer",
+      "."
+    ],
+    "correctOrder": [
+      "Si",
+      "nous",
+      "avions",
+      "acheté",
+      "cette maison,",
+      "nous",
+      "vivrions",
+      "maintenant",
+      "au bord de la mer",
+      "."
+    ],
+    "explanation": "Geçmiş koşul 'si nous avions acheté' sonrası şimdiki zaman sonucu için 'nous vivrions maintenant' gelir."
+  },
+  {
+    "id": "B2.1-WO-003",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak 'subjonctif passé' içeren cümleyi oluşturun. (Anlam: Projeyi zamanında bitirmiş olmanızdan memnunum.)",
+    "tokens": [
+      "ravi",
+      "à temps",
+      "Je",
+      "terminé",
+      "ayez",
+      "que",
+      "vous",
+      "suis",
+      "le projet",
+      "."
+    ],
+    "correctOrder": [
+      "Je",
+      "suis",
+      "ravi",
+      "que",
+      "vous",
+      "ayez",
+      "terminé",
+      "le projet",
+      "à temps",
+      "."
+    ],
+    "explanation": "'Je suis ravi que' kalıbından sonra 'subjonctif passé' (ayez terminé) kullanılır."
+  },
+  {
+    "id": "B2.1-WO-004",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak bileşik ilgi zamirli cümleyi oluşturun. (Anlam: Hakkında konuştuğumuz dosya az önce onaylandı.)",
+    "tokens": [
+      "Le dossier",
+      "vient",
+      "nous",
+      "à propos duquel",
+      "d'être",
+      "avons discuté",
+      "approuvé",
+      "."
+    ],
+    "correctOrder": [
+      "Le dossier",
+      "à propos duquel",
+      "nous",
+      "avons discuté",
+      "vient",
+      "d'être",
+      "approuvé",
+      "."
+    ],
+    "explanation": "'À propos de' bileşik edatı eril tekil 'le dossier' ile birleştiğinde 'à propos duquel' olur ve yan cümleyi ana yükleme bağlar."
+  },
+  {
+    "id": "B2.1-WO-005",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: İmzalanan sözleşme beş yıl süreyle geçerlidir.)",
+    "tokens": [
+      "pour",
+      "Le contrat",
+      "apposé",
+      "sur lequel",
+      "nous avons",
+      "notre signature",
+      "est valable",
+      "cinq ans",
+      "."
+    ],
+    "correctOrder": [
+      "Le contrat",
+      "sur lequel",
+      "nous avons",
+      "apposé",
+      "notre signature",
+      "est valable",
+      "pour",
+      "cinq ans",
+      "."
+    ],
+    "explanation": "'Sur lequel' ilgi zamiri 'le contrat' sözcüğünün hemen ardından gelir ve yan cümleyi ana yükleme bağlar."
+  },
+  {
+    "id": "B2.1-WO-006",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak edilgen alternatifli cümleyi oluşturun. (Anlam: Müşterimiz dün akşam dolandırıldı.)",
+    "tokens": [
+      "hier soir",
+      "Notre client",
+      "arnaquer",
+      "fait",
+      "s'est",
+      "par téléphone",
+      "."
+    ],
+    "correctOrder": [
+      "Notre client",
+      "s'est",
+      "fait",
+      "arnaquer",
+      "par téléphone",
+      "hier soir",
+      "."
+    ],
+    "explanation": "'Se faire + mastar' yapısında yardımcı fiil 's'est' ardından 'fait' ve mastar 'arnaquer' gelir."
+  },
+  {
+    "id": "B2.1-WO-007",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak resmî edilgen alternatifli cümleyi oluşturun. (Anlam: Araştırmacıya yeni bir görev verildi.)",
+    "tokens": [
+      "une nouvelle",
+      "La chercheuse",
+      "confier",
+      "vu",
+      "s'est",
+      "mission",
+      "."
+    ],
+    "correctOrder": [
+      "La chercheuse",
+      "s'est",
+      "vu",
+      "confier",
+      "une nouvelle",
+      "mission",
+      "."
+    ],
+    "explanation": "Resmî 'se voir confier + ad' yapısında 'vu' ortacı sabit kalır ve doğrudan ardından mastar gelir."
+  },
+  {
+    "id": "B2.1-WO-008",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak dolaylı anlatım cümlesini oluşturun. (Anlam: Müdür toplantının ertesi gün başlayacağını söyledi.)",
+    "tokens": [
+      "que",
+      "commencerait",
+      "Le directeur",
+      "la réunion",
+      "a indiqué",
+      "le lendemain",
+      "."
+    ],
+    "correctOrder": [
+      "Le directeur",
+      "a indiqué",
+      "que",
+      "la réunion",
+      "commencerait",
+      "le lendemain",
+      "."
+    ],
+    "explanation": "Geçmiş aktarma fiili 'a indiqué' sonrası gelecek eylem 'commencerait' ve zaman zarfı 'le lendemain' ile aktarılır."
+  },
+  {
+    "id": "B2.1-WO-009",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak pişmanlık cümlesini oluşturun. (Anlam: Bu kadar acele karar vermemiş olmayı dilerdim.)",
+    "tokens": [
+      "décidé",
+      "J'aurais",
+      "pas",
+      "ne",
+      "si vite",
+      "préféré",
+      "avoir",
+      "."
+    ],
+    "correctOrder": [
+      "J'aurais",
+      "préféré",
+      "ne",
+      "pas",
+      "avoir",
+      "décidé",
+      "si vite",
+      "."
+    ],
+    "explanation": "Geçmiş mastarın olumsuzunda 'ne pas' bloğu 'avoir' yardımcı fiilinin önüne gelir: 'ne pas avoir décidé'."
+  },
+  {
+    "id": "B2.1-WO-010",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Katılmayı unuttuğum toplantı iptal edilmiş.)",
+    "tokens": [
+      "à laquelle",
+      "a été",
+      "La réunion",
+      "d'assister",
+      "j'ai oublié",
+      "annulée",
+      "."
+    ],
+    "correctOrder": [
+      "La réunion",
+      "à laquelle",
+      "j'ai oublié",
+      "d'assister",
+      "a été",
+      "annulée",
+      "."
+    ],
+    "explanation": "'Assister à' fiili dişil tekil 'la réunion' ismine 'à laquelle' ilgi zamiriyle bağlanır."
+  },
+  {
+    "id": "B2.1-WO-011",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Evden erken çıkmış olmasına rağmen treni kaçırdı.)",
+    "tokens": [
+      "tôt",
+      "Bien qu'il",
+      "le train",
+      "parti",
+      "soit",
+      "il a raté",
+      "de chez lui,",
+      "."
+    ],
+    "correctOrder": [
+      "Bien qu'il",
+      "soit",
+      "parti",
+      "tôt",
+      "de chez lui,",
+      "il a raté",
+      "le train",
+      "."
+    ],
+    "explanation": "'Bien que' bağlacı sonrası geçmiş eylem 'subjonctif passé' (soit parti) ile kurulur ve virgülün ardından ana cümle gelir."
+  },
+  {
+    "id": "B2.1-WO-012",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: İki gün önce belgeleri imzaladığını söyledi.)",
+    "tokens": [
+      "qu'elle",
+      "deux jours",
+      "Elle",
+      "les documents",
+      "signé",
+      "avait",
+      "a affirmé",
+      "plus tôt",
+      "."
+    ],
+    "correctOrder": [
+      "Elle",
+      "a affirmé",
+      "qu'elle",
+      "avait",
+      "signé",
+      "les documents",
+      "deux jours",
+      "plus tôt",
+      "."
+    ],
+    "explanation": "Dolaylı anlatımda 'il y a deux jours' ifadesi 'deux jours plus tôt' ve fiil 'plus-que-parfait' olur."
+  },
+  {
+    "id": "B2.1-WO-013",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Eğer siz bize yardım etmeseydiniz başarısız olurduk.)",
+    "tokens": [
+      "vous",
+      "On",
+      "si",
+      "échoué",
+      "pas aidés",
+      "aurait",
+      "aviez",
+      "ne nous",
+      "."
+    ],
+    "correctOrder": [
+      "On",
+      "aurait",
+      "échoué",
+      "si",
+      "vous",
+      "ne nous",
+      "aviez",
+      "pas aidés",
+      "."
+    ],
+    "explanation": "'On aurait échoué si...' yapısında olumsuz 'plus-que-parfait' 'ne nous aviez pas aidés' biçiminde kurulur."
+  },
+  {
+    "id": "B2.1-WO-014",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Müzenin yakınında bulunduğu meydan yayalara ayrılmıştır.)",
+    "tokens": [
+      "près",
+      "est",
+      "La place",
+      "se situe",
+      "de laquelle",
+      "piétonne",
+      "le musée",
+      "."
+    ],
+    "correctOrder": [
+      "La place",
+      "près",
+      "de laquelle",
+      "se situe",
+      "le musée",
+      "est",
+      "piétonne",
+      "."
+    ],
+    "explanation": "'Près de' bileşik edatı dişil tekil 'la place' ardından 'près de laquelle' şeklinde yer alır."
+  },
+  {
+    "id": "B2.1-WO-015",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Tüm raporların dün akşam teslim edilmiş olmasından şüpheliyim.)",
+    "tokens": [
+      "tous les rapports",
+      "aient",
+      "Je",
+      "hier soir",
+      "doute",
+      "remis",
+      "été",
+      "que",
+      "."
+    ],
+    "correctOrder": [
+      "Je",
+      "doute",
+      "que",
+      "tous les rapports",
+      "aient",
+      "été",
+      "remis",
+      "hier soir",
+      "."
+    ],
+    "explanation": "Edilgen 'subjonctif passé' yapısı 'aient été + participe passé' sırasıyla kurulur."
+  },
+  {
+    "id": "B2.1-WO-016",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Bana bu konuyu açmaman gerekirdi.)",
+    "tokens": [
+      "aborder",
+      "Tu",
+      "ce sujet",
+      "n'aurais",
+      "pas",
+      "avec moi",
+      "dû",
+      "."
+    ],
+    "correctOrder": [
+      "Tu",
+      "n'aurais",
+      "pas",
+      "dû",
+      "aborder",
+      "ce sujet",
+      "avec moi",
+      "."
+    ],
+    "explanation": "Geçmişe dönük eleştiri 'n'aurais pas dû + mastar' dizilimiyle kurulur."
+  },
+  {
+    "id": "B2.1-WO-017",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Büyük şirketlerin vergi yasalarına uyup uymadığını sordular.)",
+    "tokens": [
+      "aux nouvelles",
+      "les entreprises",
+      "On",
+      "normes",
+      "si",
+      "a demandé",
+      "se plieraient",
+      "."
+    ],
+    "correctOrder": [
+      "On",
+      "a demandé",
+      "si",
+      "les entreprises",
+      "se plieraient",
+      "aux nouvelles",
+      "normes",
+      "."
+    ],
+    "explanation": "Dolaylı evet/hayır sorusu 'si' bağlacıyla bağlanır ve geçmiş zaman uyumundan dolayı fiil 'conditionnel présent' olur."
+  },
+  {
+    "id": "B2.1-WO-018",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Kendisine verilen tüm sorumlulukları hakkıyla yerine getirdi.)",
+    "tokens": [
+      "Il",
+      "ont été",
+      "rempli",
+      "a",
+      "les missions",
+      "confiées",
+      "toutes",
+      "qui lui",
+      "."
+    ],
+    "correctOrder": [
+      "Il",
+      "a",
+      "rempli",
+      "toutes",
+      "les missions",
+      "qui lui",
+      "ont été",
+      "confiées",
+      "."
+    ],
+    "explanation": "'Qui lui ont été confiées' edilgen ilgi cümlesinde ortaç dişil çoğul 'missions' ile uyumlanır."
+  },
+  {
+    "id": "B2.1-WO-019",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Onsuz bu sonuca ulaşamayacağımız uzman bize danışmanlık yaptı.)",
+    "tokens": [
+      "L'expert",
+      "nous a conseillés",
+      "nous n'aurions",
+      "sans lequel",
+      "pas abouti",
+      "."
+    ],
+    "correctOrder": [
+      "L'expert",
+      "sans lequel",
+      "nous n'aurions",
+      "pas abouti",
+      "nous a conseillés",
+      "."
+    ],
+    "explanation": "'L'expert sans lequel...' yan cümlesi araya girer ve ardından ana yüklem 'nous a conseillés' gelir."
+  },
+  {
+    "id": "B2.1-WO-020",
+    "subLevel": "B2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Bir gün önce yaşanan gecikmeden dolayı özür diledi.)",
+    "tokens": [
+      "du retard",
+      "s'est",
+      "survenu",
+      "Il",
+      "la veille",
+      "excusé",
+      "."
+    ],
+    "correctOrder": [
+      "Il",
+      "s'est",
+      "excusé",
+      "du retard",
+      "survenu",
+      "la veille",
+      "."
+    ],
+    "explanation": "Dolaylı anlatım veya geçmiş anlatımda 'bir gün önce' karşılığı 'la veille' cümle sonunda yer alır."
+  },
+  {
+    "id": "B2.1-MT-001",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Üçüncü tip ve karma koşul cümlelerinin başlangıçlarını uygun sonuçlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Si j'avais écouté ton conseil,",
+        "right": "je n'aurais pas commis cette erreur."
+      },
+      {
+        "left": "Si elle avait obtenu ce diplôme en 2020,",
+        "right": "elle exercerait aujourd'hui comme avocate."
+      },
+      {
+        "left": "Si nous étions plus organisés de nature,",
+        "right": "nous aurions rendu ce dossier la semaine dernière."
+      },
+      {
+        "left": "S'il avait pris le dernier TGV,",
+        "right": "il serait déjà rentré chez lui hier soir."
+      }
+    ],
+    "explanation": "Koşul cümlelerinde zaman ve kip seçimi (conditionnel passé veya présent), sonucun geçmişte mi bugünde mi olduğuna bağlıdır."
+  },
+  {
+    "id": "B2.1-MT-002",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Fiil + edat öbeklerini uygun bileşik ilgi zamiriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "le projet (penser à)",
+        "right": "auquel"
+      },
+      {
+        "left": "la réforme (s'opposer à)",
+        "right": "à laquelle"
+      },
+      {
+        "left": "les critères (se fier à)",
+        "right": "auxquels"
+      },
+      {
+        "left": "les conditions (dépendre de)",
+        "right": "desquelles"
+      }
+    ],
+    "explanation": "Bileşik ilgi zamirleri öncül ismin cinsiyetine, sayısına ve fiilin aldığı edata (à veya de) göre biçimlenir."
+  },
+  {
+    "id": "B2.1-MT-003",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Doğrudan anlatımdaki zaman ifadelerini geçmiş zamanlı dolaylı anlatım karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "hier",
+        "right": "la veille"
+      },
+      {
+        "left": "demain",
+        "right": "le lendemain"
+      },
+      {
+        "left": "aujourd'hui",
+        "right": "ce jour-là"
+      },
+      {
+        "left": "il y a trois jours",
+        "right": "trois jours plus tôt"
+      }
+    ],
+    "explanation": "Aktarma fiili geçmiş zamanda olduğunda zaman belirteçleri referans noktasına göre kaydırılır."
+  },
+  {
+    "id": "B2.1-MT-004",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Subjonctif passé başlangıçlarını en uygun tamamlayıcılarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Je regrette que Pauline",
+        "right": "ne soit pas venue à la cérémonie."
+      },
+      {
+        "left": "Il est surprenant que les ministres",
+        "right": "aient trouvé un compromis si vite."
+      },
+      {
+        "left": "Nous partirons avant que l'orage",
+        "right": "n'ait éclaté sur la côte."
+      },
+      {
+        "left": "Bien que tu",
+        "right": "aies fourni beaucoup d'efforts, le seuil n'est pas atteint."
+      }
+    ],
+    "explanation": "Subjonctif passé öznelerin kişi/sayı özelliklerine ve yardımcı fiil (avoir/être) uyumuna dikkat eder."
+  },
+  {
+    "id": "B2.1-MT-005",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Edilgen alternatif yapılarını kullanım bağlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "se faire licencier",
+        "right": "İstenmeyen bir durumu yaşamak (günlük/nötr edilgen)"
+      },
+      {
+        "left": "se voir attribuer une prime",
+        "right": "Resmî ve kurumsal bağlamda bir hak/görev almak"
+      },
+      {
+        "left": "On nous a informés du report.",
+        "right": "Kişiye yönelen dolaylı eylemi doğal yoldan aktarmak"
+      },
+      {
+        "left": "Ce produit s'exporte bien.",
+        "right": "Nesnenin genel eğilimini dönüşlü fiille ifade etmek"
+      }
+    ],
+    "explanation": "Fransızca edilgen çatı yerine 'se faire', 'se voir', 'on' ve dönüşlü yapıları üslup ve anlama göre kullanır."
+  },
+  {
+    "id": "B2.1-MT-006",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Doğrudan söylem kiplerini geçmiş zamanlı dolaylı anlatım zamanlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "« Je suis prête. »",
+        "right": "Elle a dit qu'elle était prête."
+      },
+      {
+        "left": "« J'ai déjà signé. »",
+        "right": "Elle a dit qu'elle avait déjà signé."
+      },
+      {
+        "left": "« Je viendrai demain. »",
+        "right": "Elle a dit qu'elle viendrait le lendemain."
+      },
+      {
+        "left": "« Partez tout de suite ! »",
+        "right": "Elle nous a ordonné de partir tout de suite."
+      }
+    ],
+    "explanation": "Dolaylı anlatımda présent -> imparfait, passé composé -> plus-que-parfait, futur -> conditionnel présent ve impératif -> de + mastar olur."
+  },
+  {
+    "id": "B2.1-MT-007",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Bileşik edatları uygun örnek cümle yapılarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "à côté duquel",
+        "right": "Yanında park bulunan müze (le parc)"
+      },
+      {
+        "left": "grâce à laquelle",
+        "right": "Sayesinde başardığımız yöntem (la méthode)"
+      },
+      {
+        "left": "à travers lesquels",
+        "right": "İçinden geçtiğimiz tüneller (les tunnels)"
+      },
+      {
+        "left": "parmi lesquelles",
+        "right": "Aralarından seçim yaptığımız öneriler (les propositions)"
+      }
+    ],
+    "explanation": "Edat + lequel biçimleri öncülün cinsiyet ve sayısına göre eksiksiz uyum gösterir."
+  },
+  {
+    "id": "B2.1-MT-008",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Geçmişe dönük ifade türlerini Fransızca karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Keşke/Pişmanlık bildirimi",
+        "right": "Si seulement j'avais vérifié l'adresse !"
+      },
+      {
+        "left": "Sitem ve eleştiri",
+        "right": "Tu aurais pu me prévenir plus tôt."
+      },
+      {
+        "left": "Geçmişte kaçırılmış fırsat",
+        "right": "Nous aurions pu obtenir ce contrat."
+      },
+      {
+        "left": "Yerine getirilmemiş varsayımsal sonuç",
+        "right": "Le pont ne se serait pas effondré."
+      }
+    ],
+    "explanation": "Conditionnel passé ve 'si seulement + plus-que-parfait' geçmişe dair pişmanlık, sitem ve varsayımları anlatır."
+  },
+  {
+    "id": "B2.1-MT-009",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "'Se faire' ile kurulan yaygın edilgen deyimleri anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "se faire arnaquer",
+        "right": "Dolandırılmak"
+      },
+      {
+        "left": "se faire gronder",
+        "right": "Azarlanmak"
+      },
+      {
+        "left": "se faire rembourser",
+        "right": "Ücret iadesi almak"
+      },
+      {
+        "left": "se faire opérer",
+        "right": "Ameliyat olmak"
+      }
+    ],
+    "explanation": "'Se faire + mastar' hem istenmeyen olayları hem de başkasına yaptırılan işlemleri ifade edebilir."
+  },
+  {
+    "id": "B2.1-MT-010",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İlgi zamiri cümlelerini doğru tamamlama parçalarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Le sujet à propos duquel",
+        "right": "nous avons débattu est sensible."
+      },
+      {
+        "left": "L'entreprise sans laquelle",
+        "right": "ce salon n'existerait pas ferme ses portes."
+      },
+      {
+        "left": "Les lois auxquelles",
+        "right": "ce secteur est soumis sont strictes."
+      },
+      {
+        "left": "Le dossier dont",
+        "right": "j'ai besoin se trouve dans le coffre."
+      }
+    ],
+    "explanation": "Yalın 'de' edatlı fiillerde 'dont', 'à propos de' gibi bileşik edatlarda ise 'duquel' kullanılır."
+  },
+  {
+    "id": "B2.1-MT-011",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Zaman uyumu gerektiren aktarma cümlelerini doğru sonlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Il m'avait promis qu'il",
+        "right": "me rappellerait dans l'heure."
+      },
+      {
+        "left": "Elle a avoué qu'elle",
+        "right": "s'était trompée de destinataire."
+      },
+      {
+        "left": "Le guide nous a expliqué que le château",
+        "right": "datait du XVe siècle."
+      },
+      {
+        "left": "Ils ont prévenu que la route",
+        "right": "aurait été dégagée avant le soir."
+      }
+    ],
+    "explanation": "Dolaylı anlatımda 'conditionnel présent' gelecek zamanı, 'conditionnel passé' ise 'futur antérieur'ü karşılar."
+  },
+  {
+    "id": "B2.1-MT-012",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Resmî 'se voir + mastar' ifadelerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "se voir refuser un visa",
+        "right": "Vize başvurusu reddedilmek"
+      },
+      {
+        "left": "se voir confier un projet",
+        "right": "Bir proje sorumluluğu verilmek"
+      },
+      {
+        "left": "se voir infliger une amende",
+        "right": "Para cezasına çarptırılmak"
+      },
+      {
+        "left": "se voir accorder un délai",
+        "right": "Ek süre tanınmak"
+      }
+    ],
+    "explanation": "Resmî ve hukuki metinlerde bu dört yapı standart edilgen anlatımın yerini tutar."
+  },
+  {
+    "id": "B2.1-MT-013",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Subjonctif passé yapısındaki yardımcı fiil seçimlerini fiillerle eşleştirin.",
+    "pairs": [
+      {
+        "left": "qu'elles soient devenues",
+        "right": "Durum değişikliği bildiren 'être' fiili"
+      },
+      {
+        "left": "qu'ils se soient aperçus",
+        "right": "Dönüşlü fiil ('être' ile çekimlenir)"
+      },
+      {
+        "left": "que nous ayons compris",
+        "right": "Geçişli fiil ('avoir' ile çekimlenir)"
+      },
+      {
+        "left": "qu'elle ait été élue",
+        "right": "Edilgen geçmiş istek/duygu yapısı"
+      }
+    ],
+    "explanation": "Subjonctif passé kurulurken basit fiiller avoir/être, dönüşlü fiiller daima être, edilgen yapılar ise 'avoir été + p.p.' alır."
+  },
+  {
+    "id": "B2.1-MT-014",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Dolaylı anlatım aktarma fiillerini kattıkları anlam nüansıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "prétendre que",
+        "right": "Şüpheyle karşılanan bir iddiada bulunmak"
+      },
+      {
+        "left": "admettre que",
+        "right": "İsteksizce de olsa bir gerçeği kabul etmek"
+      },
+      {
+        "left": "signaler que",
+        "right": "Önemli bir duruma veya soruna dikkat çekmek"
+      },
+      {
+        "left": "jurer que",
+        "right": "Bir şeyin doğruluğuna kesin söz vermek"
+      }
+    ],
+    "explanation": "B2 düzeyinde 'dire' yerine anlam yükü belirgin aktarma fiilleri kullanmak anlatımı zenginleştirir."
+  },
+  {
+    "id": "B2.1-MT-015",
+    "subLevel": "B2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümle başlarını doğru zaman/kip gereksinimleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "J'aurais souhaité que",
+        "right": "tu aies pris le temps de relire."
+      },
+      {
+        "left": "Si seulement nous",
+        "right": "avions anticipé cette crise."
+      },
+      {
+        "left": "La collègue avec laquelle",
+        "right": "j'ai collaboré a été promue."
+      },
+      {
+        "left": "On m'avait assuré que",
+        "right": "le colis arriverait avant midi."
+      }
+    ],
+    "explanation": "İstek kipi sonrası geçmişte subjonctif passé, 'si seulement' ile plus-que-parfait, geçmiş aktarımda conditionnel présent kullanılır."
+  },
+  {
+    "id": "B2.1-ES-001",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Si j'aurais su",
+      "que la route était bloquée,",
+      "j'aurais emprunté",
+      "un autre itinéraire."
+    ],
+    "errorIndex": 0,
+    "correction": "Si j'avais su",
+    "explanation": "Koşul bildiren 'si' bağlacından hemen sonra asla 'conditionnel' gelmez; 'plus-que-parfait' (Si j'avais su) kullanılır."
+  },
+  {
+    "id": "B2.1-ES-002",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Je suis vraiment désolé",
+      "que votre équipe",
+      "n'a pas pu terminer",
+      "le prototype à temps."
+    ],
+    "errorIndex": 2,
+    "correction": "n'ait pas pu terminer",
+    "explanation": "Üzüntü bildiren 'être désolé que' kalıbı 'subjonctif' gerektirir; geçmiş eylemde 'n'ait pas pu' kullanılır."
+  },
+  {
+    "id": "B2.1-ES-003",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le rapport scientifique",
+      "à propos dont",
+      "la ministre s'est exprimée",
+      "sera publié demain matin."
+    ],
+    "errorIndex": 1,
+    "correction": "à propos duquel",
+    "explanation": "'À propos de' bileşik edatından sonra 'dont' değil, eril tekil isim için 'duquel' bileşik ilgi zamiri gelmelidir."
+  },
+  {
+    "id": "B2.1-ES-004",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Pendant son voyage,",
+      "Maëlle s'est faite voler",
+      "son appareil photo",
+      "dans un café très fréquenté."
+    ],
+    "errorIndex": 1,
+    "correction": "Maëlle s'est fait voler",
+    "explanation": "'Se faire + mastar' yapısında 'fait' geçmiş zaman ortacı özneye göre asla uyumlanmaz."
+  },
+  {
+    "id": "B2.1-ES-005",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le responsable m'a confirmé",
+      "lundi dernier que",
+      "le nouveau contrat",
+      "sera signé le lendemain."
+    ],
+    "errorIndex": 3,
+    "correction": "serait signé le lendemain.",
+    "explanation": "Geçmiş zamanlı aktarma ('a confirmé') ve 'le lendemain' ile birlikte 'conditionnel présent' (serait signé) gerekir."
+  },
+  {
+    "id": "B2.1-ES-006",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les ressources financières",
+      "sur lesquelles le projet",
+      "a pu démarrer",
+      "proviennent d'un fonds régional."
+    ],
+    "errorIndex": 1,
+    "correction": "grâce auxquelles le projet",
+    "explanation": "Bir projenin başlamasını sağlayan kaynaklardan söz ederken 'sur lesquelles' değil 'grâce auxquelles' veya 'avec lesquelles' kullanılır."
+  },
+  {
+    "id": "B2.1-ES-007",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Avant que les invités",
+      "sont arrivés au restaurant,",
+      "le serveur avait déjà",
+      "préparé toutes les tables."
+    ],
+    "errorIndex": 1,
+    "correction": "ne soient arrivés au restaurant,",
+    "explanation": "'Avant que' bağlacı daima 'subjonctif' ister; burada 'ne soient arrivés' veya 'soient arrivés' gerekir."
+  },
+  {
+    "id": "B2.1-ES-008",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Si nous avions vérifié",
+      "les chiffres plus tôt,",
+      "nous ne devons pas",
+      "refaire ce bilan aujourd'hui."
+    ],
+    "errorIndex": 2,
+    "correction": "nous ne devrions pas",
+    "explanation": "Geçmiş koşulun ('avions vérifié') bugünkü sonucunu anlatan karma koşulda şimdiki zaman yerine 'conditionnel présent' (devrions) kullanılır."
+  },
+  {
+    "id": "B2.1-ES-009",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "L'entreprise s'est vue",
+      "refuser le permis",
+      "de construire par",
+      "la commission municipale."
+    ],
+    "errorIndex": 0,
+    "correction": "L'entreprise s'est vu",
+    "explanation": "'Se voir refuser quelque chose' yapısında 'se' dolaylı nesne olduğu için 'vu' ortacı dişil özneyle uyumlanmaz."
+  },
+  {
+    "id": "B2.1-ES-010",
+    "subLevel": "B2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Mon collègue a prétendu",
+      "qu'il avait fini",
+      "le rapport d'audit",
+      "hier avant midi."
+    ],
+    "errorIndex": 3,
+    "correction": "la veille avant midi.",
+    "explanation": "Geçmiş zamanlı dolaylı anlatımda 'hier' zaman belirteci 'la veille' olarak değiştirilmelidir."
+  },
+  {
+    "id": "B2.1-DR-001",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Si le conseil d'administration avait approuvé le budget de rénovation en janvier, le théâtre municipal accueillerait déjà du public ce printemps. »",
+    "prompt": "Bu cümleden çıkarılabilecek en doğru sonuç nedir?",
+    "options": [
+      "Yönetim kurulu bütçeyi Ocak ayında onaylamadığı için tiyatro şu an henüz seyirci ağırlayamıyor.",
+      "Tiyatro yenileme çalışmaları Ocak ayında tamamlanıp baharda açılmıştır.",
+      "Yönetim kurulu bütçeyi onaylamasına rağmen seyirci gelmemiştir.",
+      "Tiyatronun yenilenmesi önümüzdeki kış başlayacaktır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Karma koşul cümlesi, geçmişte gerçekleşmeyen onayın bugünkü olumsuz sonucunu anlatır."
+  },
+  {
+    "id": "B2.1-DR-002",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Lucie : « Je ne comprends pas pourquoi le fournisseur nous a facturé ces frais supplémentaires. »\nAntoine : « Tu aurais dû exiger un devis détaillé avant de valider la commande. »",
+    "prompt": "Antoine'ın Lucie'ye yönelik tutumu nedir?",
+    "options": [
+      "Tedarikçinin haklı olduğunu savunmaktadır.",
+      "Lucie'ye siparişi onaylamadan önce ayrıntılı fiyat teklifi istemediği için sitem etmektedir.",
+      "Ek ücretlerin faturadan otomatik olarak silineceğini söylemektedir.",
+      "Lucie'den hemen yeni bir sipariş vermesini istemektedir."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Tu aurais dû + mastar' geçmişte yapılmamış bir eylem hakkında eleştiri ve sitem ifade eder."
+  },
+  {
+    "id": "B2.1-DR-003",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Après des mois d'attente, la coopérative agricole s'est vu attribuer l'autorisation sans laquelle elle n'aurait pas pu commercialiser ses produits biologiques. »",
+    "prompt": "Tarım kooperatifiyle ilgili hangisi doğrudur?",
+    "options": [
+      "Organik ürün satma başvurusu kesin olarak reddedilmiştir.",
+      "İzni aylardır elinde tuttuğu için satışlara çoktan başlamıştır.",
+      "Uzun bekleyişin ardından organik ürünlerini satabilmesi için zorunlu olan izni almıştır.",
+      "İzin belgesine gerek kalmadan ürünlerini pazara sunmuştur."
+    ],
+    "correctIndex": 2,
+    "explanation": "'S'est vu attribuer' iznin verildiğini, 'sans laquelle...' ise bu iznin satış için şart olduğunu belirtir."
+  },
+  {
+    "id": "B2.1-DR-004",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Camille : « Tu crois que Paul a déjà envoyé les invitations pour le colloque ? »\nNadia : « J'en doute, bien qu'il m'ait assuré la veille qu'il s'en occuperait le lendemain matin. »",
+    "prompt": "Nadia'nın söylediklerine göre Paul ne zaman ilgileneceğini söylemiştir?",
+    "options": [
+      "Bir hafta sonraki toplantıdan sonra",
+      "Aynı akşam mesai bitiminde",
+      "Davetiyeleri bir gün önce gönderdiğini ileri sürmüştür.",
+      "Bir gün önce, ertesi sabah davetiyelerle ilgileneceğine söz vermiştir; ancak Nadia hâlâ şüphe duymaktadır."
+    ],
+    "correctIndex": 3,
+    "explanation": "'La veille' (bir gün önce) ve 'le lendemain matin' (ertesi sabah) dolaylı zaman uyumu, 'j'en doute' ise şüpheyi gösterir."
+  },
+  {
+    "id": "B2.1-DR-005",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Bien que les ingénieurs aient corrigé la faille principale dès mardi, l'accès à la plateforme est resté restreint jusqu'à ce que les tests complets soient validés. »",
+    "prompt": "Platforma erişim neden Çarşamba veya sonrasına kadar kısıtlı kalmıştır?",
+    "options": [
+      "Ana açık Salı günü giderilmiş olsa da kapsamlı testlerin onaylanması beklenmiştir.",
+      "Mühendisler ana açığı hiç tespit edememiştir.",
+      "Platform Salı gününden beri tamamen kapatılmıştır.",
+      "Kullanıcılar testlere katılmayı reddetmiştir."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Bien que ... aient corrigé' açığın giderildiğini, 'jusqu'à ce que ...' ise test onayının beklendiğini gösterir."
+  },
+  {
+    "id": "B2.1-DR-006",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Client : « Ce quartier me paraît très sûr, je ne risque rien ici. »\nRéceptionniste : « En général oui, mais deux touristes se sont fait voler leur sac à dos la semaine dernière près de la gare. »",
+    "prompt": "Resepsiyon görevlisinin verdiği bilginin amacı nedir?",
+    "options": [
+      "Bölgenin tamamen güvensiz olduğunu söyleyerek oteli terk etmesini istemek",
+      "Genelde güvenli olsa da yakın zamanda yaşanan hırsızlıklara dikkat çekerek müşteriyi uyarmak",
+      "Çantaların istasyonda kaybolduğunu ve polis tarafından bulunduğunu anlatmak",
+      "Müşterinin sırt çantasını resepsiyona bırakmasını yasaklamak"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Se sont fait voler' edilgen yapısı yakın zamandaki olumsuz olayı aktararak nazik bir uyarı işlevi görür."
+  },
+  {
+    "id": "B2.1-DR-007",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Le rapporteur a précisé que les subventions auxquelles les associations avaient postulé deux mois plus tôt seraient versées en deux tranches. »",
+    "prompt": "Metne göre derneklerin başvurduğu destekler hakkında hangisi doğrudur?",
+    "options": [
+      "Başvurular iki ay sonra açılacaktır.",
+      "Destekler tek seferde ve nakit olarak ödenmiştir.",
+      "İki ay önce başvurulan ödeneklerin iki taksitte yatırılacağı belirtilmiştir.",
+      "Dernekler ödeneklere başvurmayı unutmuştur."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Auxquelles les associations avaient postulé deux mois plus tôt' önceden yapılan başvuruyu, 'seraient versées' gelecek ödemeyi bildirir."
+  },
+  {
+    "id": "B2.1-DR-008",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Sébastien : « On t'a finalement confié la coordination du festival ? »\nInès : « Pas encore ; on m'a fait savoir que la décision dépendrait du budget culturel voté vendredi. »",
+    "prompt": "Inès görevlendirme hakkında ne açıklamaktadır?",
+    "options": [
+      "Festival koordinatörlüğüne kesin olarak atandığını",
+      "Görevi kendisinin reddettiğini",
+      "Festivalin Cuma günü iptal edildiğini",
+      "Kararın Cuma günü oylanacak kültür bütçesine bağlı olduğunun kendisine bildirildiğini"
+    ],
+    "correctIndex": 3,
+    "explanation": "'On m'a fait savoir que...' doğal edilgen anlatımla kararın Cuma günkü bütçe oylamasına bağlı olduğunu bildirir."
+  },
+  {
+    "id": "B2.1-DR-009",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Il est peu probable que la délégation soit arrivée à Genève avant la tombée de la nuit, compte tenu du retard annoncé à l'aéroport. »",
+    "prompt": "Heyetin Cenevre'ye varışıyla ilgili yazarın görüşü nedir?",
+    "options": [
+      "Havaalanındaki gecikme nedeniyle heyetin hava kararmadan önce varmış olması pek olası değildir.",
+      "Heyet gün batımından çok önce Cenevre'ye ulaşmıştır.",
+      "Uçuş tamamen iptal edildiği için heyet yola hiç çıkmamıştır.",
+      "Havaalanında hiçbir gecikme yaşanmamıştır."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Il est peu probable que ... soit arrivée' ifadesi, geçmişte gerçekleşmiş olması beklenen varışla ilgili düşük olasılık belirtir."
+  },
+  {
+    "id": "B2.1-DR-010",
+    "subLevel": "B2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Directrice : « Pourquoi ce dossier n'est-il toujours pas archivé ? »\nAssistant : « Si vous n'étiez pas aussi exigeante sur les annexes juridiques, je l'aurais déjà classé hier. »",
+    "prompt": "Asistanın yanıtı nasıl bir koşul ilişkisi kurmaktadır?",
+    "options": [
+      "Dosyanın dün zaten arşivlendiğini iddia etmektedir.",
+      "Müdürün hukuki ekler konusunda genel olarak bu kadar titiz olmamasını öne sürerek dosyanın dün tamamlanamamış olmasını ona bağlamaktadır.",
+      "Hukuki eklerin tamamen gereksiz olduğunu kabul ettirmiştir.",
+      "Dosyayı yarın arşivleyeceğine söz vermektedir."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Si vous n'étiez pas (imparfait) ... je l'aurais classé (conditionnel passé)' kalıbı sürekli bir tutumun geçmişteki eyleme etkisini ifade eder."
+  }
+]

@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "B1.1-MC-001",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Quand je suis arrivé chez Paul, il ___ déjà préparé le dîner.",
+    "options": ["avait", "a", "était", "avait été"],
+    "correctIndex": 0,
+    "explanation": "Geçmişteki başka bir eylemden önce tamamlanmış olan eylemler için plus-que-parfait (avait préparé) kullanılır."
+  },
+  {
+    "id": "B1.1-MC-002",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Pendant que Marie ___ la vaisselle, son téléphone a sonné.",
+    "options": ["a fait", "faisait", "avait fait", "fera"],
+    "correctIndex": 1,
+    "explanation": "Geçmişte devam etmekte olan ve başka bir olayla kesilen arka plan eylemleri imparfait ile anlatılır."
+  },
+  {
+    "id": "B1.1-MC-003",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Claire était très déçue parce que ses amies ___ sans l'attendre.",
+    "options": ["sont parties", "partaient", "étaient parties", "avaient parti"],
+    "correctIndex": 2,
+    "explanation": "'Partir' fiili être yardımcı fiili alır; plus-que-parfait çekiminde dişil çoğul özneye göre 'étaient parties' olur."
+  },
+  {
+    "id": "B1.1-MC-004",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'année dernière, nous ___ au bureau à vélo tous les matins.",
+    "options": ["sommes allés", "irons", "étions allés", "allions"],
+    "correctIndex": 3,
+    "explanation": "Geçmişteki düzenli alışkanlıkları ifade etmek için imparfait (allions) kullanılır."
+  },
+  {
+    "id": "B1.1-MC-005",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les photos ___ tu m'as envoyées de Marseille sont magnifiques.",
+    "options": ["que", "qui", "dont", "où"],
+    "correctIndex": 0,
+    "explanation": "Dolaysız nesne (COD) konumundaki ilgi zamiri olarak 'que' kullanılır ve bileşik zamanda ortaç bununla uyumludur."
+  },
+  {
+    "id": "B1.1-MC-006",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Voici le documentaire ___ je te parlais hier soir.",
+    "options": ["qui", "que", "dont", "où"],
+    "correctIndex": 2,
+    "explanation": "'Parler de quelque chose' yapısı 'de' edatı aldığı için ilgi zamiri olarak 'dont' seçilir."
+  },
+  {
+    "id": "B1.1-MC-007",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La collègue ___ organise cette conférence travaille à Lyon.",
+    "options": ["qu'", "que", "qui", "dont"],
+    "correctIndex": 2,
+    "explanation": "Özneyi niteleyen ilgi zamiri 'qui' ünlüyle başlayan bir fiilden önce bile asla kesme işaretiyle kısaltılmaz."
+  },
+  {
+    "id": "B1.1-MC-008",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Je me souviendrai toujours du jour ___ nous avons obtenu notre diplôme.",
+    "options": ["que", "qui", "dont", "où"],
+    "correctIndex": 3,
+    "explanation": "Mekânın yanı sıra belirli bir zamanı ('le jour') nitelemek için de 'où' ilgi zamiri kullanılır."
+  },
+  {
+    "id": "B1.1-MC-009",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "C'est un écrivain ___ les romans ont été traduits dans trente langues.",
+    "options": ["qui", "dont", "que", "où"],
+    "correctIndex": 1,
+    "explanation": "İyelik bildiren 'les romans de cet écrivain' ilişkisi 'dont' ilgi zamiriyle kurulur."
+  },
+  {
+    "id": "B1.1-MC-010",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "— Tu as rendu son passeport à Julien ? — Oui, je ___ ai rendu ce matin.",
+    "options": ["le lui", "lui le", "me le", "le leur"],
+    "correctIndex": 0,
+    "explanation": "3. şahıs zamirlerinde dolaysız nesne zamiri (le) her zaman dolaylı nesne zamirinden (lui) önce gelir."
+  },
+  {
+    "id": "B1.1-MC-011",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "— Peux-tu prêter ta calculatrice à Lucas ? — D'accord, je ___ prête après le cours.",
+    "options": ["lui la", "la lui", "le lui", "la leur"],
+    "correctIndex": 1,
+    "explanation": "'Ta calculatrice' dişil tekil olduğu için 'la', 'à Lucas' ise tekil kişi olduğu için 'lui' zamiriyle 'la lui' biçiminde kullanılır."
+  },
+  {
+    "id": "B1.1-MC-012",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "— Avez-vous envoyé les invitations aux clients ? — Oui, nous ___ avons déjà envoyées.",
+    "options": ["les lui", "leur les", "nous les", "les leur"],
+    "correctIndex": 3,
+    "explanation": "Çoğul nesne 'les' ile çoğul dolaylı tümleç 'leur' birleştiğinde sıra 'les leur' şeklindedir."
+  },
+  {
+    "id": "B1.1-MC-013",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Paul avait promis de m'apporter sa guitare, mais il ___.",
+    "options": [
+      "ne me l'a pas apportée",
+      "ne l'a me pas apportée",
+      "ne la m'a pas apportée",
+      "m'en n'a pas apporté"
+    ],
+    "correctIndex": 0,
+    "explanation": "1. tekil şahıs zamiri (me), 3. şahıs dolaysız zamirden (la/l') önce gelir ve olumsuzluk 'ne ... pas' bütün zamir grubuyla yardımcı fiili çevreler."
+  },
+  {
+    "id": "B1.1-MC-014",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Chaque année, des milliers de fromages ___ dans cette petite région.",
+    "options": ["produisent", "sont produits", "ont produit", "sont produites"],
+    "correctIndex": 1,
+    "explanation": "Şimdiki zaman edilgen çatıda 'être + participe passé' kullanılır ve ortaç eril çoğul özneye (fromages) uyar."
+  },
+  {
+    "id": "B1.1-MC-015",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La nouvelle bibliothèque municipale ___ inaugurée par le maire le mois dernier.",
+    "options": ["est", "sera", "a été", "avait"],
+    "correctIndex": 2,
+    "explanation": "Geçmişteki tamamlanmış bir edilgen olayda yardımcı fiil passé composé biçiminde 'a été' olur."
+  },
+  {
+    "id": "B1.1-MC-016",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les résultats officiels de l'examen ___ affichés demain matin à neuf heures.",
+    "options": ["sont", "ont été", "étaient", "seront"],
+    "correctIndex": 3,
+    "explanation": "'Demain matin' gelecek zaman belirteci olduğu için edilgen çatı futur simple (seront) ile kurulur."
+  },
+  {
+    "id": "B1.1-MC-017",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "En janvier, les sommets des Alpes sont entièrement couverts ___ neige.",
+    "options": ["par", "de", "avec", "en"],
+    "correctIndex": 1,
+    "explanation": "'Être couvert de' gibi durum bildiren edilgen yapılarda etken nesne yerine 'de' edatı getirilir."
+  },
+  {
+    "id": "B1.1-MC-018",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mon cousin s'est blessé au genou ___ du ski dans les Pyrénées.",
+    "options": ["en faisant", "en fait", "à faire", "faisant en"],
+    "correctIndex": 0,
+    "explanation": "Eşzamanlılık bildiren gérondif yapısı 'en + participe présent' (en faisant) biçiminde oluşturulur."
+  },
+  {
+    "id": "B1.1-MC-019",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Vous améliorerez rapidement votre vocabulaire ___ des articles en français chaque jour.",
+    "options": ["en lire", "en lisant", "en lisez", "pour lisant"],
+    "correctIndex": 1,
+    "explanation": "Yöntem ve araç bildiren gérondif, fiilin nous şimdiki zaman köküne '-ant' eklenip başına 'en' getirilerek yapılır."
+  },
+  {
+    "id": "B1.1-MC-020",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "___ son entraînement intensif, Camille a remporté la médaille d'or.",
+    "options": ["À cause de", "Parce que", "Grâce à", "Puisque"],
+    "correctIndex": 2,
+    "explanation": "Olumlu bir sonucun nedenini bir isim öbeğiyle belirtmek için 'grâce à' kullanılır."
+  },
+  {
+    "id": "B1.1-MC-021",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le match de football a été annulé ___ la tempête.",
+    "options": ["parce que", "car", "grâce à", "à cause de"],
+    "correctIndex": 3,
+    "explanation": "Olumsuz bir sonucun nedenini bir isimle açıklarken 'à cause de' bağlacı tercih edilir."
+  },
+  {
+    "id": "B1.1-MC-022",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le budget du projet a été réduit ; ___, nous devons reporter les travaux.",
+    "options": ["par conséquent", "puisque", "à cause de", "car"],
+    "correctIndex": 0,
+    "explanation": "Önceki cümlenin mantıksal sonucunu bağlamak için 'par conséquent' (dolayısıyla) kullanılır."
+  },
+  {
+    "id": "B1.1-MC-023",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Nous sommes arrivés en retard parce que notre voiture est ___ sur l'autoroute.",
+    "options": ["mise en marche", "tombée en panne", "partie en voyage", "restée en cours"],
+    "correctIndex": 1,
+    "explanation": "Bir aracın veya makinenin bozulmasını anlatan yerleşik ifade 'tomber en panne' şeklindedir."
+  },
+  {
+    "id": "B1.1-MC-024",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "La cérémonie de remise des diplômes ___ dans le grand amphithéâtre vendredi prochain.",
+    "options": ["prendra place", "fera partie", "aura lieu", "donnera suite"],
+    "correctIndex": 2,
+    "explanation": "Bir etkinliğin gerçekleşeceğini bildirmek için 'avoir lieu' (yer almak/gerçekleşmek) deyimi kullanılır."
+  },
+  {
+    "id": "B1.1-MC-025",
+    "subLevel": "B1.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Il faut plusieurs semaines pour ___ au climat humide de la Bretagne.",
+    "options": ["s'ennuyer", "se tromper", "se dépêcher", "s'habituer"],
+    "correctIndex": 3,
+    "explanation": "Yeni bir ortama veya duruma alışmak anlamında 's'habituer à' dönüşlü fiili kullanılır."
+  },
+  {
+    "id": "B1.1-FB-001",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Quand Léa est rentrée à la maison, son frère ___ (préparer – plus-que-parfait) le dîner.",
+    "acceptedAnswers": ["avait préparé"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Préparer' fiilinin plus-que-parfait 3. tekil şahıs çekimi 'avait préparé' biçimindedir."
+  },
+  {
+    "id": "B1.1-FB-002",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Sophie n'était plus au bureau ; elle ___ (partir – plus-que-parfait) vingt minutes plus tôt.",
+    "acceptedAnswers": ["était partie"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Partir' fiili être ile çekilir ve dişil tekil 'elle' öznesi nedeniyle 'était partie' olur."
+  },
+  {
+    "id": "B1.1-FB-003",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Pendant que nous ___ (dîner – imparfait), il s'est mis à neiger.",
+    "acceptedAnswers": ["dînions"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Dîner' fiilinin imparfait nous çekimi inceltme işareti korunarak 'dînions' şeklinde yazılır."
+  },
+  {
+    "id": "B1.1-FB-004",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Hier matin, mes cousins ___ (arriver – passé composé) par le train de huit heures.",
+    "acceptedAnswers": ["sont arrivés"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Arriver' fiili être ile çekilir ve eril çoğul 'mes cousins' öznesine göre 'sont arrivés' olur."
+  },
+  {
+    "id": "B1.1-FB-005",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Voici la lettre que j'ai ___ (écrire – participe passé uyumlu) ce matin.",
+    "acceptedAnswers": ["écrite"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Avoir ile kurulan bileşik zamanda öne geçen dişil tekil nesne (la lettre) nedeniyle ortaç 'écrite' olarak uyumlanır."
+  },
+  {
+    "id": "B1.1-FB-006",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "C'est un film ___ (ilgi zamiri: bahsedilen) tout le monde parle en ce moment.",
+    "acceptedAnswers": ["dont"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Parler de' yapısının yerini alan ilgi zamiri 'dont'tur."
+  },
+  {
+    "id": "B1.1-FB-007",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le quartier ___ (ilgi zamiri: yer bildiren) j'habite est très calme.",
+    "acceptedAnswers": ["où"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Yer tümlecinin yerine geçen ilgi zamiri 'où' üzerine aksan konarak yazılır."
+  },
+  {
+    "id": "B1.1-FB-008",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je cherche quelqu'un ___ (ilgi zamiri: özne) aime les langues étrangères.",
+    "acceptedAnswers": ["qui"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Yan cümlenin öznesi olan ilgi zamiri 'qui' şeklindedir."
+  },
+  {
+    "id": "B1.1-FB-009",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le gâteau ___ (ilgi zamiri: dolaysız nesne) ma grand-mère a préparé est délicieux.",
+    "acceptedAnswers": ["que"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Yan cümlede dolaysız nesne (COD) işlevindeki ilgi zamiri 'que' olur."
+  },
+  {
+    "id": "B1.1-FB-010",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu donnes ton numéro à Clara ? — Oui, je ___ (onu ona – çift kişi zamiri) donne tout de suite.",
+    "acceptedAnswers": ["le lui"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Eril tekil nesne 'le' ve tekil dolaylı nesne 'lui' fiilden önce 'le lui' sırasıyla yer alır."
+  },
+  {
+    "id": "B1.1-FB-011",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ces documents sont urgents ; tu ___ (onları bana – çift kişi zamiri) envoies par courriel ?",
+    "acceptedAnswers": ["me les"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "1. tekil şahıs zamiri 'me', 3. çoğul nesne zamiri 'les'ten önce gelerek 'me les' sırasını oluşturur."
+  },
+  {
+    "id": "B1.1-FB-012",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Cette chanson ___ (chanter – edilgen şimdiki zaman) par tous les enfants.",
+    "acceptedAnswers": ["est chantée"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dişil tekil 'cette chanson' öznesiyle şimdiki zaman edilgen yapı 'est chantée' olur."
+  },
+  {
+    "id": "B1.1-FB-013",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce château ___ (construire – edilgen passé composé) au XVIe siècle.",
+    "acceptedAnswers": ["a été construit"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Passé composé edilgen çatı 'a été + participe passé' (a été construit) ile kurulur."
+  },
+  {
+    "id": "B1.1-FB-014",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La nouvelle exposition ___ (ouvrir – edilgen futur simple) au public samedi prochain.",
+    "acceptedAnswers": ["sera ouverte"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ouvrir' fiilinin ortacı 'ouvert' dişil özneye göre 'ouverte' olur ve futur edilgen yapı 'sera ouverte' şeklini alır."
+  },
+  {
+    "id": "B1.1-FB-015",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce directeur est très apprécié ___ (edilgen edatı: duygu fiili sonrası) toute son équipe.",
+    "acceptedAnswers": ["de"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Apprécier' gibi duygu ve değerlendirme bildiren fiillerin edilgeninde genellikle 'de' edatı kullanılır."
+  },
+  {
+    "id": "B1.1-FB-016",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il a appris la nouvelle ___ (écouter – gérondif) la radio ce matin.",
+    "acceptedAnswers": ["en écoutant"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Écouter' fiilinin gérondif biçimi 'en écoutant' (dinlerken) şeklindedir."
+  },
+  {
+    "id": "B1.1-FB-017",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (savoir – gérondif) qu'elle était malade, nous lui avons apporté des fleurs.",
+    "acceptedAnswers": ["En sachant"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Savoir' fiilinin düzensiz gérondif çekimi 'en sachant'tır."
+  },
+  {
+    "id": "B1.1-FB-018",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (sayesinde – olumlu neden bağlacı) ton aide précieuse, j'ai terminé le rapport à temps.",
+    "acceptedAnswers": ["Grâce à"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumlu sonucu bir isimle açıklayan neden edatı 'grâce à'dır."
+  },
+  {
+    "id": "B1.1-FB-019",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (mademki – bilinen neden bağlacı) tu es déjà debout, peux-tu préparer le café ?",
+    "acceptedAnswers": ["Puisque"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Her iki konuşucunun da bildiği açık bir nedeni sunmak için 'puisque' bağlacı kullanılır."
+  },
+  {
+    "id": "B1.1-FB-020",
+    "subLevel": "B1.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les prix des loyers ont beaucoup ___ (augmenter – participe passé) cette année.",
+    "acceptedAnswers": ["augmenté"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Avoir yardımcı fiilinden sonra özneyle uyum yapılmadığı için ortaç 'augmenté' biçiminde kalır."
+  },
+  {
+    "id": "B1.1-WO-001",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Ben vardığımda tren çoktan gitmişti.)",
+    "tokens": ["parti", "était", "train", "Quand", "déjà", "le", "suis", "arrivé,", "je", "."],
+    "correctOrder": ["Quand", "je", "suis", "arrivé,", "le", "train", "était", "déjà", "parti", "."],
+    "explanation": "Plus-que-parfait yapısında 'déjà' zarfı yardımcı fiil (était) ile ortaç (parti) arasına yerleşir."
+  },
+  {
+    "id": "B1.1-WO-002",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Ben kitap okurken telefonum çaldı.)",
+    "tokens": ["sonné", "lisais,", "Pendant", "a", "téléphone", "que", "mon", "je", "."],
+    "correctOrder": ["Pendant", "que", "je", "lisais,", "mon", "téléphone", "a", "sonné", "."],
+    "explanation": "'Pendant que' yan cümlesi devam eden eylemi (imparfait), temel cümle ise anlık olayı (passé composé) taşır."
+  },
+  {
+    "id": "B1.1-WO-003",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Sana bahsettiğim roman çok sürükleyici.)",
+    "tokens": ["passionnant", "dont", "Le", "parlé", "est", "t'ai", "roman", "je", "."],
+    "correctOrder": ["Le", "roman", "dont", "je", "t'ai", "parlé", "est", "passionnant", "."],
+    "explanation": "'Dont' ilgi zamiri nitelediği isimden (le roman) hemen sonra gelerek yan cümleyi başlatır."
+  },
+  {
+    "id": "B1.1-WO-004",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Burası annemle babamın tanıştığı şehir.)",
+    "tokens": ["où", "rencontrés", "C'est", "parents", "se", "ville", "mes", "la", "sont", "."],
+    "correctOrder": ["C'est", "la", "ville", "où", "mes", "parents", "se", "sont", "rencontrés", "."],
+    "explanation": "'La ville' mekânını niteleyen 'où' ardından özne (mes parents) ve dönüşlü passé composé (se sont rencontrés) gelir."
+  },
+  {
+    "id": "B1.1-WO-005",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Yazdığın mektup bu sabah ulaştı.)",
+    "tokens": ["matin", "que", "arrivée", "La", "as", "ce", "lettre", "est", "tu", "écrite", "."],
+    "correctOrder": ["La", "lettre", "que", "tu", "as", "écrite", "est", "arrivée", "ce", "matin", "."],
+    "explanation": "'Que' ile öne alınan 'la lettre' nesnesi ortacı 'écrite' biçiminde etkiler."
+  },
+  {
+    "id": "B1.1-WO-006",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Gri palto giyen adam benim amcam.)",
+    "tokens": ["gris", "porte", "L'homme", "oncle", "un", "mon", "qui", "est", "manteau", "."],
+    "correctOrder": ["L'homme", "qui", "porte", "un", "manteau", "gris", "est", "mon", "oncle", "."],
+    "explanation": "Niteleme sıfatı 'gris' isimden (manteau) sonra, özne zamiri 'qui' ise nitelediği isimden hemen sonra gelir."
+  },
+  {
+    "id": "B1.1-WO-007",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Bunu ona zaten iki kez açıkladım.)",
+    "tokens": ["fois", "lui", "Je", "expliqué", "déjà", "deux", "le", "ai", "."],
+    "correctOrder": ["Je", "le", "lui", "ai", "déjà", "expliqué", "deux", "fois", "."],
+    "explanation": "Çift zamirli geçmiş zamanda sıralama 'özne + le lui + yardımcı fiil + déjà + ortaç' şeklindedir."
+  },
+  {
+    "id": "B1.1-WO-008",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Onu bana henüz geri vermedi.)",
+    "tokens": ["rendu", "pas", "Elle", "l'a", "encore", "me", "ne", "."],
+    "correctOrder": ["Elle", "ne", "me", "l'a", "pas", "encore", "rendu", "."],
+    "explanation": "'Ne ... pas encore' olumsuz yapısında çift zamir 'me l'' yardımcı fiilin hemen önünde yer alır."
+  },
+  {
+    "id": "B1.1-WO-009",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Onları onlara posta ile gönderdik.)",
+    "tokens": ["poste", "leur", "Nous", "envoyés", "la", "avons", "les", "par", "."],
+    "correctOrder": ["Nous", "les", "leur", "avons", "envoyés", "par", "la", "poste", "."],
+    "explanation": "Çoğul nesne 'les', çoğul dolaylı tümleç 'leur'den önce gelir ve ortaç 'envoyés' ile uyumlanır."
+  },
+  {
+    "id": "B1.1-WO-010",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak edilgen bir cümle oluşturun. (Anlam: Bu modern müze bakan tarafından açıldı.)",
+    "tokens": ["ministre", "inauguré", "Ce", "été", "par", "moderne", "a", "la", "musée", "."],
+    "correctOrder": ["Ce", "musée", "moderne", "a", "été", "inauguré", "par", "la", "ministre", "."],
+    "explanation": "Geçmiş edilgen yapıda 'a été inauguré' ardından eylemi yapan kişi 'par' edatıyla verilir."
+  },
+  {
+    "id": "B1.1-WO-011",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak edilgen bir cümle oluşturun. (Anlam: Bu makaleler birkaç dile çevrilmektedir.)",
+    "tokens": ["langues", "sont", "Ces", "en", "traduits", "plusieurs", "articles", "."],
+    "correctOrder": ["Ces", "articles", "sont", "traduits", "en", "plusieurs", "langues", "."],
+    "explanation": "Şimdiki zaman edilgen çatıda çoğul özneye göre 'sont traduits' kullanılır."
+  },
+  {
+    "id": "B1.1-WO-012",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak edilgen bir cümle oluşturun. (Anlam: Önemli kararlar gelecek hafta alınacak.)",
+    "tokens": ["prochaine", "seront", "Les", "semaine", "prises", "la", "décisions", "importantes", "."],
+    "correctOrder": ["Les", "décisions", "importantes", "seront", "prises", "la", "semaine", "prochaine", "."],
+    "explanation": "Gelecek edilgen yapıda dişil çoğul özne nedeniyle 'seront prises' biçimi kurulur."
+  },
+  {
+    "id": "B1.1-WO-013",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Podcast dinleyerek Fransızca öğreniyor.)",
+    "tokens": ["podcasts", "en", "Elle", "français", "écoutant", "le", "apprend", "des", "."],
+    "correctOrder": ["Elle", "apprend", "le", "français", "en", "écoutant", "des", "podcasts", "."],
+    "explanation": "Yöntem bildiren gérondif öbeği (en écoutant des podcasts) temel cümle fiilinden sonra gelir."
+  },
+  {
+    "id": "B1.1-WO-014",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Daha erken çıkarak trafikten kurtulacaksın.)",
+    "tokens": ["bouchons", "tu", "En", "tôt,", "les", "plus", "éviteras", "partant", "."],
+    "correctOrder": ["En", "partant", "plus", "tôt,", "tu", "éviteras", "les", "bouchons", "."],
+    "explanation": "Koşul bildiren gérondif yan cümlesi cümle başında virgülle ayrılarak yer alabilir."
+  },
+  {
+    "id": "B1.1-WO-015",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Cesareti sayesinde bu engeli aştı.)",
+    "tokens": ["obstacle", "surmonté", "Grâce", "courage,", "a", "elle", "cet", "son", "à", "."],
+    "correctOrder": ["Grâce", "à", "son", "courage,", "elle", "a", "surmonté", "cet", "obstacle", "."],
+    "explanation": "Olumlu neden öbeği 'Grâce à son courage' başa alındığında virgülden sonra temel cümle gelir."
+  },
+  {
+    "id": "B1.1-WO-016",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Uçuş kötü hava nedeniyle ertelendi.)",
+    "tokens": ["temps", "été", "Le", "cause", "retardé", "mauvais", "du", "a", "vol", "à", "."],
+    "correctOrder": ["Le", "vol", "a", "été", "retardé", "à", "cause", "du", "mauvais", "temps", "."],
+    "explanation": "Olumsuz neden edatı 'à cause de' eril tekil isim öbeğiyle 'à cause du mauvais temps' olur."
+  },
+  {
+    "id": "B1.1-WO-017",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Mademki bitirdin, eve dönebilirsin.)",
+    "tokens": ["toi", "as", "Puisque", "chez", "rentrer", "terminé,", "peux", "tu", "tu", "."],
+    "correctOrder": ["Puisque", "tu", "as", "terminé,", "tu", "peux", "rentrer", "chez", "toi", "."],
+    "explanation": "'Puisque' bağlacı bilinen gerekçeyi sunarak temel cümleye bağlar."
+  },
+  {
+    "id": "B1.1-WO-018",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Hava çok soğuk olduğu için kaloriferi yaktık.)",
+    "tokens": ["chauffage", "très", "Comme", "allumé", "froid,", "avons", "le", "il", "faisait", "nous", "."],
+    "correctOrder": ["Comme", "il", "faisait", "très", "froid,", "nous", "avons", "allumé", "le", "chauffage", "."],
+    "explanation": "Neden bildiren 'comme' bağlacı Fransızcada daima cümlenin başında yer alır."
+  },
+  {
+    "id": "B1.1-WO-019",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir cümle oluşturun. (Anlam: Ayırttığım biletler iptal edildi.)",
+    "tokens": ["annulés", "j'avais", "Les", "été", "que", "réservés", "ont", "billets", "."],
+    "correctOrder": ["Les", "billets", "que", "j'avais", "réservés", "ont", "été", "annulés", "."],
+    "explanation": "Özne konumundaki 'les billets' yan cümlede plus-que-parfait (que j'avais réservés) ile nitelenir."
+  },
+  {
+    "id": "B1.1-WO-020",
+    "subLevel": "B1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak anlamlı bir soru cümlesi oluşturun. (Anlam: Toplantıdan önce ona bundan bahsettin mi?)",
+    "tokens": ["réunion", "en", "Est-ce", "parlé", "lui", "as", "la", "tu", "avant", "que", "?"],
+    "correctOrder": ["Est-ce", "que", "tu", "lui", "en", "as", "parlé", "avant", "la", "réunion", "?"],
+    "explanation": "'Lui' zamiri her zaman 'en' zamirinden önce gelir (lui en as parlé)."
+  },
+  {
+    "id": "B1.1-MT-001",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümle başlangıçlarını uygun ilgi zamirli devamlarla eşleştirin.",
+    "pairs": [
+      { "left": "C'est le collègue", "right": "qui dirige le projet." },
+      { "left": "C'est le dossier", "right": "que j'ai préparé hier." },
+      { "left": "C'est l'outil", "right": "dont nous avons besoin." },
+      { "left": "C'est le bureau", "right": "où se tient la réunion." }
+    ],
+    "explanation": "Özne için 'qui', dolaysız nesne için 'que', 'de' alan yapılar için 'dont' ve mekân için 'où' seçilir."
+  },
+  {
+    "id": "B1.1-MT-002",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Zaman ifadelerini uyumlu eylem yapılarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Tous les soirs, à huit heures,", "right": "nous dînions en famille." },
+      { "left": "Hier soir, à huit heures,", "right": "le téléphone a soudain sonné." },
+      { "left": "Quand je suis arrivé à huit heures,", "right": "mes amis avaient déjà dîné." },
+      { "left": "Demain soir, à huit heures,", "right": "le concert sera diffusé en direct." }
+    ],
+    "explanation": "Geçmiş alışkanlık imparfait, anlık olay passé composé, önceki olay plus-que-parfait ve gelecek olay futur ile ifade edilir."
+  },
+  {
+    "id": "B1.1-MT-003",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümleleri çift zamirli doğru karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Je prête mon stylo à Paul.", "right": "Je le lui prête." },
+      { "left": "Je prête ma voiture à mes amis.", "right": "Je la leur prête." },
+      { "left": "Tu me donnes les clés ?", "right": "Oui, je te les donne." },
+      { "left": "Il nous raconte son voyage.", "right": "Il nous le raconte." }
+    ],
+    "explanation": "Çift zamirlerde 1./2. şahıs zamirleri 3. şahıslardan önce, 3. şahıs dolaysız zamirler (le/la/les) ise lui/leur'den önce gelir."
+  },
+  {
+    "id": "B1.1-MT-004",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Etken cümleleri edilgen karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Un architecte dessine le plan.", "right": "Le plan est dessiné par un architecte." },
+      { "left": "Un architecte a dessiné les plans.", "right": "Les plans ont été dessinés par un architecte." },
+      { "left": "La mairie organisera le festival.", "right": "Le festival sera organisé par la mairie." },
+      { "left": "Les élèves apprécient ce professeur.", "right": "Ce professeur est apprécié des élèves." }
+    ],
+    "explanation": "Edilgen çatıda être yardımcı fiili etken cümlenin zamanını taşır ve ortaç özneye göre uyumlanır."
+  },
+  {
+    "id": "B1.1-MT-005",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Neden-sonuç bağlaçlarını dilbilgisel özellikleriyle eşleştirin.",
+    "pairs": [
+      { "left": "grâce à", "right": "cause positive (+ nom)" },
+      { "left": "à cause de", "right": "cause négative (+ nom)" },
+      { "left": "par conséquent", "right": "conséquence logique" },
+      { "left": "puisque", "right": "cause évidente (+ proposition)" }
+    ],
+    "explanation": "'Grâce à' ve 'à cause de' isim öbekleriyle, 'puisque' yan cümleyle, 'par conséquent' ise sonuç cümlesiyle kullanılır."
+  },
+  {
+    "id": "B1.1-MT-006",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Fiilleri doğru gérondif biçimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "faire", "right": "en faisant" },
+      { "left": "savoir", "right": "en sachant" },
+      { "left": "prendre", "right": "en prenant" },
+      { "left": "être", "right": "en étant" }
+    ],
+    "explanation": "Gérondif 'en + participe présent' ile kurulur; être (étant) ve savoir (sachant) düzensiz köklere sahiptir."
+  },
+  {
+    "id": "B1.1-MT-007",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Fiilleri B1 düzeyindeki yaygın eşdizimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "tomber", "right": "en panne" },
+      { "left": "avoir", "right": "lieu" },
+      { "left": "prendre", "right": "une décision" },
+      { "left": "poser", "right": "sa candidature" }
+    ],
+    "explanation": "Fransızcada 'tomber en panne', 'avoir lieu', 'prendre une décision' ve 'poser sa candidature' kalıplaşmış ifadelerdir."
+  },
+  {
+    "id": "B1.1-MT-008",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Edilgen başlangıçları doğru edatlı devamlarla eşleştirin.",
+    "pairs": [
+      { "left": "Le parc est entouré", "right": "de grands arbres." },
+      { "left": "Ce pont a été construit", "right": "par des ingénieurs locaux." },
+      { "left": "La route est couverte", "right": "de verglas ce matin." },
+      { "left": "Le colis sera livré", "right": "par le facteur demain." }
+    ],
+    "explanation": "Eylem bildiren edilgenlerde 'par', durum veya kaplama bildiren yapılarda 'de' edatı kullanılır."
+  },
+  {
+    "id": "B1.1-MT-009",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İş hayatı terimlerini Fransızca tanımlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "un entretien", "right": "rencontre pour évaluer un candidat" },
+      { "left": "un salaire", "right": "rémunération versée chaque mois" },
+      { "left": "un stage", "right": "période de formation en entreprise" },
+      { "left": "une démission", "right": "décision volontaire de quitter son poste" }
+    ],
+    "explanation": "Bu terimler iş başvurusu ve çalışma yaşamına ilişkin temel B1 sözvarlığını oluşturur."
+  },
+  {
+    "id": "B1.1-MT-010",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "İletişim amaçlarını uygun gérondif cümleleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Donner un conseil d'apprentissage", "right": "On mémorise mieux en répétant à voix haute." },
+      { "left": "Expliquer un accident", "right": "Il s'est foulé la cheville en descendant l'escalier." },
+      { "left": "Exprimer une condition", "right": "En réservant aujourd'hui, vous aurez une réduction." },
+      { "left": "Montrer deux actions simultanées", "right": "Elle chante toujours en préparant le petit-déjeuner." }
+    ],
+    "explanation": "Gérondif bağlama göre yöntem, zaman, koşul ve eşzamanlılık bildirebilir."
+  },
+  {
+    "id": "B1.1-MT-011",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Günlük yaşam ve toplum sözcüklerini tanımlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "les embouteillages", "right": "circulation bloquée par trop de voitures" },
+      { "left": "le recyclage", "right": "transformation des déchets en nouveaux produits" },
+      { "left": "la grève", "right": "arrêt collectif du travail pour protester" },
+      { "left": "le loyer", "right": "somme payée chaque mois pour un logement" }
+    ],
+    "explanation": "Şehir yaşamı, çevre ve çalışma dünyasıyla ilgili temel B1 isimlerinin anlamlarını pekiştirir."
+  },
+  {
+    "id": "B1.1-MT-012",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Basit ilgi zamirlerini cümledeki görevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "qui", "right": "remplace un sujet" },
+      { "left": "que", "right": "remplace un complément d'objet direct" },
+      { "left": "dont", "right": "remplace un complément introduit par « de »" },
+      { "left": "où", "right": "remplace un complément de lieu ou de temps" }
+    ],
+    "explanation": "Her ilgi zamiri yan cümle içinde üstlendiği sözdizimsel göreve göre seçilir."
+  },
+  {
+    "id": "B1.1-MT-013",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Soruları veya durumları en doğal neden-sonuç ifadeleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Pourquoi es-tu en retard ?", "right": "À cause d'un problème de métro." },
+      { "left": "Comment as-tu réussi si vite ?", "right": "Grâce aux conseils de mon tuteur." },
+      { "left": "Pourquoi prenons-nous un parapluie ?", "right": "Parce que la météo annonce de la pluie." },
+      { "left": "Le magasin est fermé aujourd'hui.", "right": "Par conséquent, nous irons demain." }
+    ],
+    "explanation": "Soruya ve duruma uygun neden veya sonuç bağlacı seçilerek tutarlı iletişim kurulur."
+  },
+  {
+    "id": "B1.1-MT-014",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "B1 düzeyindeki zıt anlamlı sözcükleri eşleştirin.",
+    "pairs": [
+      { "left": "augmenter", "right": "diminuer" },
+      { "left": "embaucher", "right": "licencier" },
+      { "left": "provisoire", "right": "définitif" },
+      { "left": "autoriser", "right": "interdire" }
+    ],
+    "explanation": "Bu zıt anlamlı fiil ve sıfatlar resmi metinlerde ve günlük tartışmalarda sıkça karşıtlık kurar."
+  },
+  {
+    "id": "B1.1-MT-015",
+    "subLevel": "B1.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Kısa ofis ve hizmet mesajlarını iletişim amaçlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Je vous confirme que le colis a été expédié.", "right": "Confirmer un envoi" },
+      { "left": "En raison d'une panne, le train a vingt minutes de retard.", "right": "Annoncer un imprévu" },
+      { "left": "Pourriez-vous me le renvoyer avant midi ?", "right": "Demander un document" },
+      { "left": "Puisque la salle est libre, avançons la réunion.", "right": "Proposer un changement d'horaire" }
+    ],
+    "explanation": "Profesyonel ve günlük mesajlarda edilgen yapı, neden edatı ve çift zamirler amaca göre kullanılır."
+  },
+  {
+    "id": "B1.1-ES-001",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "C'est l'auteur",
+      "célèbre",
+      "que je t'ai parlé",
+      "la semaine dernière."
+    ],
+    "errorIndex": 2,
+    "correction": "dont je t'ai parlé",
+    "explanation": "'Parler de quelqu'un' fiili 'de' edatı aldığı için ilgi zamiri 'que' yerine 'dont' kullanılmalıdır."
+  },
+  {
+    "id": "B1.1-ES-002",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Cette ancienne usine",
+      "a été transformé",
+      "en musée d'art moderne",
+      "l'année dernière."
+    ],
+    "errorIndex": 1,
+    "correction": "a été transformée",
+    "explanation": "Edilgen çatıda ortaç, dişil tekil özne (cette ancienne usine) ile uyumlanarak 'transformée' olmalıdır."
+  },
+  {
+    "id": "B1.1-ES-003",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Grâce à la grève",
+      "des transports publics,",
+      "nous sommes arrivés",
+      "très en retard."
+    ],
+    "errorIndex": 0,
+    "correction": "À cause de la grève",
+    "explanation": "'Grâce à' yalnızca olumlu sonuçlar için kullanılır; gecikme gibi olumsuz bir durumda 'à cause de' gerekir."
+  },
+  {
+    "id": "B1.1-ES-004",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Il est entré dans la salle",
+      "en fasant",
+      "très attention",
+      "à ne réveiller personne."
+    ],
+    "errorIndex": 1,
+    "correction": "en faisant",
+    "explanation": "'Faire' fiilinin şimdiki ortacı 'nous faisons' kökünden türediği için 'en faisant' şeklinde yazılır."
+  },
+  {
+    "id": "B1.1-ES-005",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Tu as encore",
+      "le livre de Julie ?",
+      "Oui, je",
+      "lui le rendrai demain."
+    ],
+    "errorIndex": 3,
+    "correction": "le lui rendrai demain.",
+    "explanation": "İki 3. şahıs zamiri birlikte kullanıldığında dolaysız nesne 'le' daima 'lui'den önce gelir."
+  },
+  {
+    "id": "B1.1-ES-006",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Quand je suis arrivé",
+      "à la fête,",
+      "tous les invités",
+      "avaient déjà parti."
+    ],
+    "errorIndex": 3,
+    "correction": "étaient déjà partis.",
+    "explanation": "'Partir' fiili être yardımcı fiili alır ve plus-que-parfait çekiminde çoğul özneye göre 'étaient déjà partis' olur."
+  },
+  {
+    "id": "B1.1-ES-007",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "L'actrice qu'",
+      "joue le rôle principal",
+      "a reçu un prix",
+      "au festival de Cannes."
+    ],
+    "errorIndex": 0,
+    "correction": "L'actrice qui",
+    "explanation": "Özne görevindeki ilgi zamiri daima 'qui'dir; 'que' özne yerine kullanılamaz ve 'qui' kısaltılmaz."
+  },
+  {
+    "id": "B1.1-ES-008",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le concert en plein air",
+      "a été reporté",
+      "à la semaine prochaine",
+      "parce que le mauvais temps."
+    ],
+    "errorIndex": 3,
+    "correction": "à cause du mauvais temps.",
+    "explanation": "'Parce que' yalnızca çekimli bir cümle başlatır; isim öbeğinden önce 'à cause de' (à cause du) kullanılmalıdır."
+  },
+  {
+    "id": "B1.1-ES-009",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Pendant que",
+      "je me suis promené",
+      "dans le parc,",
+      "j'ai croisé mon voisin."
+    ],
+    "errorIndex": 1,
+    "correction": "je me promenais",
+    "explanation": "'Pendant que' ile ifade edilen arka plan eylemi geçmişte sürdüğü için imparfait (je me promenais) gerektirir."
+  },
+  {
+    "id": "B1.1-ES-010",
+    "subLevel": "B1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les lettres",
+      "que la secrétaire",
+      "a écrit ce matin",
+      "sont prêtes."
+    ],
+    "errorIndex": 2,
+    "correction": "a écrites ce matin",
+    "explanation": "Avoir yardımcı fiilinde dolaysız nesne (les lettres) fiilden önce geldiği için ortaç dişil çoğul (écrites) olmalıdır."
+  },
+  {
+    "id": "B1.1-DR-001",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "A : « Tu as vu Thomas à la conférence hier matin ? »\nB : « Non, quand je suis arrivé dans la salle, il était déjà parti pour prendre son train. »",
+    "prompt": "Bu diyaloğa göre Thomas hakkında hangisi doğrudur?",
+    "options": [
+      "Konferans boyunca B kişisiyle birlikte oturmuştur.",
+      "B kişisi salona vardığında Thomas çoktan ayrılmıştır.",
+      "Trenini kaçırdığı için konferansa katılamamıştır.",
+      "Yarın sabahki konferansa katılacaktır."
+    ],
+    "correctIndex": 1,
+    "explanation": "B kişisi plus-que-parfait (était déjà parti) kullanarak kendisi varmadan önce Thomas'ın ayrıldığını belirtmektedir."
+  },
+  {
+    "id": "B1.1-DR-002",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Avis affiché à l'entrée : « En raison de travaux de rénovation, la galerie des sculptures est fermée jusqu'au 15 mai. Les autres salles restent ouvertes au public. »",
+    "prompt": "Bu duyuruya göre ziyaretçiler için hangisi geçerlidir?",
+    "options": [
+      "Müzenin tamamı 15 Mayıs'a kadar kapalıdır.",
+      "Heykel galerisi yalnızca hafta sonları ziyaret edilebilir.",
+      "Heykel galerisi yenileme nedeniyle kapalıdır ancak diğer salonlar açıktır.",
+      "Yenileme çalışmaları 15 Mayıs'ta başlayacaktır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Duyuruda yalnızca heykel galerisinin yenileme yüzünden 15 Mayıs'a kadar kapalı olduğu, diğer salonların açık kaldığı belirtilmektedir."
+  },
+  {
+    "id": "B1.1-DR-003",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Collègue : « Tu as déjà envoyé le compte rendu à madame Bernard ? »\nVous : « ___ »",
+    "prompt": "Belgeyi henüz göndermediğinizi ama hemen ileteceğinizi belirten en doğal yanıt hangisidir?",
+    "options": [
+      "« Pas encore, mais je le lui envoie tout de suite ! »",
+      "« Oui, elle était déjà partie quand je suis né. »",
+      "« Non, ce compte rendu a été entouré de neige. »",
+      "« Grâce à son erreur, je l'ai reçu hier. »"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Le' (le compte rendu) ve 'lui' (à madame Bernard) zamirlerini doğru sırada kullanan en doğal yanıt ilk seçenektir."
+  },
+  {
+    "id": "B1.1-DR-004",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Grâce à l'ouverture de la nouvelle piste cyclable, beaucoup d'employés viennent travailler à vélo. Par conséquent, le parking du centre-ville est beaucoup moins saturé qu'avant. »",
+    "prompt": "Metne göre şehir merkezindeki otopark yoğunluğu neden azalmıştır?",
+    "options": [
+      "Otopark ücretleri iki katına çıkarıldığı için",
+      "Yeni bisiklet yolu sayesinde pek çok çalışan işe bisikletle geldiği için",
+      "Şehir merkezindeki bütün iş yerleri taşındığı için",
+      "Toplu taşıma grevi yaşandığı için"
+    ],
+    "correctIndex": 1,
+    "explanation": "Metin, yeni bisiklet yolunun açılması sayesinde (grâce à) çalışanların bisikleti tercih ettiğini ve bunun otopark yoğunluğunu azalttığını açıklar."
+  },
+  {
+    "id": "B1.1-DR-005",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« En travaillant à distance trois jours par semaine, Julien gagne presque quatre heures de transport. Il profite de ce temps libre pour cuisiner et faire du sport. »",
+    "prompt": "Julien hakkında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Her gün ofiste çalışarak dört saat yol gitmektedir.",
+      "Ulaşım süresini azaltmak için işinden ayrılmıştır.",
+      "Evden çalışırken spor yapmaya vakit bulamamaktadır.",
+      "Haftanın üç günü uzaktan çalışarak kazandığı zamanı yemek ve spor için değerlendirmektedir."
+    ],
+    "correctIndex": 3,
+    "explanation": "'En travaillant à distance' gérondif yapısıyla haftada üç gün evden çalışmasının ona zaman kazandırdığı anlatılmaktadır."
+  },
+  {
+    "id": "B1.1-DR-006",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu as finalement lu le roman dont Émilie nous a parlé la semaine dernière ? »\nB : « ___ »",
+    "prompt": "Diyaloğu anlamlı ve doğal biçimde sürdüren yanıt hangisidir?",
+    "options": [
+      "« Oui, je l'ai fini hier soir et j'ai adoré l'histoire ! »",
+      "« Non, le roman a été écrit par demain matin. »",
+      "« Oui, c'est la ville où j'ai acheté un manteau. »",
+      "« Non, puisque j'avais déjà lu ce bus. »"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sorulan roman hakkında doğrudan bilgi veren tek anlamlı ve dilbilgisel olarak doğru yanıt ilk seçenektir."
+  },
+  {
+    "id": "B1.1-DR-007",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Nadia a grandi à Grenoble, une ville entourée de montagnes où elle a découvert l'escalade. Aujourd'hui, elle dirige un club sportif dont les membres organisent des sorties chaque dimanche. »",
+    "prompt": "Metne göre Nadia hakkında hangisi söylenebilir?",
+    "options": [
+      "Grenoble'da doğmuş ama dağ sporlarıyla hiç ilgilenmemiştir.",
+      "Kulübün etkinlikleri yalnızca ayda bir düzenlenmektedir.",
+      "Tırmanış sporunu büyüdüğü dağlık şehirde keşfetmiştir ve şimdi bir spor kulübü yönetmektedir.",
+      "Spor kulübünü geçen pazar günü kapatmıştır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Metin Nadia'nın dağlarla çevrili Grenoble'da tırmanışı keşfettiğini ve her pazar etkinlik düzenleyen bir kulübü yönettiğini belirtir."
+  },
+  {
+    "id": "B1.1-DR-008",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Courriel de l'université : « Toutes les candidatures envoyées avant le 30 juin seront étudiées par le jury. Les résultats définitifs seront publiés sur le portail étudiant le 10 juillet. »",
+    "prompt": "E-postaya göre adayların bilmesi gereken temel kural nedir?",
+    "options": [
+      "Başvurular yalnızca 10 Temmuz'dan sonra kabul edilmektedir.",
+      "30 Haziran'dan önce gönderilen başvurular jüri tarafından incelenecek ve sonuçlar 10 Temmuz'da açıklanacaktır.",
+      "Sonuçlar öğrencilere telefonla tek tek bildirilecektir.",
+      "30 Haziran'dan sonra gönderilen belgeler öncelikli sayılacaktır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Gelecek zaman edilgen yapılar ('seront étudiées', 'seront publiés') başvuru inceleme ve sonuç ilan tarihlerini açıkça bildirir."
+  },
+  {
+    "id": "B1.1-DR-009",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Autrefois, cette rue était très calme et on y entendait seulement les oiseaux. Mais l'année dernière, une grande gare routière a été construite juste en face, ce qui a complètement changé le quartier. »",
+    "prompt": "Mahalledeki değişiklik nasıl gerçekleşmiştir?",
+    "options": [
+      "Sokak eskiden gürültülüydü ama şimdi çok sessizdir.",
+      "Mahalle sakinleri yeni garın açılmasından önce taşınmıştır.",
+      "Kuş sesleri yeni gar açıldıktan sonra artmıştır.",
+      "Geçen yıl karşıya bir otobüs terminali inşa edildiği için sakin sokak tamamen değişmiştir."
+    ],
+    "correctIndex": 3,
+    "explanation": "Metin eskiden sakin olan sokağın (imparfait), geçen yıl inşa edilen terminal (passé composé edilgen) yüzünden değiştiğini anlatır."
+  },
+  {
+    "id": "B1.1-DR-010",
+    "subLevel": "B1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Ami : « Puisque la météo annonce du soleil pour tout le week-end, on pourrait partir camper au bord du lac ! »\nVous : « ___ »",
+    "prompt": "Öneriyi coşkuyla kabul eden ve bağlama uyan yanıt hangisidir?",
+    "options": [
+      "« Bonne idée ! En préparant nos sacs dès ce soir, nous pourrons partir tôt demain. »",
+      "« Merci, le lac a été entouré de neige l'an dernier. »",
+      "« C'est dommage, parce que je suis déjà parti hier matin. »",
+      "« D'accord, je ne te l'ai pas encore prêtée. »"
+    ],
+    "correctIndex": 0,
+    "explanation": "İlk seçenek öneriyi onaylayıp gérondif yapısıyla (en préparant...) pratik bir plan sunmaktadır."
+  }
+]

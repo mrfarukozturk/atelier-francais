@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "C1.2-MC-001",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Le recrutement d'ingénieurs spécialisés vise à ___ le manque de compétences internes.",
+    "prompt": "« Bir eksikliği telafi etmek / gidermek » anlamında doğru geçişlilik yapısını seçin.",
+    "options": [
+      "pallier à",
+      "pallier",
+      "pallier de",
+      "se pallier à"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Pallier » fiili doğrudan geçişlidir (transitif direct) ve asla « à » edatı almaz: « pallier un manque »."
+  },
+  {
+    "id": "C1.2-MC-002",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Plusieurs mesures structurelles ont été adoptées afin de ___ ces dysfonctionnements récurrents.",
+    "prompt": "Boşluğu doğru fiil-edat eşdizimiyle tamamlayın.",
+    "options": [
+      "remédier",
+      "remédier de",
+      "remédier à",
+      "pallier à"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Pallier » doğrudan nesne alırken « remédier » mutlaka « à » edatıyla kullanılır: « remédier à un dysfonctionnement »."
+  },
+  {
+    "id": "C1.2-MC-003",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "La candidate ne saurait ___ d'une expérience qu'elle n'a pas formellement exercée.",
+    "prompt": "« Bir hakka / deneyime dayanarak hak iddia etmek » anlamındaki resmi fiili seçin.",
+    "options": [
+      "se prévaloir",
+      "se prévenir",
+      "se munir",
+      "se pourvoir"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Se prévaloir de quelque chose » resmi dilde bir avantaj, hak veya deneyimi gerekçe göstererek öne sürmek anlamına gelir."
+  },
+  {
+    "id": "C1.2-MC-004",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Réuni en séance plénière, le conseil d'administration a ___ le plan de restructuration proposé par la direction.",
+    "prompt": "« Resmen onaylamak, tescil etmek » anlamında en uygun fiili seçin.",
+    "options": [
+      "éludé",
+      "infirmé",
+      "entériné",
+      "ajourné"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Entériner une décision / un plan » alınmış bir kararı veya tasarıyı resmen geçerli kılıp onaylamak demektir."
+  },
+  {
+    "id": "C1.2-MC-005",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Les relevés sismiques récents viennent ___ l'hypothèse avancée par l'équipe dès 2021.",
+    "prompt": "« Bir varsayımı yeni kanıtlarla desteklemek / doğrulamak » anlamındaki fiili seçin.",
+    "options": [
+      "contrecarrer",
+      "corroborer",
+      "circonscrire",
+      "compromettre"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Corroborer » mevcut bir tezi, tanıklığı veya varsayımı ek bulgularla güçlendirip doğrulamak anlamında kullanılır."
+  },
+  {
+    "id": "C1.2-MC-006",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "La présidente de séance s'est efforcée de ___ le débat aux seuls aspects budgétaires du dossier.",
+    "prompt": "« Tartışmayı belirli bir çerçeveyle sınırlandırmak » anlamındaki fiili seçin.",
+    "options": [
+      "disséminer",
+      "extrapoler",
+      "déroger",
+      "circonscrire"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Circonscrire un débat / un problème à... » bir konuyu veya sorunu belirli sınırlar içine çekip kısıtlamak demektir."
+  },
+  {
+    "id": "C1.2-MC-007",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Lors de l'audition parlementaire, le ministre a habilement ___ la question du financement à long terme.",
+    "prompt": "« Soruyu ustalıkla geçiştirmek / yanıtlamaktan kaçınmak » anlamındaki fiili seçin.",
+    "options": [
+      "éludé",
+      "étayé",
+      "stipulé",
+      "ratifié"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Éluder une question » hassas veya zorlayıcı bir soruyu doğrudan yanıtlamaktan kaçınmak, geçiştirmek anlamına gelir."
+  },
+  {
+    "id": "C1.2-MC-008",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Tout au long de sa thèse, l'auteur parvient à ___ son argumentation par des sources archivistiques de première main.",
+    "prompt": "« Argümanını sağlam kanıtlarla desteklemek » anlamındaki eşdizimi seçin.",
+    "options": [
+      "infirmer",
+      "étayer",
+      "reléguer",
+      "révoquer"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Étayer une argumentation / une thèse » bir savı belgelerle, örneklerle veya verilerle sağlamlaştırmak demektir."
+  },
+  {
+    "id": "C1.2-MC-009",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Après deux ans de procédure, l'entreprise a enfin ___ l'usage exclusif de son brevet.",
+    "prompt": "« Kaybedilen bir hakkı veya yetkiyi geri kazanmak » anlamında doğru fiili (paronyme ayrımı) seçin.",
+    "options": [
+      "recouvert",
+      "recouvré",
+      "découvert",
+      "résilié"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Recouvrir » üzerini örtmek iken « recouvrer » kaybedilmiş bir hakkı, sağlığı ya da alacağı geri kazanmak/tahsil etmek demektir."
+  },
+  {
+    "id": "C1.2-MC-010",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Aucune filiale ne peut ___ aux normes comptables fixées par le règlement européen.",
+    "prompt": "« Bir kuraldan istisna talep ederek sapmak / kuralı ihlal etmek » anlamında doğru fiili seçin.",
+    "options": [
+      "obtempérer",
+      "souscrire",
+      "déroger",
+      "incomber"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Déroger à une règle / à une norme » yerleşik bir kuralın dışına çıkmak veya kurala istisna getirmek anlamındadır."
+  },
+  {
+    "id": "C1.2-MC-011",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "La ___ de ce dispositif numérique dépendra de la maintenance assurée par les équipes locales.",
+    "prompt": "« Pérenne » (kalıcı, uzun ömürlü) sıfatından türeyen doğru adlaştırmayı seçin.",
+    "options": [
+      "pérennité",
+      "pérennialité",
+      "pérégrination",
+      "précarité"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Pérenne » sıfatının resmi dildeki isim biçimi « la pérennité » (kalıcılık, sürdürülebilirlik) sözcüğüdür."
+  },
+  {
+    "id": "C1.2-MC-012",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Faute d'exécution dans les délais impartis, l'acte administratif a été frappé de ___.",
+    "prompt": "« Caduc / caduque » (hükümsüz kalmış) sıfatının doğru ad biçimini seçin.",
+    "options": [
+      "caducage",
+      "caducation",
+      "caducité",
+      "caduquerie"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hukuki ve idari Fransızcada « être frappé de caducité » bir belgenin veya sözleşmenin süre aşımıyla hükümsüz hale gelmesi demektir."
+  },
+  {
+    "id": "C1.2-MC-013",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "L'___ d'une subvention publique exige la présentation d'un bilan certifié.",
+    "prompt": "« Octroyer » (tahsis etmek, bağışlamak) fiilinin doğru adlaştırma biçimini seçin.",
+    "options": [
+      "octroyement",
+      "octroi",
+      "octroiation",
+      "octroyance"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Octroyer » fiilinden türeyen standart resmi isim « l'octroi »dur (hibe, izin veya ayrıcalık tahsisi)."
+  },
+  {
+    "id": "C1.2-MC-014",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "La ___ progressive du déficit commercial suppose une montée en gamme de l'industrie.",
+    "prompt": "« Résorber » (eritmek, kademeli olarak azaltıp gidermek) fiilinin doğru isim karşılığını seçin.",
+    "options": [
+      "résorbement",
+      "résorbiation",
+      "résorption",
+      "résorbance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ekonomi ve yönetim dilinde « résorber un déficit / le chômage » fiilinin adlaşmış hali « la résorption »dur."
+  },
+  {
+    "id": "C1.2-MC-015",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "L'___ des infrastructures ferroviaires explique la fréquence des incidents techniques sur cette ligne.",
+    "prompt": "« Vétuste » (eskimiş, köhneleşmiş) sıfatının isim halini seçin.",
+    "options": [
+      "vétustesse",
+      "vétustation",
+      "vétustance",
+      "vétusté"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Vétuste » sıfatından türeyen isim « la vétusté » (eskime, yıpranma) biçimindedir."
+  },
+  {
+    "id": "C1.2-MC-016",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "En amont de la conférence, il convient que chaque délégation ___ ses amendements par écrit.",
+    "prompt": "« Il convient que » resmi kişi dışı yapısından sonra doğru kipi seçin.",
+    "options": [
+      "soumet",
+      "soumettra",
+      "soumette",
+      "soumettait"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Il convient que » gereklilik ve uygunluk bildiren kişi dışı bir kalıp olduğu için ardından subjonctif (« soumette ») gelir."
+  },
+  {
+    "id": "C1.2-MC-017",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "À l'issue de l'audit interne, il s'avère que le prestataire ___ déjà informé de la faille.",
+    "prompt": "Olumlu « il s'avère que » yapısının gerektirdiği doğru kipi seçin.",
+    "options": [
+      "était",
+      "soit",
+      "fût",
+      "serait été"
+    ],
+    "correctIndex": 0,
+    "explanation": "Olumlu cümlede « il s'avère que » (= ortaya çıkıyor ki) kesinleşmiş bir olguyu bildirdiğinden indicatif (« était ») ile kullanılır."
+  },
+  {
+    "id": "C1.2-MC-018",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Il importe peu que ce rapport ___ publié dès cette semaine, pourvu qu'il soit exhaustif.",
+    "prompt": "« Il importe peu que » yapısından sonra doğru fiil çekimini işaretleyin.",
+    "options": [
+      "est",
+      "sera",
+      "était",
+      "soit"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Il importe peu que » değerlendirme ve görelilik belirttiği için yan cümlede daima subjonctif (« soit ») ister."
+  },
+  {
+    "id": "C1.2-MC-019",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Il ___ au chef de projet de veiller à la conformité réglementaire des livrables.",
+    "prompt": "« Görev/sorumluluk olarak birine düşmek » anlamındaki resmi kişi dışı fiili seçin.",
+    "options": [
+      "émane",
+      "procède",
+      "résulte",
+      "incombe"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Il incombe à quelqu'un de faire quelque chose » resmi dilde bir sorumluluğun bir kişiye veya makama ait olduğunu bildirir."
+  },
+  {
+    "id": "C1.2-MC-020",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "___ constater que les objectifs initiaux n'ont été atteints que partiellement.",
+    "prompt": "« İster istemez kabul etmek / görmek gerekir ki » anlamındaki akademik kalıbı seçin.",
+    "options": [
+      "Force est de",
+      "Loin est de",
+      "Grâce est de",
+      "Suite est de"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Force est de constater que... » akademik ve yönetsel metinlerde kaçınılmaz bir gerçeği teslim etmek için kullanılan kalıptır."
+  },
+  {
+    "id": "C1.2-MC-021",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Bir yönetim kurulu toplantısında meslektaşınızın önerisine diplomatik ve yapıcı biçimde çekince koymak için hangi ifade en uygundur?",
+    "options": [
+      "Votre proposition est totalement irréaliste et hors sujet.",
+      "Vous n'avez visiblement pas pris la peine de consulter les chiffres.",
+      "Il est hors de question que nous perdions du temps avec cette piste.",
+      "Je partage pleinement votre souci d'efficacité ; toutefois, la faisabilité budgétaire de ce calendrier suscite quelques réserves."
+    ],
+    "correctIndex": 3,
+    "explanation": "Diplomatik üslupta önce ortak bir hedef teslim edilir (« Je partage... »), ardından « toutefois » ve « suscite quelques réserves » ile yumuşak eleştiri sunulur."
+  },
+  {
+    "id": "C1.2-MC-022",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Leur demande de subvention exceptionnelle s'est heurtée à une ___ de la part du Trésor.",
+    "prompt": "« Kesin ve tartışmaya kapalı bir ret yanıtıyla karşılaşmak » anlamındaki hukuki/idari deyimi seçin.",
+    "options": [
+      "clause de style",
+      "mise en demeure",
+      "fin de non-recevoir",
+      "voie de recours"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Se heurter à une fin de non-recevoir » bir talebin gerekçesiz veya kesin bir biçimde reddedilmesi anlamına gelir."
+  },
+  {
+    "id": "C1.2-MC-023",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Bir ortaklık teklifini kurumsal itibarı koruyarak nazikçe reddeden resmi e-posta kapanışı hangisidir?",
+    "options": [
+      "Nous refusons catégoriquement votre offre qui ne nous intéresse pas.",
+      "Au regard de nos engagements actuels, nous ne sommes malheureusement pas en mesure de donner une suite favorable à votre proposition.",
+      "Votre dossier manque de sérieux, revenez l'an prochain.",
+      "On verra plus tard si on a le temps de lire votre courrier."
+    ],
+    "correctIndex": 1,
+    "explanation": "« Ne pas être en mesure de donner une suite favorable à... » kurumsal Fransızcada standart, saygılı ret formülüdür."
+  },
+  {
+    "id": "C1.2-MC-024",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "___ ces résultats encourageants, il n'en demeure pas moins que la marge d'erreur reste élevée.",
+    "prompt": "« Bu umut verici sonuçlara rağmen » anlamında resmi ödünleme (concession) edatını seçin.",
+    "options": [
+      "Attendu",
+      "Moyennant",
+      "Hormis",
+      "Nonobstant"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Nonobstant » (= en dépit de, malgré) yüksek üsluplu hukuk, ekonomi ve akademi metinlerinde kullanılan ödünleme edatıdır."
+  },
+  {
+    "id": "C1.2-MC-025",
+    "subLevel": "C1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Une relecture attentive permet de ___ plusieurs biais méthodologiques dans le protocole expérimental.",
+    "prompt": "« Dikkatli incelemeyle gizli kusurları veya önyargıları tespit etmek » anlamındaki fiili seçin.",
+    "options": [
+      "déceler",
+      "proscrire",
+      "abroger",
+      "esquiver"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Déceler un biais / une anomalie » ilk bakışta fark edilmeyen bir kusuru ya da izi inceleme sonucunda ortaya çıkarmak demektir."
+  },
+  {
+    "id": "C1.2-FB-001",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doğru fiille doldurun: « Ce fonds d'urgence vise à ___ (telafi etmek / gidermek — mastar, edatsız) l'insuffisance des aides régionales. »",
+    "acceptedAnswers": ["pallier"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Pallier » doğrudan geçişli olduğu için « à » edatı olmadan « pallier l'insuffisance » şeklinde kullanılır."
+  },
+  {
+    "id": "C1.2-FB-002",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu fiil + uygun edatla doldurun: « Un audit indépendant est indispensable pour ___ (çözüm getirmek / düzeltmek — mastar + gerekli edat) ces retards chroniques. »",
+    "acceptedAnswers": ["remédier à"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Remédier » fiili mutlaka « à » edatıyla kurulur: « remédier à ces retards »."
+  },
+  {
+    "id": "C1.2-FB-003",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « La société défenderesse se ___ (se prévaloir — şimdiki zaman, 3. tekil şahıs) d'une clause d'exonération antérieure. »",
+    "acceptedAnswers": ["prévaut"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Se prévaloir » fiilinin şimdiki zaman 3. tekil şahıs çekimi « se prévaut »tur (se prévaloir de)."
+  },
+  {
+    "id": "C1.2-FB-004",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « Le décret publié ce matin vient ___ (resmen onaylamak / tescil etmek — mastar) les recommandations du Haut Conseil. »",
+    "acceptedAnswers": ["entériner"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Entériner » alınmış bir kararı veya öneriyi resmen onaylayıp yürürlüğe sokmak demektir."
+  },
+  {
+    "id": "C1.2-FB-005",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « Ces archives inédites ___ (corroborer — şimdiki zaman, 3. çoğul şahıs) pleinement la chronologie établie par l'historien. »",
+    "acceptedAnswers": ["corroborent"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Corroborer » mevcut bir bulguyu veya kronolojiyi yeni kanıtlarla desteklemek anlamına gelir."
+  },
+  {
+    "id": "C1.2-FB-006",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « Les services sanitaires tentent de ___ (sınırlandırmak / yayılmasını önlemek — mastar) le foyer épidémique avant lundi. »",
+    "acceptedAnswers": ["circonscrire"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Circonscrire » bir krizi, yangını veya salgını belirli bir alanla sınırlandırmak anlamındadır."
+  },
+  {
+    "id": "C1.2-FB-007",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « Il serait maladroit d'___ (geçiştirmek / kaçınmak — mastar) la question des coûts de transition dans le rapport final. »",
+    "acceptedAnswers": ["éluder"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Éluder une question » hassas bir soruyu veya başlığı doğrudan ele almaktan kaçınmak demektir."
+  },
+  {
+    "id": "C1.2-FB-008",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « De nouveaux essais cliniques ont fini par ___ (çürütmek / geçersiz kılmak — mastar) l'hypothèse initiale. »",
+    "acceptedAnswers": ["infirmer"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Infirmer une hypothèse » bir savı veya varsayımı kanıtlarla geçersiz kılmak anlamında « corroborer »nin karşıtıdır."
+  },
+  {
+    "id": "C1.2-FB-009",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kök fiili adlaştırın: « La ___ (promulguer — isim hali) de la loi de finances interviendra avant la fin du mois. »",
+    "acceptedAnswers": ["promulgation"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Promulguer » (yasayı resmen ilan etmek) fiilinin adlaşmış biçimi « la promulgation »dur."
+  },
+  {
+    "id": "C1.2-FB-010",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kök fiili adlaştırın: « Toute ___ (résilier — isim hali) anticipée du bail commercial est soumise à un préavis de six mois. »",
+    "acceptedAnswers": ["résiliation"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Résilier un contrat / un bail » (sözleşmeyi feshetmek) fiilinin isim biçimi « la résiliation »dır."
+  },
+  {
+    "id": "C1.2-FB-011",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kök sıfatı adlaştırın: « L'___ (obsolète — isim hali) programmée des équipements informatiques alourdit l'empreinte carbone. »",
+    "acceptedAnswers": ["obsolescence"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Obsolète » sıfatının isim karşılığı « l'obsolescence » (kullanımdan düşme, eskime) sözcüğüdür."
+  },
+  {
+    "id": "C1.2-FB-012",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kök fiili adlaştırın: « L'___ (assainir — isim hali) des finances publiques demeure une priorité affichée par la Cour des comptes. »",
+    "acceptedAnswers": ["assainissement"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Assainir » (iyileştirmek, sağlığa kavuşturmak) fiilinin isim biçimi « l'assainissement »dır."
+  },
+  {
+    "id": "C1.2-FB-013",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kök sıfatı adlaştırın: « L'___ (exigu — dişil kökten isim hali) des locaux ne permet plus d'accueillir l'ensemble des chercheurs. »",
+    "acceptedAnswers": ["exiguïté"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Exigu / exiguë » (dar, sıkışık) sıfatının isim hali tréma ile « l'exiguïté » olarak yazılır."
+  },
+  {
+    "id": "C1.2-FB-014",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kök fiili adlaştırın: « La ___ (dissoudre — isim hali) de la coentreprise a été actée à l'unanimité des actionnaires. »",
+    "acceptedAnswers": ["dissolution"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Dissoudre » (feshetmek, dağıtmak) fiilinin adlaştırması « la dissolution »dur."
+  },
+  {
+    "id": "C1.2-FB-015",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kişi dışı kalıbı edatıyla tamamlayın: « Avant toute décision, il convient ___ (uygun olmak — mastar öncesi edat) procéder à une analyse d'impact. »",
+    "acceptedAnswers": ["de"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Il convient de + mastar » resmi Fransızcada « ...yapmak yerinde/uygun olur » anlamındaki standart kişi dışı yapıdır."
+  },
+  {
+    "id": "C1.2-FB-016",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doğru kiple doldurun: « Il importe peu que le fournisseur ___ (être — subjonctif présent) établi à l'étranger, dès lors qu'il respecte le cahier des charges. »",
+    "acceptedAnswers": ["soit"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Il importe peu que » yapısından sonra fiil her zaman subjonctif (« soit ») kipinde çekilir."
+  },
+  {
+    "id": "C1.2-FB-017",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kişi dışı ifadeyi doldurun: « Après vérification des registres, il s'___ (s'avérer — şimdiki zaman, 3. tekil şahıs) que trois factures étaient en doublon. »",
+    "acceptedAnswers": ["avère"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Il s'avère que » (= anlaşılıyor ki, ortaya çıkıyor ki) fiilinin présent çekiminde vurgu « è » ile « s'avère » yazılır."
+  },
+  {
+    "id": "C1.2-FB-018",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kişi dışı yapıyı tamamlayın: « Il ___ (incomber — şimdiki zaman, 3. tekil şahıs) aux autorités locales de garantir la continuité du service public. »",
+    "acceptedAnswers": ["incombe"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Il incombe à quelqu'un de... » görev ve yetki paylaşımını belirten resmi kişi dışı yapıdır."
+  },
+  {
+    "id": "C1.2-FB-019",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Resmi kalıbı tek sözcükle tamamlayın: « Il y a ___ (yerinde/gerekli olmak: il y a ___ de) réviser les clauses de confidentialité sans délai. »",
+    "acceptedAnswers": ["lieu"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Il y a lieu de + mastar » hukuk ve yönetim dilinde « ...yapılması gerekir / yerinde olur » anlamına gelir."
+  },
+  {
+    "id": "C1.2-FB-020",
+    "subLevel": "C1.2",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Diplomatik kalıbı tek sözcükle tamamlayın: « Nous ne sommes pas en ___ (imkân/konumda olmak: être en ___ de) valider cette dépense sans pièce justificative. »",
+    "acceptedAnswers": ["mesure"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Ne pas être en mesure de + mastar » resmi yazışmalarda bir talebi kibarca geri çevirmek için kullanılır."
+  },
+  {
+    "id": "C1.2-WO-001",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu ek kaynak, personel eksikliğini gidermeyi amaçlıyor» cümlesini kurun.",
+    "tokens": ["le manque", "Ce budget", "supplémentaire", "vise à", "pallier", "de personnel", "."],
+    "correctOrder": ["Ce budget", "supplémentaire", "vise à", "pallier", "le manque", "de personnel", "."],
+    "explanation": "« Pallier » doğrudan geçişli olduğu için edatsız biçimde « pallier le manque de personnel » şeklinde kurulur."
+  },
+  {
+    "id": "C1.2-WO-002",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu yapısal aksaklığa ivedilikle çözüm bulmak gerekir» cümlesini kurun.",
+    "tokens": ["ce", "Il convient", "de remédier sans délai", "à", "dysfonctionnement", "structurel", "."],
+    "correctOrder": ["Il convient", "de remédier sans délai", "à", "ce", "dysfonctionnement", "structurel", "."],
+    "explanation": "« Il convient de remédier à... » kalıbında « sans délai » eylemin ivediliğini vurgular."
+  },
+  {
+    "id": "C1.2-WO-003",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Sözleşmede yer alan hiçbir muafiyete dayanamaz» cümlesini oluşturun.",
+    "tokens": ["d'aucune", "Il ne saurait", "se prévaloir", "dérogation", "prévue", "au contrat", "."],
+    "correctOrder": ["Il ne saurait", "se prévaloir", "d'aucune", "dérogation", "prévue", "au contrat", "."],
+    "explanation": "« Ne saurait » (= kesinlikle yapamaz) ve « se prévaloir de » resmi hukuk dilinin temel kalıplarıdır."
+  },
+  {
+    "id": "C1.2-WO-004",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Yönetim kurulu komisyonda müzakere edilen bu uzlaşıyı hemen onayladı» cümlesini kurun.",
+    "tokens": ["ce compromis", "Le conseil", "a aussitôt", "entériné", "négocié", "en commission", "."],
+    "correctOrder": ["Le conseil", "a aussitôt", "entériné", "ce compromis", "négocié", "en commission", "."],
+    "explanation": "« Entériner un compromis » yerleşik kurumsal eşdizimidir ve « aussitôt » yardımcı fiille ortaç arasına girer."
+  },
+  {
+    "id": "C1.2-WO-005",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu yeni veriler başlangıç varsayımımızı doğruluyor» cümlesini kurun.",
+    "tokens": ["notre", "Ces nouvelles", "données", "corroborent", "hypothèse", "initiale", "."],
+    "correctOrder": ["Ces nouvelles", "données", "corroborent", "notre", "hypothèse", "initiale", "."],
+    "explanation": "« Corroborer une hypothèse » akademik metinlerde sık kullanılan doğrudan geçişli eşdizimdir."
+  },
+  {
+    "id": "C1.2-WO-006",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Tartışmayı yalnızca hukuki yönlerle sınırlayalım» cümlesini kurun.",
+    "tokens": ["aux seuls", "Efforçons-nous", "de circonscrire", "le débat", "aspects", "juridiques", "."],
+    "correctOrder": ["Efforçons-nous", "de circonscrire", "le débat", "aux seuls", "aspects", "juridiques", "."],
+    "explanation": "« Circonscrire le débat à... » bir tartışmanın sınırlarını çizmek anlamına gelir."
+  },
+  {
+    "id": "C1.2-WO-007",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Sözcü özellikle çetrefilli bir soruyu geçiştirmeye çalıştı» cümlesini kurun.",
+    "tokens": ["d'éluder", "Le porte-parole", "a tenté", "une question", "particulièrement", "épineuse", "."],
+    "correctOrder": ["Le porte-parole", "a tenté", "d'éluder", "une question", "particulièrement", "épineuse", "."],
+    "explanation": "« Éluder une question épineuse » zorlayıcı bir sorudan kaçınmayı ifade eden resmi eşdizimdir."
+  },
+  {
+    "id": "C1.2-WO-008",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu sonuçların en yüksek titizlikle doğrulanması yerinde olur» cümlesini kurun.",
+    "tokens": ["ces résultats", "Il convient", "de vérifier", "avec", "la plus grande", "rigueur", "."],
+    "correctOrder": ["Il convient", "de vérifier", "ces résultats", "avec", "la plus grande", "rigueur", "."],
+    "explanation": "« Il convient de + mastar » ardından nesne ve tarz öbeği düzenli sırayla gelir."
+  },
+  {
+    "id": "C1.2-WO-009",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «İlk öngörülerin aşırı iyimser olduğu ortaya çıktı» cümlesini kurun.",
+    "tokens": ["que", "Il s'est avéré", "les prévisions", "initiales", "étaient", "trop optimistes", "."],
+    "correctOrder": ["Il s'est avéré", "que", "les prévisions", "initiales", "étaient", "trop optimistes", "."],
+    "explanation": "« Il s'est avéré que » olumlu geçmiş olgu bildirdiği için yan cümlede imparfait (« étaient ») alır."
+  },
+  {
+    "id": "C1.2-WO-010",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu raporun bugün mü yoksa yarın mı teslim edildiğinin pek önemi yok» cümlesini kurun.",
+    "tokens": ["soit", "Il importe peu", "que", "ce rapport", "remis", "ce soir", "ou demain", "."],
+    "correctOrder": ["Il importe peu", "que", "ce rapport", "soit", "remis", "ce soir", "ou demain", "."],
+    "explanation": "« Il importe peu que » yapısının ardından edilgen subjonctif (« soit remis ») kullanılır."
+  },
+  {
+    "id": "C1.2-WO-011",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Mali disiplinin uzun vadede pek az ilerleme kaydettiğini teslim etmek gerekir» cümlesini kurun.",
+    "tokens": ["que", "Force est", "de constater", "la rigueur budgétaire", "n'a guère", "porté", "ses fruits", "."],
+    "correctOrder": ["Force est", "de constater", "que", "la rigueur budgétaire", "n'a guère", "porté", "ses fruits", "."],
+    "explanation": "« Force est de constater que » ve « ne ... guère » C1 akademik eleştiri dilinin temel araçlarıdır."
+  },
+  {
+    "id": "C1.2-WO-012",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Yazar, tezini resmi istatistiklerle destekliyor» cümlesini kurun.",
+    "tokens": ["par", "L'auteure", "étaie", "sa thèse", "des statistiques", "officielles", "."],
+    "correctOrder": ["L'auteure", "étaie", "sa thèse", "par", "des statistiques", "officielles", "."],
+    "explanation": "« Étayer une thèse par... » (présent: étaie) bir argümanı kanıtlarla desteklemek için kullanılır."
+  },
+  {
+    "id": "C1.2-WO-013",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu projenin kalıcılığı, yerel yönetimlerin desteğine bağlıdır» cümlesini kurun.",
+    "tokens": ["dépend", "La pérennité", "de ce projet", "de l'engagement", "des collectivités", "locales", "."],
+    "correctOrder": ["La pérennité", "de ce projet", "dépend", "de l'engagement", "des collectivités", "locales", "."],
+    "explanation": "« Pérennité » ve « engagement » adlaştırmaları yoğun ve resmi bir akademik cümle kurar."
+  },
+  {
+    "id": "C1.2-WO-014",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «İyi niyetinize karşın bu takvim ciddi çekinceler uyandırıyor» cümlesini kurun.",
+    "tokens": ["sérieuses", "Malgré", "votre bonne volonté,", "ce calendrier", "suscite", "de", "réserves", "."],
+    "correctOrder": ["Malgré", "votre bonne volonté,", "ce calendrier", "suscite", "de", "sérieuses", "réserves", "."],
+    "explanation": "Çoğul sıfat isimden önce geldiğinde « des » yerine « de » kullanılır: « de sérieuses réserves »."
+  },
+  {
+    "id": "C1.2-WO-015",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu teklife olumlu yanıt verecek konumda değiliz» cümlesini kurun.",
+    "tokens": ["en mesure", "Nous ne sommes", "pas", "de donner", "suite", "à cette requête", "."],
+    "correctOrder": ["Nous ne sommes", "pas", "en mesure", "de donner", "suite", "à cette requête", "."],
+    "explanation": "« Ne pas être en mesure de donner suite à... » resmi ret yazışmalarının nezaket standardıdır."
+  },
+  {
+    "id": "C1.2-WO-016",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Tüm tarafların anlaşmanın ruhuna uyması zorunludur» cümlesini kurun.",
+    "tokens": ["que", "Il est impératif", "toutes les parties", "respectent", "l'esprit", "de l'accord", "."],
+    "correctOrder": ["Il est impératif", "que", "toutes les parties", "respectent", "l'esprit", "de l'accord", "."],
+    "explanation": "« Il est impératif que » zorunluluk bildirdiği için yan cümlede subjonctif (« respectent ») ister."
+  },
+  {
+    "id": "C1.2-WO-017",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu ilk kazanımlara rağmen yürürlükteki süreç kırılganlığını koruyor» cümlesini kurun.",
+    "tokens": ["demeure", "Nonobstant", "ces acquis", "initiaux,", "la procédure", "actuelle", "fragile", "."],
+    "correctOrder": ["Nonobstant", "ces acquis", "initiaux,", "la procédure", "actuelle", "demeure", "fragile", "."],
+    "explanation": "« Nonobstant » cümle başında ödünleme (concession) kurar ve cümle « demeure fragile » ile tamamlanır."
+  },
+  {
+    "id": "C1.2-WO-018",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu yetki ihlali kurumun güvenilirliğini zedeleme riski taşıyor» cümlesini kurun.",
+    "tokens": ["de compromettre", "Cet excès", "de pouvoir", "risque", "la crédibilité", "de l'institution", "."],
+    "correctOrder": ["Cet excès", "de pouvoir", "risque", "de compromettre", "la crédibilité", "de l'institution", "."],
+    "explanation": "« Compromettre la crédibilité » kurumsal risk analizlerinde sık kullanılan bir eşdizimdir."
+  },
+  {
+    "id": "C1.2-WO-019",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu ihmalin sorumluluğu doğrudan dış denetçiye aittir» cümlesini kurun.",
+    "tokens": ["à", "La responsabilité", "de cette négligence", "incombe directement", "l'auditeur", "externe", "."],
+    "correctOrder": ["La responsabilité", "de cette négligence", "incombe directement", "à", "l'auditeur", "externe", "."],
+    "explanation": "« Incomber à quelqu'un » bir sorumluluğun veya yükümlülüğün kime ait olduğunu bildirir."
+  },
+  {
+    "id": "C1.2-WO-020",
+    "subLevel": "C1.2",
+    "type": "word_order",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Çalışmanızın kapsamlı olmasının yanında yönteminiz tartışma yaratıyor» cümlesini kurun.",
+    "tokens": ["votre démarche", "Si", "votre étude", "est rigoureuse,", "mérite", "d'être", "affinée", "."],
+    "correctOrder": ["Si", "votre étude", "est rigoureuse,", "votre démarche", "mérite", "d'être", "affinée", "."],
+    "explanation": "« Si + övgü, ... mérite d'être affinée » akademik hakem raporlarında diplomatik eleştiri kalıbıdır."
+  },
+  {
+    "id": "C1.2-MT-001",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Akademik ve resmi fiilleri doğru eşdizimli nesneleriyle eşleştirin.",
+    "pairs": [
+      { "left": "pallier", "right": "une carence budgétaire" },
+      { "left": "remédier", "right": "à un dysfonctionnement chronique" },
+      { "left": "entériner", "right": "une décision collégiale" },
+      { "left": "éluder", "right": "une question embarrassante" }
+    ],
+    "explanation": "« Pallier » doğrudan nesne, « remédier » ise « à » edatı alır; « entériner » onaylamak, « éluder » geçiştirmek demektir."
+  },
+  {
+    "id": "C1.2-MT-002",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Resmi fiilleri uygun edat ve anlam alanlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "se prévaloir", "right": "d'un droit acquis" },
+      { "left": "déroger", "right": "à une disposition légale" },
+      { "left": "statuer", "right": "sur un recours contentieux" },
+      { "left": "corroborer", "right": "une hypothèse scientifique" }
+    ],
+    "explanation": "« Se prévaloir de », « déroger à », « statuer sur » ve doğrudan geçişli « corroborer » resmi yazının temel eşdizimleridir."
+  },
+  {
+    "id": "C1.2-MT-003",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Fiilleri resmi adlaştırma (nominalisation) karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "promulguer", "right": "la promulgation" },
+      { "left": "résilier", "right": "la résiliation" },
+      { "left": "octroyer", "right": "l'octroi" },
+      { "left": "résorber", "right": "la résorption" }
+    ],
+    "explanation": "Adlaştırma, hukuk ve ekonomi metinlerinde eylemleri yoğun isim öbeklerine dönüştürür."
+  },
+  {
+    "id": "C1.2-MT-004",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sıfatları soyut isim (adlaştırma) biçimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "pérenne", "right": "la pérennité" },
+      { "left": "caduc / caduque", "right": "la caducité" },
+      { "left": "vétuste", "right": "la vétusté" },
+      { "left": "exigu / exiguë", "right": "l'exiguïté" }
+    ],
+    "explanation": "« Pérennité, caducité, vétusté, exiguïté » C1 düzeyindeki resmi sıfat türetmeleridir."
+  },
+  {
+    "id": "C1.2-MT-005",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Kişi dışı yapıları gerektirdikleri kip veya edatla eşleştirin.",
+    "pairs": [
+      { "left": "Il convient que", "right": "chacun respecte la confidentialité." },
+      { "left": "Il s'avère que", "right": "les données étaient incomplètes." },
+      { "left": "Il importe peu que", "right": "le rapport soit bref ou détaillé." },
+      { "left": "Il y a lieu de", "right": "réexaminer chaque clause." }
+    ],
+    "explanation": "« Il convient que » ve « il importe peu que » subjonctif ister; olumlu « il s'avère que » indicatif, « il y a lieu de » ise mastar alır."
+  },
+  {
+    "id": "C1.2-MT-006",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Günlük ifadeleri C1 düzeyindeki resmi/akademik eşdeğerleriyle eşleştirin.",
+    "pairs": [
+      { "left": "combler un manque", "right": "pallier une lacune" },
+      { "left": "éviter de répondre", "right": "éluder une interrogation" },
+      { "left": "confirmer une idée", "right": "corroborer une thèse" },
+      { "left": "limiter un problème", "right": "circonscrire un incident" }
+    ],
+    "explanation": "Üslup yükseltme (registre soutenu) gündelik fiillerin yerini kesin anlamlı akademik fiillere bırakmasını sağlar."
+  },
+  {
+    "id": "C1.2-MT-007",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Diplomatik yazışma ifadelerini iletişim amaçlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Force est de constater que...", "right": "Kaçınılmaz bir olguyu teslim etme" },
+      { "left": "Sous réserve d'un accord écrit...", "right": "Açık bir ön koşul koyma" },
+      { "left": "Loin de moi l'idée de contester...", "right": "Eleştiri öncesi yumuşatma" },
+      { "left": "Nous ne sommes pas en mesure de...", "right": "Talebi kibarca reddetme" }
+    ],
+    "explanation": "Kurumsal ve akademik iletişimde kalıp ifadeler eleştirinin veya reddin keskinliğini dengeler."
+  },
+  {
+    "id": "C1.2-MT-008",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sık karıştırılan resmi fiil çiftlerini (paronymes) doğru anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "recouvrer ses droits", "right": "kaybedilen hakları geri kazanmak" },
+      { "left": "recouvrir une surface", "right": "bir yüzeyi örtmek / kaplamak" },
+      { "left": "infirmer un diagnostic", "right": "bir tanıyı çürütmek" },
+      { "left": "confirmer un diagnostic", "right": "bir tanıyı doğrulamak" }
+    ],
+    "explanation": "« Recouvrer / recouvrir » ve « infirmer / confirmer » yazılışça yakın ancak anlamca tamamen ayrı çiftlerdir."
+  },
+  {
+    "id": "C1.2-MT-009",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Ekonomi ve hukuk fiillerini isim halleriyle eşleştirin.",
+    "pairs": [
+      { "left": "pérenniser", "right": "la pérennisation" },
+      { "left": "accroître", "right": "l'accroissement" },
+      { "left": "abroger", "right": "l'abrogation" },
+      { "left": "entériner", "right": "l'entérinement" }
+    ],
+    "explanation": "« -isation, -issement, -ation, -ement » ekleri resmi belgelerde fiillerin adlaştırılmasında ayırt edicidir."
+  },
+  {
+    "id": "C1.2-MT-010",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Resmi geçiş ifadelerini işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Nonobstant ce revers,", "right": "Ödünleme (Zıtlığa rağmen)" },
+      { "left": "À cet égard,", "right": "Bu bakımdan / İlgili noktada" },
+      { "left": "Il n'en demeure pas moins que", "right": "Yine de değişmeyen gerçek şu ki" },
+      { "left": "Par voie de conséquence,", "right": "Bunun doğal sonucu olarak" }
+    ],
+    "explanation": "İleri düzey söylem belirteçleri uzun paragraflar arasında mantıksal akışı sağlar."
+  },
+  {
+    "id": "C1.2-MT-011",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İleri düzey isim tamlaması/fiil eşdizimlerini tamamlayın.",
+    "pairs": [
+      { "left": "se heurter à", "right": "une fin de non-recevoir" },
+      { "left": "susciter", "right": "de vives réserves" },
+      { "left": "étayer", "right": "une démonstration empirique" },
+      { "left": "déceler", "right": "une anomalie comptable" }
+    ],
+    "explanation": "C1 düzeyinde sözcük bilgisi, yalnızca kelimeyi değil onunla birlikte kullanılan doğal fiil-isim eşleşmelerini bilmeyi gerektirir."
+  },
+  {
+    "id": "C1.2-MT-012",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Eylem ve sorumluluk bildiren fiilleri zorunlu edatlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "incomber", "right": "à la direction générale" },
+      { "left": "émaner", "right": "du secrétariat d'État" },
+      { "left": "se solder", "right": "par un échec partiel" },
+      { "left": "souscrire", "right": "à cette recommandation" }
+    ],
+    "explanation": "« Incomber à, émaner de, se solder par, souscrire à » kurumsal Fransızcada sabit edat alır."
+  },
+  {
+    "id": "C1.2-MT-013",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Doğrudan/sert eleştirileri diplomatik karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Ce chiffre est faux.", "right": "Cette estimation mériterait d'être vérifiée." },
+      { "left": "Vous oubliez le coût.", "right": "Il conviendrait d'intégrer l'impact financier." },
+      { "left": "C'est impossible.", "right": "Ce calendrier paraît difficilement tenable." },
+      { "left": "Votre texte est confus.", "right": "Certains passages gagneraient en clarté." }
+    ],
+    "explanation": "Conditionnel (« mériterait, conviendrait, gagneraient ») ve küçültücü zarflar (« difficilement ») profesyonel eleştiriyi yumuşatır."
+  },
+  {
+    "id": "C1.2-MT-014",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Akademik sıfatları doğru adlaştırmalarıyla eşleştirin.",
+    "pairs": [
+      { "left": "opiniâtre", "right": "l'opiniâtreté" },
+      { "left": "précaire", "right": "la précarité" },
+      { "left": "ténu", "right": "la ténuité" },
+      { "left": "ambigu", "right": "l'ambiguïté" }
+    ],
+    "explanation": "« Opiniâtreté, précarité, ténuité, ambiguïté » yüksek düzey akademik metinlerde sıkça karşımıza çıkan soyut adlardır."
+  },
+  {
+    "id": "C1.2-MT-015",
+    "subLevel": "C1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Kişi dışı yapı başlangıçlarını doğru devamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Il appert des pièces produites", "right": "que le délai était dépassé." },
+      { "left": "Il sied de rappeler", "right": "le cadre réglementaire applicable." },
+      { "left": "Il va sans dire que", "right": "cette clause reste confidentielle." },
+      { "left": "Il est impératif que", "right": "le quorum soit atteint." }
+    ],
+    "explanation": "« Il appert que » ve « il va sans dire que » indicatif alırken « il est impératif que » subjonctif, « il sied de » ise mastar alır."
+  },
+  {
+    "id": "C1.2-ES-001",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le recrutement d'experts",
+      "devrait nous permettre",
+      "dès ce trimestre",
+      "de pallier à ce déficit."
+    ],
+    "errorIndex": 3,
+    "correction": "de pallier ce déficit.",
+    "explanation": "« Pallier » fiili doğrudan geçişli olduğu için « à » edatı olmadan « pallier ce déficit » biçiminde kullanılır."
+  },
+  {
+    "id": "C1.2-ES-002",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Cette réforme urgente",
+      "doit permettre",
+      "de remédier rapidement",
+      "les retards accumulés."
+    ],
+    "errorIndex": 3,
+    "correction": "aux retards accumulés.",
+    "explanation": "« Remédier » fiili « à » edatıyla geçiş kurduğu için « aux retards accumulés » olmalıdır."
+  },
+  {
+    "id": "C1.2-ES-003",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Il importe peu",
+      "que le fournisseur",
+      "obtient ou non",
+      "cette certification dès juin."
+    ],
+    "errorIndex": 2,
+    "correction": "obtienne ou non",
+    "explanation": "« Il importe peu que » kişi dışı yapısından sonra yan cümlede subjonctif (« obtienne ») gerekir."
+  },
+  {
+    "id": "C1.2-ES-004",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Aucun ancien salarié",
+      "ne peut se prévaloir sur",
+      "une prime exceptionnelle",
+      "versée à titre discrétionnaire."
+    ],
+    "errorIndex": 1,
+    "correction": "ne peut se prévaloir d'",
+    "explanation": "« Se prévaloir » fiili « sur » değil, « de » edatıyla (« se prévaloir d'une prime ») kullanılır."
+  },
+  {
+    "id": "C1.2-ES-005",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le fondateur",
+      "a enfin recouvert",
+      "la pleine propriété",
+      "de ses manuscrits originaux."
+    ],
+    "errorIndex": 1,
+    "correction": "a enfin recouvré",
+    "explanation": "« Örtmek » anlamındaki « recouvrir » değil, « geri kazanmak » anlamındaki « recouvrer » (« recouvré ») kullanılmalıdır."
+  },
+  {
+    "id": "C1.2-ES-006",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Il convient à examiner",
+      "l'ensemble des pièces",
+      "avant de rendre",
+      "une décision définitive."
+    ],
+    "errorIndex": 0,
+    "correction": "Il convient d'examiner",
+    "explanation": "« Il convient » kişi dışı kalıbı mastar öncesinde « à » değil « de » edatı alır: « Il convient d'examiner »."
+  },
+  {
+    "id": "C1.2-ES-007",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le responsable",
+      "n'a pas le droit",
+      "de déroger la règle",
+      "fixée par le règlement intérieur."
+    ],
+    "errorIndex": 2,
+    "correction": "de déroger à la règle",
+    "explanation": "« Déroger » fiili dolaylı geçişlidir ve « à » edatıyla (« déroger à la règle ») kurulur."
+  },
+  {
+    "id": "C1.2-ES-008",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les témoignages recueillis",
+      "viennent corroborer à",
+      "la version présentée",
+      "par l'experte indépendante."
+    ],
+    "errorIndex": 1,
+    "correction": "viennent corroborer",
+    "explanation": "« Corroborer » doğrudan geçişli bir fiildir; ardından « à » edatı getirilmez."
+  },
+  {
+    "id": "C1.2-ES-009",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Pour éviter tout blocage,",
+      "il est impératif que",
+      "chaque service soumet",
+      "son bilan dès vendredi."
+    ],
+    "errorIndex": 2,
+    "correction": "chaque service soumette",
+    "explanation": "« Il est impératif que » zorunluluk bildirdiği için subjonctif (« soumette ») gerektirir."
+  },
+  {
+    "id": "C1.2-ES-010",
+    "subLevel": "C1.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede eşdizim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "En dépit de l'exiguité",
+      "du préavis accordé,",
+      "la résiliation du bail",
+      "prendra effet lundi."
+    ],
+    "errorIndex": 0,
+    "correction": "En dépit de l'exiguïté",
+    "explanation": "« Exiguïté » sözcüğünde « u » harfinden sonraki « i » mutlaka tréma işaretiyle (« ï ») yazılır."
+  },
+  {
+    "id": "C1.2-DR-001",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Notre plan de croissance devrait tripler le chiffre d'affaires d'ici dix-huit mois. »\nB : « L'ambition du projet est indéniable ; cela dit, la fragilité de nos chaînes d'approvisionnement ne risque-t-elle pas d'en compromettre la pérennité ? »",
+    "prompt": "B kişisi bu yanıtıyla ne yapmaktadır?",
+    "options": [
+      "Büyüme planını gerekçesiz biçimde tamamen reddetmektedir.",
+      "Hedefin iddiasını takdir ettikten sonra tedarik zinciri üzerinden diplomatik bir risk uyarısı yapmaktadır.",
+      "Tedarik zincirinin zaten tamamen güvence altında olduğunu doğrulamaktadır.",
+      "On sekiz aylık sürenin çok uzun olduğunu savunmaktadır."
+    ],
+    "correctIndex": 1,
+    "explanation": "B kişisi « indéniable » ile olumlu bir açılış yaptıktan sonra « cela dit » ve soru kipiyle projenin sürdürülebilirliğine dair çekincesini nazikçe dile getirir."
+  },
+  {
+    "id": "C1.2-DR-002",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Si les archives récemment exhumées corroborent la chronologie avancée par l'auteur, elles laissent toutefois dans l'ombre les mobiles économiques du traité. »",
+    "prompt": "Eleştirmen kitap hakkında ne söylemektedir?",
+    "options": [
+      "Yeni arşivler kronolojiyi yanlışlamıştır.",
+      "Kitap yalnızca ekonomik nedenlere odaklanmaktadır.",
+      "Yeni belgeler yazarın zaman dizinini doğrulasa da antlaşmanın ekonomik nedenlerini aydınlatamamaktadır.",
+      "Yazar arşiv belgelerini hiç kullanmamıştır."
+    ],
+    "correctIndex": 2,
+    "explanation": "« Corroborer » doğrulamayı, « laisser dans l'ombre » ise karanlıkta/eksik bırakmayı ifade eder."
+  },
+  {
+    "id": "C1.2-DR-003",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "« Nous avons pris connaissance avec intérêt de votre proposition de partenariat ; toutefois, au regard de nos engagements budgétaires actuels, nous ne sommes pas en mesure d'y donner une suite favorable. »",
+    "prompt": "Bu resmi yazının temel mesajı nedir?",
+    "options": [
+      "Ortaklık bütçesi önümüzdeki ay onaylanacaktır.",
+      "Teklif yetersiz bulunduğu için yeniden yazılması istenmektedir.",
+      "Kurum teklifi kabul etmiş ve sözleşmeyi göndermiştir.",
+      "Ortaklık teklifi mevcut bütçe yükümlülükleri gerekçe gösterilerek kibarca reddedilmektedir."
+    ],
+    "correctIndex": 3,
+    "explanation": "« Ne pas être en mesure d'y donner une suite favorable » kurumsal dilde nazik ret formülüdür."
+  },
+  {
+    "id": "C1.2-DR-004",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Il convient de circonscrire cette expérimentation aux zones pilotes, afin de pallier tout manque de recul avant une généralisation à l'échelle nationale. »",
+    "prompt": "Metindeki önerinin temel amacı nedir?",
+    "options": [
+      "Denemeyi derhal tüm ülkede başlatmak",
+      "Deneyim eksikliğini gidermek adına uygulamayı şimdilik pilot bölgelerle sınırlamak",
+      "Pilot bölgelerdeki çalışmayı tamamen iptal etmek",
+      "Ulusal ölçekli sonuçları beklemeden kalıcı yasa çıkarmak"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Circonscrire à » belirli bir alanla sınırlamayı, « pallier tout manque de recul » ise yeterli deneyim eksikliğini telafi etmeyi anlatır."
+  },
+  {
+    "id": "C1.2-DR-005",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Devrions-nous mentionner ces chiffres provisoires dans la note destinée aux investisseurs ? »\nB : « Je préconiserais de les écarter pour l'heure, de peur qu'ils ne suscitent des attentes irréalistes. »",
+    "prompt": "B kişisi geçici rakamların neden nottan çıkarılmasını önermektedir?",
+    "options": [
+      "Yatırımcıların bu konuda zaten tüm verilere sahip olduğunu düşündüğü için",
+      "Geçici verilerin gerçekçi olmayan beklentiler doğurmasından çekindiği için",
+      "Notun sayfa sınırını aştığı için",
+      "Rakamların şirket lehine fazla düşük kaldığı için"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Préconiser » tavsiye etmeyi, « de peur qu'ils ne suscitent... » ise gerçekçi olmayan beklentiler yaratma riskinden kaçınmayı ifade eder."
+  },
+  {
+    "id": "C1.2-DR-006",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Nonobstant l'entérinement du protocole par le conseil, plusieurs clauses demeurent frappées d'ambiguïté quant à la répartition des coûts de vétusté. »",
+    "prompt": "Bu resmi değerlendirmeden hangi sonuç çıkarılabilir?",
+    "options": [
+      "Protokol kurulca onaylanmış olsa da eskime maliyetlerinin paylaşımına ilişkin belirsizlikler sürmektedir.",
+      "Kurul protokolü onaylamayı reddetmiştir.",
+      "Maliyet paylaşımı tüm ayrıntılarıyla netleşmiştir.",
+      "Eskime maliyetleri tamamen ortadan kaldırılmıştır."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Nonobstant l'entérinement » onaya rağmen anlamındadır; buna karşın bazı maddeler hâlâ belirsizdir."
+  },
+  {
+    "id": "C1.2-DR-007",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Le service juridique exige la réécriture intégrale de l'article 9. »\nB : « Force est de reconnaître que la formulation actuelle prête à confusion ; toutefois, une refonte totale retarderait la signature. Ne pourrions-nous pas simplement en préciser les définitions clés ? »",
+    "prompt": "B kişisinin müzakere yaklaşımı nasıl tanımlanabilir?",
+    "options": [
+      "Hukuk biriminin itirazını tamamen geçersiz saymaktadır.",
+      "İmza sürecini bilinçli olarak birkaç ay ertelemek istemektedir.",
+      "Metindeki belirsizliği kabul etmekle birlikte gecikmeyi önleyecek daha ölçülü bir düzeltme önermektedir.",
+      "9. maddenin sözleşmeden tamamen çıkarılmasını talep etmektedir."
+    ],
+    "correctIndex": 2,
+    "explanation": "« Force est de reconnaître que... » ile karşı tarafın haklı payı kabul edilir, « toutefois » ile pratik bir ara çözüm sunulur."
+  },
+  {
+    "id": "C1.2-DR-008",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Il s'avère que le prestataire ne peut se prévaloir d'aucun cas de force majeure pour éluder ses obligations contractuelles. »",
+    "prompt": "Hukuki inceleme sonucunda ne tespit edilmiştir?",
+    "options": [
+      "Mücbir sebep nedeniyle sözleşmenin otomatik olarak feshedildiği",
+      "Hizmet sağlayıcının tüm yükümlülüklerden muaf tutulduğu",
+      "Sözleşmede yükümlülüklere dair hiçbir madde bulunmadığı",
+      "Hizmet sağlayıcının sözleşme yükümlülüklerinden kaçınmak için mücbir sebep öne süremeyeceği"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Ne peut se prévaloir d'aucun cas de force majeure » mücbir sebep iddiasına dayanamayacağını, « éluder ses obligations » ise yükümlülüklerden kaçınmayı anlatır."
+  },
+  {
+    "id": "C1.2-DR-009",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "« Nous vous saurions gré de bien vouloir nous faire parvenir les pièces amendées d'ici jeudi à 17 heures, faute de quoi le dossier deviendrait caduc. »",
+    "prompt": "Bu resmi yazışmanın üslubu nasıl nitelendirilebilir?",
+    "options": [
+      "Samimi, esnek ve süre kısıtlaması olmayan",
+      "Belirsiz ve tavsiye niteliğinde",
+      "Son derece kibar ancak kesin bir son tarih ve yaptırım bildiren",
+      "Kaba ve doğrudan suçlayıcı"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Nous vous saurions gré de... » en yüksek resmi nezaket formülüdür; « faute de quoi... caduc » ise net hukuki sonucu bildirir."
+  },
+  {
+    "id": "C1.2-DR-010",
+    "subLevel": "C1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Il importe peu que cette réforme suscite des réticences ponctuelles ; l'essentiel est qu'elle remédie durablement à l'obsolescence de notre réseau. »",
+    "prompt": "Yazar reformla ilgili hangi görüşü savunmaktadır?",
+    "options": [
+      "Anlık çekincelerden ziyade ağın eskimesine kalıcı çözüm getirmesinin belirleyici olduğunu",
+      "Küçük itirazlar yüzünden reformun derhal durdurulması gerektiğini",
+      "Ağın zaten yenilenmiş olduğu için reforma gerek kalmadığını",
+      "Reformun yalnızca geçici bir iyileştirme sağlayacağını"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Il importe peu que... l'essentiel est que... » kısa vadeli tepkilerden çok kalıcı çözümün önemini vurgular."
+  }
+]

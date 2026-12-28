@@ -1,0 +1,2121 @@
+[
+  {
+    "id": "C2.3-MC-001",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "L'avocat ___ multiplier les plaidoiries lyriques, le jury demeure insensible à cette rhétorique.",
+    "options": [
+      "a beau à",
+      "a beau de",
+      "a beau",
+      "a beau pour"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Avoir beau + mastar » (... ne kadar yaparsa yapsın sonuçsuz kalmak) araya edat almadan doğrudan mastarla kurulur."
+  },
+  {
+    "id": "C2.3-MC-002",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'opposition n'aura de cesse qu'elle n'___ obtenu l'abrogation intégrale de ce décret.",
+    "options": [
+      "a",
+      "ait",
+      "aura",
+      "avait"
+    ],
+    "correctIndex": 1,
+    "explanation": "« N'avoir de cesse que + ne explétif » kalıbı ardından daima subjonctif kipi (« n'ait obtenu ») ister."
+  },
+  {
+    "id": "C2.3-MC-003",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il s'en est fallu de peu que le traité ne ___ caduc dès sa première année d'application.",
+    "options": [
+      "devînt",
+      "devint",
+      "devenait",
+      "deviendrait"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Il s'en faut de peu que » kalıbı belirsizlik ve gerçekleşmeme taşıdığı için subjonctif (edebî uyumda « devînt ») gerektirir."
+  },
+  {
+    "id": "C2.3-MC-004",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Le décret prive le fonds de toute dotation autonome ; ___ la réforme est vidée de sa substance.",
+    "options": [
+      "tant s'en faut",
+      "à Dieu ne plaise",
+      "nonobstant quoi",
+      "autant dire que"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Autant dire que » (... demekle aynı kapıya çıkar / açıkçası ... anlamına gelir) önceki olgunun kesin sonucunu özetler."
+  },
+  {
+    "id": "C2.3-MC-005",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La défiance s'est accrue à telle enseigne que le gouverneur ___ contraint de démissionner.",
+    "options": [
+      "fût",
+      "soit",
+      "fut",
+      "serait"
+    ],
+    "correctIndex": 2,
+    "explanation": "« À telle enseigne que » gerçekleşmiş bir olgunun derecesini bildirdiği için subjonctif değil, indicatif (« fut ») ile kullanılır."
+  },
+  {
+    "id": "C2.3-MC-006",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "___ les réserves exprimées par le parquet, la chambre d'instruction a ordonné le non-lieu.",
+    "options": [
+      "Nonobstant",
+      "Nonobstant de",
+      "Malgré que",
+      "En dépit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resmî hukuk edatı « nonobstant » (...e rağmen) araya « de » almadan doğrudan ad öbeğinin önüne gelir."
+  },
+  {
+    "id": "C2.3-MC-007",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ que le demandeur n'a produit aucun titre exécutoire dans le délai légal, la requête est irrecevable.",
+    "options": [
+      "Bien",
+      "Quoique",
+      "Pourvu",
+      "Attendu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mahkeme kararlarının gerekçe başlangıcı olan « Attendu que + indicatif » (... göz önünde bulundurulduğunda) anlamına gelir."
+  },
+  {
+    "id": "C2.3-MC-008",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "L'omission de la signature du greffier constitue un vice ___ qui entraîne la nullité de l'acte.",
+    "options": [
+      "véniel",
+      "dirimant",
+      "subalterne",
+      "adventice"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Un vice dirimant » hukuki bir işlemin veya akdin geçerliliğini doğrudan ortadan kaldıran temel sakatlık demektir."
+  },
+  {
+    "id": "C2.3-MC-009",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Ce discours n'a nullement désarmé ses détracteurs ; ___, il les a soudés contre lui.",
+    "options": [
+      "tant s'en faut",
+      "à Dieu ne plaise",
+      "qui pis est",
+      "de plano"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Tant s'en faut » olumsuz bir yargının ardından gelerek « hiç de öyle değil, tam aksine » anlamıyla etkiyi tersine çevirir."
+  },
+  {
+    "id": "C2.3-MC-010",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "En vertu de ce principe juridique, les crimes contre l'humanité demeurent ___.",
+    "options": [
+      "forclos",
+      "caduques",
+      "imprescriptibles",
+      "inopposables"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Imprescriptible » zamanaşımına uğramayan hak veya suçlar için kullanılan hukuki terimdir."
+  },
+  {
+    "id": "C2.3-MC-011",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il ___ de cette correspondance diplomatique que le ministre avait été informé dès octobre.",
+    "options": [
+      "apperçoit",
+      "apparut",
+      "sied",
+      "appert"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Il appert que + indicatif » (belgeden veya durumdan açıkça anlaşılmaktadır ki) yalnızca 3. tekil şahısta kullanılan hukuki/resmî yapıdır."
+  },
+  {
+    "id": "C2.3-MC-012",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Le journaliste lui a posé ___ une question embarrassante sans lui laisser le temps de se ressaisir.",
+    "options": [
+      "à l'avenant",
+      "à brûle-pourpoint",
+      "en tout état de cause",
+      "au prorata"
+    ],
+    "correctIndex": 1,
+    "explanation": "« À brûle-pourpoint » ansızın, doğrudan ve hiç hazırlık payı bırakmadan anlamına gelen deyimsel zarftır."
+  },
+  {
+    "id": "C2.3-MC-013",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le tribunal a ___ le plaignant de toutes ses demandes, faute d'intérêt légitime à agir.",
+    "options": [
+      "forclos",
+      "abrogé",
+      "débouté",
+      "promulgué"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Débouter quelqu'un de sa demande » mahkemenin davacının talebini esastan veya usulden reddetmesi demektir."
+  },
+  {
+    "id": "C2.3-MC-014",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il ne ___ guère à un magistrat de commenter publiquement une affaire encore pendante.",
+    "options": [
+      "sied",
+      "siérait-il",
+      "siée",
+      "asseoit"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Seoir » (yakışmak, uygun düşmek) fiilinin şimdiki zaman 3. tekil şahıs çekimi « il sied à » biçimindedir."
+  },
+  {
+    "id": "C2.3-MC-015",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Les positions des deux parties étaient ___, rendant vaine toute tentative de conciliation.",
+    "options": [
+      "contingentes",
+      "inconciliables",
+      "équivoques",
+      "convergentes"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Inconciliable » uzlaştırılması veya bağdaştırılması bütünüyle imkânsız karşıtlıkları ifade eder."
+  },
+  {
+    "id": "C2.3-MC-016",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "La forteresse fut prise ___, sans qu'un seul coup de canon eût retenti.",
+    "options": [
+      "de but en blanc",
+      "à corps perdu",
+      "au pied levé",
+      "sans coup férir"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Sans coup férir » hiçbir çatışma, direniş veya zahmetle karşılaşmadan anlamına gelen klasik edebî deyimdir."
+  },
+  {
+    "id": "C2.3-MC-017",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cette distinction entre l'être et le paraître relève d'une interrogation proprement ___.",
+    "options": [
+      "ontologique",
+      "tautologique",
+      "prosaïque",
+      "opportuniste"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Ontologique » varlığın doğasını ve temel kategorilerini sorgulayan felsefi alanı ifade eder."
+  },
+  {
+    "id": "C2.3-MC-018",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il s'en faut de beaucoup que cette traduction ___ la densité rythmique de l'original.",
+    "options": [
+      "restitue-t-elle",
+      "restituera",
+      "restitue",
+      "restituait"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Il s'en faut de beaucoup que » (... olmaktan çok uzak) yapısı ardından subjonctif (« restitue ») alır ve « ne » explétif gerektirmez."
+  },
+  {
+    "id": "C2.3-MC-019",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "L'auditeur a accepté d'intervenir ___, sans avoir reçu le dossier préparatoire la veille.",
+    "options": [
+      "de surcroît",
+      "au pied levé",
+      "en l'espèce",
+      "à bon escient"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Au pied levé » önceden hazırlık yapmaksızın, o anda ve doğaçlama biçimde harekete geçmeyi anlatır."
+  },
+  {
+    "id": "C2.3-MC-020",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Ayant laissé expirer le délai de recours, le requérant se vit déclarer ___ par la cour d'appel.",
+    "options": [
+      "imprescriptible",
+      "inique",
+      "subreptice",
+      "forclos"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Forclos » yasal başvuru süresini kaçırdığı için dava veya itiraz hakkını yitirmiş kimseyi tanımlar."
+  },
+  {
+    "id": "C2.3-MC-021",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Le texte comporte deux coquilles mineures ; ___, sa rigueur juridique ne souffre aucune critique.",
+    "options": [
+      "au demeurant",
+      "à telle enseigne",
+      "faute de quoi",
+      "en guise de quoi"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Au demeurant » (bununla birlikte, öte yandan) küçük bir kusura karşın temel olumlu yargıyı sürdüren zarif söylem bağlacıdır."
+  },
+  {
+    "id": "C2.3-MC-022",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "L'amendement fut glissé ___ dans l'annexe budgétaire au milieu de la nuit.",
+    "options": [
+      "ostensiblement",
+      "péremptoirement",
+      "subrepticement",
+      "solennellement"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Subrepticement » gizlice, fark ettirmeden ve usulsüz biçimde sızdırarak anlamını taşır."
+  },
+  {
+    "id": "C2.3-MC-023",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ les pièces versées au débat, la juridiction se déclare compétente pour statuer au fond.",
+    "options": [
+      "Vues",
+      "Attendues",
+      "Y comprises",
+      "Vu"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Vu » sözcüğü ad öbeğinin önünde edat işlevi gördüğünde (Vu les pièces...) daima değişmez kalır."
+  },
+  {
+    "id": "C2.3-MC-024",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Cette sanction est d'autant plus ___ qu'elle frappe des agents qui avaient eux-mêmes signalé l'abus.",
+    "options": [
+      "équitable",
+      "inique",
+      "salutaire",
+      "dirimante"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Inique » son derece adaletsiz, hakkaniyete tamamen aykırı karar veya uygulamaları niteler."
+  },
+  {
+    "id": "C2.3-MC-025",
+    "subLevel": "C2.3",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "La garantie s'applique sans exception à tous les ayants droit, ___, il va sans dire, les héritiers mineurs.",
+    "options": [
+      "y compris",
+      "nonobstant",
+      "attendu",
+      "moyennant"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Y compris » (... dahil olmak üzere) çoğul adın önünde değişmez kalır ve « sans exception » vurgusunu pekiştirir."
+  },
+  {
+    "id": "C2.3-FB-001",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il a ___ (kalıp: « avoir ___ + mastar », ne kadar uğraşırsa uğraşsın) protester, personne ne l'écoute plus.",
+    "acceptedAnswers": [
+      "beau"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Avoir beau + mastar » kalıbında « beau » sıfatı hiçbir zaman cinsiyet veya sayı uyumu almaz."
+  },
+  {
+    "id": "C2.3-FB-002",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Elle n'aura de ___ (durmak/dinlenmek bilmemek — « n'avoir de ___ que » kalıbı) qu'elle n'ait élucidé cette disparition.",
+    "acceptedAnswers": [
+      "cesse"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« N'avoir de cesse que + ne explétif + subjonctif » (...ıncaya dek durmamak) kalıbında tekil « cesse » kullanılır."
+  },
+  {
+    "id": "C2.3-FB-003",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il s'en faut de peu que le quorum ne ___ (être — subjonctif présent, 3. tekil şahıs) atteint avant la clôture.",
+    "acceptedAnswers": [
+      "soit"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Il s'en faut de peu que » kalıbı subjonctif yönetir; şimdiki zamanda « être » çekimi « soit » olur."
+  },
+  {
+    "id": "C2.3-FB-004",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "L'article 4 supprime toute voie de recours ; ___ (tek sözcük: « ___ dire que », adeta / açıkçası ... anlamına gelir) dire que la décision devient souveraine.",
+    "acceptedAnswers": [
+      "autant"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Autant dire que » (... demekle aynı kapıya çıkar) kesin çıkarım bildiren söylem kalıbıdır."
+  },
+  {
+    "id": "C2.3-FB-005",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les taux ont flambé à telle ___ (üç sözcüklü bağlaç öbeğinin ad öğesi: « à telle ___ que », o dereceye kadar ki) que la banque centrale dut intervenir.",
+    "acceptedAnswers": [
+      "enseigne"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« À telle enseigne que » (... olacak derecede) ardından indicatif kipi alan resmî sonuç bağlacıdır."
+  },
+  {
+    "id": "C2.3-FB-006",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (edat: « ...e rağmen », tek sözcüklü hukuk edatı — 'n' ile başlar) ses protestations véhémentes, l'appel fut déclaré irrecevable.",
+    "acceptedAnswers": [
+      "Nonobstant"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Nonobstant » doğrudan ad öbeğinin önüne gelen ve edebi/hukuki üslupta « rağmen » anlamı veren edattır."
+  },
+  {
+    "id": "C2.3-FB-007",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (hukuki gerekçe bağlacı: « ...dığı göz önünde bulundurularak », « ___ que ») que les faits sont avérés, le tribunal prononce la condamnation.",
+    "acceptedAnswers": [
+      "Attendu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Attendu que » mahkeme kararlarında yerleşik gerekçe cümlesi başlangıcıdır ve değişmez kalır."
+  },
+  {
+    "id": "C2.3-FB-008",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il a formulé son objection à ___ (deyim: yerli yerinde / bilerek — iki sözcük: 'b... e...') afin d'éclairer le jury.",
+    "acceptedAnswers": [
+      "bon escient"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« À bon escient » bilinçli, yerinde ve ölçülü biçimde davranmayı anlatan resmî deyimdir."
+  },
+  {
+    "id": "C2.3-FB-009",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "En l'___ (hukuki deyim: « en l'___ », somut olayda / bu davada), la clause d'arbitrage prime le droit commun.",
+    "acceptedAnswers": [
+      "espèce"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« En l'espèce » hukuk dilinde « söz konusu somut olayda / incelediğimiz bu vakada » anlamına gelir."
+  },
+  {
+    "id": "C2.3-FB-010",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il ___ (seoir — şimdiki zaman, 3. tekil şahıs, « yakışır / uygun düşer ») de rappeler que nul n'est censé ignorer la loi.",
+    "acceptedAnswers": [
+      "sied"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Kişisiz kullanımda « seoir » fiili « il sied de + mastar » biçiminde çekilir."
+  },
+  {
+    "id": "C2.3-FB-011",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Force est de ___ (deyim: « force est de ___ que », kabul etmek gerekir ki — mastar, 'c' ile başlar) que la réforme a échoué.",
+    "acceptedAnswers": [
+      "constater"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Force est de constater que » kaçınılmaz bir gerçeği tespit ve teslim eden yerleşik kalıptır."
+  },
+  {
+    "id": "C2.3-FB-012",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le créancier a laissé passer le délai légal ; il est désormais ___ (süreyi kaçırdığı için hak düşümüne uğramış — eril tekil sıfat, 'f' ile başlar).",
+    "acceptedAnswers": [
+      "forclos"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Forclos » hak düşürücü sürenin dolması sebebiyle artık hukuki işlem yapamayan kişiyi tanımlar."
+  },
+  {
+    "id": "C2.3-FB-013",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La citadelle capitula sans coup ___ (deyim: « sans coup ___ », tek kurşun atmadan / direnişsiz — mastar fiil).",
+    "acceptedAnswers": [
+      "férir"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Eski Fransızcadan kalma « férir » (vurmak) fiili günümüzde yalnızca « sans coup férir » deyiminde yaşar."
+  },
+  {
+    "id": "C2.3-FB-014",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il ___ (apparoir — hukuki/resmî « appert » kalıbı, 3. tekil şahıs şimdiki zaman) du procès-verbal que la réunion fut close à minuit.",
+    "acceptedAnswers": [
+      "appert"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Il appert de... que... » (...dan açıkça anlaşılıyor ki) resmî ve hukuki tutanaklarda kullanılan kalıptır."
+  },
+  {
+    "id": "C2.3-FB-015",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce résultat, soit dit en ___ (ara söz deyimi: « soit dit en ___ », yeri gelmişken / söz arasında söylemiş olayım), contredit les prévisions initiales.",
+    "acceptedAnswers": [
+      "passant"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Soit dit en passant » ana düşünceyi kesmeden eklenen nüanslı bir ara söz işlevi görür."
+  },
+  {
+    "id": "C2.3-FB-016",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous sommes en droit de refuser cette clause ___ (hakkaniyete tamamen aykırı, zalimce — dişil tekil sıfat, 'i' ile başlar).",
+    "acceptedAnswers": [
+      "inique"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Inique » her iki cinste de aynı yazılan ve ağır adaletsizliği kınayan yüksek üslup sıfatıdır."
+  },
+  {
+    "id": "C2.3-FB-017",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La mesure est ___ et déjà (kalıp: şimdiden itibaren — 'd'o...') applicable sur l'ensemble du territoire.",
+    "acceptedAnswers": [
+      "d'ores"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« D'ores et déjà » resmî yazışmalarda « şimdiden itibaren » anlamında kullanılır."
+  },
+  {
+    "id": "C2.3-FB-018",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "L'interprétation des textes anciens relève d'une démarche proprement ___ (yorum bilimsel, metin yorumuna dayalı — 'h' ile başlar).",
+    "acceptedAnswers": [
+      "herméneutique"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Herméneutique » metinlerin ve simgelerin anlamını çözmeye yönelik felsefi ve filolojik yorum bilimini ifade eder."
+  },
+  {
+    "id": "C2.3-FB-019",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le débiteur devra s'acquitter de la somme, ___ de quoi (aksi takdirde — 'f...') la saisie sera prononcée.",
+    "acceptedAnswers": [
+      "faute"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Faute de quoi » (... olmaması hâlinde / aksi takdirde) sözleşme ve karar metinlerinde yaptırım bağlacıdır."
+  },
+  {
+    "id": "C2.3-FB-020",
+    "subLevel": "C2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce n'est nullement une concession ; ___ (deyim: « ___ s'en faut », hiç de öyle değil / tam tersine) !",
+    "acceptedAnswers": [
+      "tant"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Tant s'en faut » önceki yargıyı kesin bir dille reddeden yüksek üsluplu retorik ünlemdir."
+  },
+  {
+    "id": "C2.3-WO-001",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak anlamlı cümleyi kurun (Başkan ne kadar ısrar etse de kurul bu tüzüğü onaylamaz).",
+    "tokens": [
+      "beau",
+      "ce",
+      "n'adopte",
+      ",",
+      "président",
+      "a",
+      "pas",
+      ".",
+      "statut",
+      "Le",
+      "le",
+      "insister",
+      "conseil"
+    ],
+    "correctOrder": [
+      "Le",
+      "président",
+      "a",
+      "beau",
+      "insister",
+      ",",
+      "le",
+      "conseil",
+      "n'adopte",
+      "pas",
+      "ce",
+      "statut",
+      "."
+    ],
+    "explanation": "« Avoir beau + mastar » giriş yan cümlesinde yer alır ve ana yargıda beklenen sonucun gerçekleşmediğini gösterir."
+  },
+  {
+    "id": "C2.3-WO-002",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Adaleti elde edinceye dek hiç durmadı).",
+    "tokens": [
+      "de",
+      "cesse",
+      "Il",
+      "obtenu",
+      "n'eut",
+      "n'eût",
+      "qu'il",
+      ".",
+      "justice"
+    ],
+    "correctOrder": [
+      "Il",
+      "n'eut",
+      "de",
+      "cesse",
+      "qu'il",
+      "n'eût",
+      "obtenu",
+      "justice",
+      "."
+    ],
+    "explanation": "« Il n'eut de cesse qu'il n'eût obtenu justice » yapısında geçmiş zaman uyumuyla subjonctif plus-que-parfait kullanılır."
+  },
+  {
+    "id": "C2.3-WO-003",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Müzakerelerin başarısızlığa uğramasına ramak kalmıştı).",
+    "tokens": [
+      "n'échouent",
+      "s'en",
+      "peu",
+      "est",
+      "les",
+      "négociations",
+      "que",
+      "Il",
+      ".",
+      "fallu",
+      "de"
+    ],
+    "correctOrder": [
+      "Il",
+      "s'en",
+      "est",
+      "fallu",
+      "de",
+      "peu",
+      "que",
+      "les",
+      "négociations",
+      "n'échouent",
+      "."
+    ],
+    "explanation": "« Il s'en est fallu de peu que + ne explétif + subjonctif » az kalsın ... olacaktı anlamını taşır."
+  },
+  {
+    "id": "C2.3-WO-004",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Tüm itirazlara rağmen savcı davayı sürdürdü).",
+    "tokens": [
+      "objections",
+      "maintint",
+      "Nonobstant",
+      "procureur",
+      ",",
+      "toutes",
+      "l'accusation",
+      ".",
+      "ces",
+      "le"
+    ],
+    "correctOrder": [
+      "Nonobstant",
+      "toutes",
+      "ces",
+      "objections",
+      ",",
+      "le",
+      "procureur",
+      "maintint",
+      "l'accusation",
+      "."
+    ],
+    "explanation": "« Nonobstant » edatı doğrudan ad öbeğinin başında yer alır ve ardından virgülle temel cümle gelir."
+  },
+  {
+    "id": "C2.3-WO-005",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi oluşturun (Karar o derece sertti ki avukatlar derhal temyize başvurdu).",
+    "tokens": [
+      "à",
+      "L'arrêt",
+      "immédiatement",
+      "fut",
+      "que",
+      "appel",
+      "enseigne",
+      "sévère",
+      "telle",
+      "interjeta",
+      ".",
+      "l'avocat"
+    ],
+    "correctOrder": [
+      "L'arrêt",
+      "fut",
+      "sévère",
+      "à",
+      "telle",
+      "enseigne",
+      "que",
+      "l'avocat",
+      "interjeta",
+      "immédiatement",
+      "appel",
+      "."
+    ],
+    "explanation": "« À telle enseigne que » sonuç yan cümlesinde hukuki deyim « interjeter appel » geçmiş zamanda çekilir."
+  },
+  {
+    "id": "C2.3-WO-006",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Açıkçası bu öneri şimdiden rafa kaldırılmış sayılır).",
+    "tokens": [
+      "enterrée",
+      "dire",
+      "est",
+      "proposition",
+      "que",
+      "Autant",
+      "cette",
+      "déjà",
+      "."
+    ],
+    "correctOrder": [
+      "Autant",
+      "dire",
+      "que",
+      "cette",
+      "proposition",
+      "est",
+      "déjà",
+      "enterrée",
+      "."
+    ],
+    "explanation": "« Autant dire que » (... demekle aynıdır) doğrudan yan cümleye bağlanır."
+  },
+  {
+    "id": "C2.3-WO-007",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Kabul etmek gerekir ki bu tasarı çıkmaza giriyor).",
+    "tokens": [
+      "de",
+      "que",
+      "projet",
+      "est",
+      "ce",
+      "Force",
+      "constater",
+      "s'enlise",
+      "."
+    ],
+    "correctOrder": [
+      "Force",
+      "est",
+      "de",
+      "constater",
+      "que",
+      "ce",
+      "projet",
+      "s'enlise",
+      "."
+    ],
+    "explanation": "« Force est de constater que » kaçınılmaz bir olguyu teslim etmek için kullanılan resmî başlangıç kalıbıdır."
+  },
+  {
+    "id": "C2.3-WO-008",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak hukuki cümleyi kurun (Davacı yasal sürede temyiz başvurusu yapmadığından hakkını yitirmiştir).",
+    "tokens": [
+      "n'a",
+      "Attendu",
+      "appel",
+      ",",
+      "requérant",
+      "interjeté",
+      "est",
+      "forclos",
+      "le",
+      "pas",
+      "qu'il",
+      "."
+    ],
+    "correctOrder": [
+      "Attendu",
+      "qu'il",
+      "n'a",
+      "pas",
+      "interjeté",
+      "appel",
+      ",",
+      "le",
+      "requérant",
+      "est",
+      "forclos",
+      "."
+    ],
+    "explanation": "« Attendu que + indicatif » gerekçe cümlesini başlatır; « être forclos » ise hak düşürücü sürenin dolduğunu bildirir."
+  },
+  {
+    "id": "C2.3-WO-009",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Bir hakime devam eden bir davayı yorumlamak yakışmaz).",
+    "tokens": [
+      "de",
+      "sied",
+      "commenter",
+      "magistrat",
+      "ne",
+      "une",
+      "à",
+      "guère",
+      "Il",
+      "un",
+      "instance",
+      "."
+    ],
+    "correctOrder": [
+      "Il",
+      "ne",
+      "sied",
+      "guère",
+      "à",
+      "un",
+      "magistrat",
+      "de",
+      "commenter",
+      "une",
+      "instance",
+      "."
+    ],
+    "explanation": "« Il ne sied guère à + kişi + de + mastar » resmî üslupta uygunsuzluğu zarif biçimde bildirir."
+  },
+  {
+    "id": "C2.3-WO-010",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Tanrı korusun, böyle bir emsal geri dönülmez olurdu).",
+    "tokens": [
+      "ne",
+      "plaise",
+      "irréversible",
+      "À",
+      ",",
+      "précédent",
+      "un",
+      "serait",
+      "tel",
+      "Dieu",
+      "."
+    ],
+    "correctOrder": [
+      "À",
+      "Dieu",
+      "ne",
+      "plaise",
+      ",",
+      "un",
+      "tel",
+      "précédent",
+      "serait",
+      "irréversible",
+      "."
+    ],
+    "explanation": "« À Dieu ne plaise » (Allah göstermesin / kesinlikle istemeyiz) devrik istek-sakınma kalıbıdır."
+  },
+  {
+    "id": "C2.3-WO-011",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Kale tek kurşun atılmadan teslim alındı).",
+    "tokens": [
+      "citadelle",
+      "férir",
+      "coup",
+      "tomba",
+      "sans",
+      ".",
+      "La"
+    ],
+    "correctOrder": [
+      "La",
+      "citadelle",
+      "tomba",
+      "sans",
+      "coup",
+      "férir",
+      "."
+    ],
+    "explanation": "« Sans coup férir » hiçbir direniş veya çatışma yaşanmaksızın anlamına gelen deyimdir."
+  },
+  {
+    "id": "C2.3-WO-012",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Tutanaktan kararın oybirliğiyle alındığı anlaşılmaktadır).",
+    "tokens": [
+      "procès-verbal",
+      "appert",
+      "fut",
+      "Il",
+      "unanime",
+      "que",
+      "du",
+      "décision",
+      ".",
+      "la"
+    ],
+    "correctOrder": [
+      "Il",
+      "appert",
+      "du",
+      "procès-verbal",
+      "que",
+      "la",
+      "décision",
+      "fut",
+      "unanime",
+      "."
+    ],
+    "explanation": "« Il appert de + ad + que + indicatif » resmî belgeden çıkan kesin sonucu bildirir."
+  },
+  {
+    "id": "C2.3-WO-013",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Bununla birlikte, metnin tutarlılığı tartışma götürmez).",
+    "tokens": [
+      "demeurant",
+      ",",
+      "cohérence",
+      "la",
+      "demeure",
+      "du",
+      "texte",
+      ".",
+      "Au",
+      "inattaquable"
+    ],
+    "correctOrder": [
+      "Au",
+      "demeurant",
+      ",",
+      "la",
+      "cohérence",
+      "du",
+      "texte",
+      "demeure",
+      "inattaquable",
+      "."
+    ],
+    "explanation": "« Au demeurant » söylemde « bununla birlikte / öte yandan » geçişini sağlayan yüksek üsluplu belirteçtir."
+  },
+  {
+    "id": "C2.3-WO-014",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Somut olayda, mahkeme bu temyiz başvurusunu sahibinin talebinden reddetti).",
+    "tokens": [
+      "débouta",
+      ",",
+      "cet",
+      "de",
+      "demande",
+      "En",
+      "l'espèce",
+      "sa",
+      "appelant",
+      "tribunal",
+      "le",
+      "."
+    ],
+    "correctOrder": [
+      "En",
+      "l'espèce",
+      ",",
+      "le",
+      "tribunal",
+      "débouta",
+      "cet",
+      "appelant",
+      "de",
+      "sa",
+      "demande",
+      "."
+    ],
+    "explanation": "« En l'espèce » somut olaya işaret eder; « débouter quelqu'un de sa demande » davayı reddetmektir."
+  },
+  {
+    "id": "C2.3-WO-015",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Kadın bakan yerli yerinde müdahale ederek tartışmayı yatıştırdı).",
+    "tokens": [
+      "à",
+      "le",
+      "La",
+      "apaisé",
+      "a",
+      "bon",
+      "débat",
+      "ministre",
+      "intervenant",
+      "en",
+      "escient",
+      "."
+    ],
+    "correctOrder": [
+      "La",
+      "ministre",
+      "a",
+      "apaisé",
+      "le",
+      "débat",
+      "en",
+      "intervenant",
+      "à",
+      "bon",
+      "escient",
+      "."
+    ],
+    "explanation": "« À bon escient » tam yerinde ve bilinçli bir biçimde anlamına gelen yüksek üslup deyimidir."
+  },
+  {
+    "id": "C2.3-WO-016",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Bunu yaparak kurul kendi kararını geçersiz kılmıştır).",
+    "tokens": [
+      "sa",
+      "décision",
+      "Ce",
+      "a",
+      "invalidé",
+      ",",
+      "l'assemblée",
+      "propre",
+      "faisant",
+      "."
+    ],
+    "correctOrder": [
+      "Ce",
+      "faisant",
+      ",",
+      "l'assemblée",
+      "a",
+      "invalidé",
+      "sa",
+      "propre",
+      "décision",
+      "."
+    ],
+    "explanation": "« Ce faisant » (böyle yaparak / bu adımı atarak) hukuki ve analitik söylemde kısa neden-sonuç bağı kurar."
+  },
+  {
+    "id": "C2.3-WO-017",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Yönetim kurulu üyesi hiçbir hazırlık olmadan, doğaçlama söz aldı).",
+    "tokens": [
+      "levé",
+      "parole",
+      "L'orateur",
+      "au",
+      "a",
+      "la",
+      "pris",
+      "pied",
+      "."
+    ],
+    "correctOrder": [
+      "L'orateur",
+      "a",
+      "pris",
+      "la",
+      "parole",
+      "au",
+      "pied",
+      "levé",
+      "."
+    ],
+    "explanation": "« Au pied levé » önceden hazırlık yapmadan, derhal ve doğaçlama biçimde anlamını taşır."
+  },
+  {
+    "id": "C2.3-WO-018",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Her hâlükârda, temel haklar dokunulmaz kalır).",
+    "tokens": [
+      "intactes",
+      "de",
+      "tout",
+      "garanties",
+      ",",
+      "demeurent",
+      "état",
+      "En",
+      "cause",
+      "les",
+      "fondamentales",
+      "."
+    ],
+    "correctOrder": [
+      "En",
+      "tout",
+      "état",
+      "de",
+      "cause",
+      ",",
+      "les",
+      "garanties",
+      "fondamentales",
+      "demeurent",
+      "intactes",
+      "."
+    ],
+    "explanation": "« En tout état de cause » (koşullar ne olursa olsun / her hâlükârda) yüksek üslup bağlacıdır."
+  },
+  {
+    "id": "C2.3-WO-019",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (İnsanlığa karşı bu suç zamanaşımına uğramaz olarak kalır).",
+    "tokens": [
+      "l'humanité",
+      "crime",
+      "imprescriptible",
+      "Ce",
+      "demeure",
+      "contre",
+      "."
+    ],
+    "correctOrder": [
+      "Ce",
+      "crime",
+      "contre",
+      "l'humanité",
+      "demeure",
+      "imprescriptible",
+      "."
+    ],
+    "explanation": "« Imprescriptible » zamanaşımına tabi olmayan suç ve hakları niteleyen hukuki sıfattır."
+  },
+  {
+    "id": "C2.3-WO-020",
+    "subLevel": "C2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Kararı değiştirmek için hiç de eksik değil, aksine çok uzak).",
+    "tokens": [
+      "suffise",
+      "s'en",
+      "Il",
+      "beaucoup",
+      "que",
+      "faut",
+      "de",
+      "ce",
+      "délai",
+      "."
+    ],
+    "correctOrder": [
+      "Il",
+      "s'en",
+      "faut",
+      "de",
+      "beaucoup",
+      "que",
+      "ce",
+      "délai",
+      "suffise",
+      "."
+    ],
+    "explanation": "« Il s'en faut de beaucoup que + subjonctif » (... olmaktan çok uzak / hiç de yeterli değil) anlamını kurar."
+  },
+  {
+    "id": "C2.3-MT-001",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Yüksek düzey Fransızca deyimsel yapıları anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "avoir beau + infinitif",
+        "right": "agir en vain sans obtenir de résultat"
+      },
+      {
+        "left": "n'avoir de cesse que...",
+        "right": "poursuivre un but sans relâche jusqu'à l'atteindre"
+      },
+      {
+        "left": "il s'en faut de peu que...",
+        "right": "il s'est presque produit une chose évitée de justesse"
+      },
+      {
+        "left": "tant s'en faut",
+        "right": "bien au contraire, il en est très loin"
+      }
+    ],
+    "explanation": "Bu dört yapı ana dil düzeyindeki söylemde karşıtlık, ısrar ve ramak kalma anlamlarını kurar."
+  },
+  {
+    "id": "C2.3-MT-002",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Resmî ve hukuki bağlaçları işlevleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "à telle enseigne que",
+        "right": "à un point tel que (suivi de l'indicatif)"
+      },
+      {
+        "left": "attendu que",
+        "right": "étant donné que, dans les attendus d'un jugement"
+      },
+      {
+        "left": "nonobstant",
+        "right": "sans être empêché par, en dépit de"
+      },
+      {
+        "left": "autant dire que",
+        "right": "ce qui revient pratiquement à affirmer que"
+      }
+    ],
+    "explanation": "Bu bağlaçlar özellikle hukuki metinlerde ve üst düzey tartışmalarda sebep, sonuç ve ödün ilişkilerini kurar."
+  },
+  {
+    "id": "C2.3-MT-003",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Hukuki terimleri Fransızca tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "forclos",
+        "right": "déchu d'un droit faute d'avoir agi dans le délai"
+      },
+      {
+        "left": "imprescriptible",
+        "right": "qui ne peut s'éteindre par l'écoulement du temps"
+      },
+      {
+        "left": "dirimant",
+        "right": "qui entraîne la nullité absolue d'un acte"
+      },
+      {
+        "left": "inique",
+        "right": "profondément injuste et contraire à l'équité"
+      }
+    ],
+    "explanation": "Yargı metinlerinde süre aşımı, hükümsüzlük ve adalet ölçütleri bu kesin terimlerle ifade edilir."
+  },
+  {
+    "id": "C2.3-MT-004",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Zarf öbeklerini bağlamsal anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "à brûle-pourpoint",
+        "right": "brusquement, sans laisser le temps de se préparer"
+      },
+      {
+        "left": "au pied levé",
+        "right": "sur-le-champ et sans préparation préalable"
+      },
+      {
+        "left": "à bon escient",
+        "right": "avec discernement et à propos"
+      },
+      {
+        "left": "sans coup férir",
+        "right": "sans rencontrer de résistance ni livrer combat"
+      }
+    ],
+    "explanation": "Bu yüksek üsluplu deyimsel zarflar eylemin yapılış biçimini ve bağlamsal tonunu belirginleştirir."
+  },
+  {
+    "id": "C2.3-MT-005",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Felsefi sıfatları Fransızca tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "ontologique",
+        "right": "relatif à la nature profonde de l'être"
+      },
+      {
+        "left": "épistémologique",
+        "right": "relatif aux fondements et limites de la connaissance"
+      },
+      {
+        "left": "téléologique",
+        "right": "qui explique un phénomène par sa finalité"
+      },
+      {
+        "left": "herméneutique",
+        "right": "relatif à l'art d'interpréter les textes"
+      }
+    ],
+    "explanation": "Felsefi ve akademik denemelerde kavramların tam alanını ayırt etmek C2 okuma yetkinliğinin gereğidir."
+  },
+  {
+    "id": "C2.3-MT-006",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Söylem belirteçlerini ve ara sözleri işlevleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "au demeurant",
+        "right": "au reste, tout bien considéré"
+      },
+      {
+        "left": "soit dit en passant",
+        "right": "mentionné incidemment par parenthèse"
+      },
+      {
+        "left": "en tout état de cause",
+        "right": "quelles que soient les circonstances"
+      },
+      {
+        "left": "d'ores et déjà",
+        "right": "dès maintenant, sans attendre davantage"
+      }
+    ],
+    "explanation": "Bu geçiş ifadeleri karmaşık argümantasyonda okuru yönlendiren ince retorik işaretlerdir."
+  },
+  {
+    "id": "C2.3-MT-007",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Hukuki eylemleri ve ifadeleri anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "débouter un demandeur",
+        "right": "rejeter sa prétention par décision de justice"
+      },
+      {
+        "left": "interjeter appel",
+        "right": "former un recours devant une juridiction supérieure"
+      },
+      {
+        "left": "ester en justice",
+        "right": "exercer une action devant les tribunaux"
+      },
+      {
+        "left": "abroger une disposition",
+        "right": "supprimer officiellement une règle pour l'avenir"
+      }
+    ],
+    "explanation": "Fransız hukuk dilinde dava açma, temyiz, ret ve yürürlükten kaldırma eylemleri özel fiil kalıplarıyla kurulur."
+  },
+  {
+    "id": "C2.3-MT-008",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Felsefi karşıt kavram çiftlerini eşleştirin.",
+    "pairs": [
+      {
+        "left": "contingent",
+        "right": "nécessaire"
+      },
+      {
+        "left": "immanent",
+        "right": "transcendant"
+      },
+      {
+        "left": "a priori",
+        "right": "empirique"
+      },
+      {
+        "left": "inductif",
+        "right": "déductif"
+      }
+    ],
+    "explanation": "Zorunluluk/olumsallık, içkinlik/aşkınlık ve akıl yürütme yönleri felsefi tartışmaların temel eksenleridir."
+  },
+  {
+    "id": "C2.3-MT-009",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Yüksek düzey kalıpları yönettikleri kiple (indicatif / subjonctif) eşleştirin.",
+    "pairs": [
+      {
+        "left": "attendu que",
+        "right": "suivi de l'indicatif dans un exposé des motifs"
+      },
+      {
+        "left": "à telle enseigne que",
+        "right": "suivi de l'indicatif pour marquer un degré avéré"
+      },
+      {
+        "left": "il s'en faut de peu que",
+        "right": "suivi du subjonctif avec « ne » explétif"
+      },
+      {
+        "left": "n'avoir de cesse que",
+        "right": "suivi du subjonctif jusqu'à l'accomplissement"
+      }
+    ],
+    "explanation": "Gerçek olguyu saptayan yapılar indicatif isterken, henüz tamamlanmamış veya ramak kalmış durumlar subjonctif alır."
+  },
+  {
+    "id": "C2.3-MT-010",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Diplomatik ve hukuki nezaket/sakınma kalıplarını işlevleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "sous réserve de ratification",
+        "right": "accord provisoire dépendant d'une approbation finale"
+      },
+      {
+        "left": "sans préjudice de",
+        "right": "sans porter atteinte à d'autres droits existants"
+      },
+      {
+        "left": "en l'espèce",
+        "right": "dans le cas précis actuellement examiné"
+      },
+      {
+        "left": "il y va de",
+        "right": "l'enjeu porte directement sur quelque chose d'essentiel"
+      }
+    ],
+    "explanation": "Diplomatik belgelerde ve sözleşmelerde kesin hüküm ile hak saklı tutma dengesi bu formüllerle kurulur."
+  },
+  {
+    "id": "C2.3-MT-011",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Yüksek üslup fiillerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "obtempérer",
+        "right": "se soumettre sur-le-champ à un ordre"
+      },
+      {
+        "left": "surseoir",
+        "right": "différer l'exécution d'une décision"
+      },
+      {
+        "left": "arguer",
+        "right": "tirer argument d'un fait pour conclure"
+      },
+      {
+        "left": "abjurer",
+        "right": "renoncer solennellement à une doctrine ou croyance"
+      }
+    ],
+    "explanation": "Resmî ve hukuki anlatımda emre uyma (obtempérer), erteleme (surseoir), kanıt sürme (arguer) ve resmî feragat (abjurer) bu fiillerle karşılanır."
+  },
+  {
+    "id": "C2.3-MT-012",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Diplomatik ve eleştirel örtük ifadeleri (litote / euphémisme) gerçek anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Cela n'est pas sans précédent.",
+        "right": "C'est déjà arrivé, parfois de façon regrettable."
+      },
+      {
+        "left": "Votre démonstration ne manque pas d'audace.",
+        "right": "Votre thèse est risquée et insuffisamment étayée."
+      },
+      {
+        "left": "Nous prenons bonne note de votre réserve.",
+        "right": "Votre objection est enregistrée mais ne changera rien."
+      },
+      {
+        "left": "La situation appelle une vigilance accrue.",
+        "right": "La crise s'aggrave sérieusement."
+      }
+    ],
+    "explanation": "C2 düzeyinde diplomatik nezaket kalıplarının altındaki eleştirel veya uyarıcı nüansı çözebilmek esastır."
+  },
+  {
+    "id": "C2.3-MT-013",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Karmaşık cümle başlangıçlarını uygun sonuçlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Il a beau produire dix témoins,",
+        "right": "le tribunal ne l'acquittera point."
+      },
+      {
+        "left": "Il n'eut de cesse",
+        "right": "qu'il n'eût obtenu réparation intégrale."
+      },
+      {
+        "left": "Attendu que le délai a expiré,",
+        "right": "le pourvoi est déclaré irrecevable."
+      },
+      {
+        "left": "Nonobstant l'avis du parquet,",
+        "right": "le juge ordonna la remise en liberté."
+      }
+    ],
+    "explanation": "Her giriş yapısı kendisine özgü sözdizimsel ve anlamsal devamı zorunlu kılar."
+  },
+  {
+    "id": "C2.3-MT-014",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Latinceden yerleşmiş hukuk ve mantık deyimlerini Fransızca karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "de plano",
+        "right": "immédiatement, sans formalité préalable"
+      },
+      {
+        "left": "ex nihilo",
+        "right": "à partir de rien"
+      },
+      {
+        "left": "mutatis mutandis",
+        "right": "en transposant ce qui doit être adapté"
+      },
+      {
+        "left": "sine qua non",
+        "right": "indispensable, sans laquelle rien ne tient"
+      }
+    ],
+    "explanation": "Akademik ve hukuki Fransızcada Latince deyimler kavramları en özlü biçimde ifade etmek için kullanılır."
+  },
+  {
+    "id": "C2.3-MT-015",
+    "subLevel": "C2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Nadir C2 adlarını türedikleri sıfatlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "caducité",
+        "right": "caduc"
+      },
+      {
+        "left": "ubiquité",
+        "right": "ubiquitaire"
+      },
+      {
+        "left": "vacuité",
+        "right": "vacant ou vide"
+      },
+      {
+        "left": "iniquité",
+        "right": "inique"
+      }
+    ],
+    "explanation": "« Caducité/caduc » ve « iniquité/inique » gibi soyut adlaştırmalar C2 hukuki ve felsefi sözvarlığının temelidir."
+  },
+  {
+    "id": "C2.3-ES-001",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "L'inspecteur a beau",
+      "d'accumuler les preuves,",
+      "le dossier reste",
+      "bloqué en commission."
+    ],
+    "errorIndex": 1,
+    "correction": "accumuler les preuves,",
+    "explanation": "« Avoir beau + mastar » yapısında mastarın önüne « de » edatı getirilmez."
+  },
+  {
+    "id": "C2.3-ES-002",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kip hatası içeren bölümü seçin.",
+    "segments": [
+      "Les actionnaires n'auront",
+      "de cesse que",
+      "la direction ne",
+      "fait droit à leur requête."
+    ],
+    "errorIndex": 3,
+    "correction": "fasse droit à leur requête.",
+    "explanation": "« N'avoir de cesse que » yapısı subjonctif gerektirir; burada indicatif « fait » yerine « fasse » kullanılmalıdır."
+  },
+  {
+    "id": "C2.3-ES-003",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya edat hatası içeren bölümü seçin.",
+    "segments": [
+      "Nonobstant de ses réserves",
+      "initiales sur le montant,",
+      "le conseil a ratifié",
+      "l'avenant budgétaire."
+    ],
+    "errorIndex": 0,
+    "correction": "Nonobstant ses réserves",
+    "explanation": "« Nonobstant » doğrudan ad öbeğinin önüne gelir ve asla « de » edatı almaz."
+  },
+  {
+    "id": "C2.3-ES-004",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kip hatası içeren bölümü seçin.",
+    "segments": [
+      "La méfiance s'est",
+      "installée durablement",
+      "à telle enseigne qu'il soit",
+      "impossible de négocier."
+    ],
+    "errorIndex": 2,
+    "correction": "à telle enseigne qu'il est",
+    "explanation": "« À telle enseigne que » gerçekleşmiş bir olguyu aktardığından subjonctif değil, indicatif (« qu'il est ») alır."
+  },
+  {
+    "id": "C2.3-ES-005",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Il s'en fallut de peu",
+      "que le décret ne fut",
+      "abrogé avant même",
+      "son entrée en vigueur."
+    ],
+    "errorIndex": 1,
+    "correction": "que le décret ne fût",
+    "explanation": "« Il s'en faut de peu que » kalıbı subjonctif istediğinden « être » fiilinin çekimi şapkalı « fût » biçimindedir."
+  },
+  {
+    "id": "C2.3-ES-006",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede ince sözcük seçimi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Selon l'opposition,",
+      "le décret s'appuie sur",
+      "les chiffres contestables",
+      "d'une soi-disant reprise."
+    ],
+    "errorIndex": 3,
+    "correction": "d'une prétendue reprise.",
+    "explanation": "« Soi-disant » (kendi deyimiyle) yalnızca konuşabilen kişiler için kullanılır; cansız kavramlar için « prétendu » gerekir."
+  },
+  {
+    "id": "C2.3-ES-007",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya bağlaç hatası içeren bölümü seçin.",
+    "segments": [
+      "Malgré que le témoin",
+      "ait rectifié sa déposition,",
+      "le président a maintenu",
+      "le renvoi de l'audience."
+    ],
+    "errorIndex": 0,
+    "correction": "Bien que le témoin",
+    "explanation": "« Malgré que » yalnızca « malgré qu'il en ait » kalıbında geçerlidir; diğer cümlelerde « bien que » veya « quoique » kullanılır."
+  },
+  {
+    "id": "C2.3-ES-008",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kip hatası içeren bölümü seçin.",
+    "segments": [
+      "Les parties conviennent",
+      "de soumettre ce différend",
+      "au médiateur, attendu qu'il soit",
+      "seul habilité à statuer."
+    ],
+    "errorIndex": 2,
+    "correction": "au médiateur, attendu qu'il est",
+    "explanation": "Gerekçe bildiren « attendu que » bağlacı olgusal sebep sunduğundan indicatif (« qu'il est ») ile kurulur."
+  },
+  {
+    "id": "C2.3-ES-009",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Le président maintient",
+      "sa ligne directrice,",
+      "et ce quand bien",
+      "même qu'on l'en dissuaderait."
+    ],
+    "errorIndex": 3,
+    "correction": "même on l'en dissuaderait.",
+    "explanation": "« Quand bien même » bağlacının ardından kesinlikle fazladan « que » getirilmez."
+  },
+  {
+    "id": "C2.3-ES-010",
+    "subLevel": "C2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya edat hatası içeren bölümü seçin.",
+    "segments": [
+      "L'auditeur a omis",
+      "de se rappeler de",
+      "la clause suspensive",
+      "insérée à l'article douze."
+    ],
+    "errorIndex": 1,
+    "correction": "de se rappeler",
+    "explanation": "« Se rappeler » doğrudan geçişli bir fiildir (se rappeler quelque chose); « de » edatı « se souvenir de » ile kullanılır."
+  },
+  {
+    "id": "C2.3-DR-001",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Attendu que le requérant n'a ni contesté la notification dans le délai imparti ni produit de pièce justificative nouvelle, son pourvoi est irrecevable ; autant dire que la décision de première instance acquiert force de chose jugée. »",
+    "prompt": "Bu yargı metninin hukuki sonucu nedir?",
+    "options": [
+      "Temyiz başvurusu yeni belgelerin incelenmesi amacıyla ileri bir tarihe ertelenmiştir.",
+      "Başvurucu yeni kanıt sunduğu için ilk derece mahkemesinin kararı bozulmuştur.",
+      "Mahkeme, tebligat süresini uzatarak davanın yeniden görülmesine hükmetmiştir.",
+      "Temyiz istemi usulden reddedildiği için ilk derece kararı kesinleşmektedir."
+    ],
+    "correctIndex": 3,
+    "explanation": "« Irrecevable » usulden reddi, « force de chose jugée » ise kararın kesin hüküm niteliği kazanmasını ifade eder."
+  },
+  {
+    "id": "C2.3-DR-002",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le diplomate : « Nous prenons bonne note de vos assurances verbales ; toutefois, l'expérience nous incline à préférer un mécanisme contraignant à des vœux pieux. »",
+    "prompt": "Diplomatın bu sözündeki örtük tutum nasıl özetlenebilir?",
+    "options": [
+      "Sözlü güvencelere güvenmediğini kibar ama net biçimde belirterek bağlayıcı yaptırım talep etmektedir.",
+      "Karşı tarafın iyi niyetli açıklamalarını yeterli bulup yazılı anlaşmadan vazgeçmektedir.",
+      "Görüşmeleri tamamen sona erdirmek istediğini sert bir dille açıklamaktadır.",
+      "Geçmiş deneyimlerin yazılı sözleşmeleri gereksiz kıldığını savunmaktadır."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Prendre bonne note » ile nezaket korunurken « vœux pieux » (boş temenniler) ifadesiyle sözlü vaatler yetersiz bulunur."
+  },
+  {
+    "id": "C2.3-DR-003",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les commentateurs ont beau célébrer la neutralité supposée de l'algorithme, force est de constater qu'il reconduit, à telle enseigne qu'il les amplifie parfois, les biais inscrits dans les archives qui l'ont nourri. »",
+    "prompt": "Yazar algoritma hakkındaki yaygın görüşe nasıl itiraz etmektedir?",
+    "options": [
+      "Algoritmanın arşiv verilerinden tamamen bağımsız çalıştığını öne sürerek",
+      "Tarafsızlık övgülerine karşın algoritmanın geçmiş önyargıları yeniden üretip kimi zaman büyüttüğünü savunarak",
+      "Önyargıların yalnızca kullanıcıların kasıtlı müdahalesiyle ortaya çıktığını belirterek",
+      "Algoritmanın zamanla tüm tarihsel hataları kendiliğinden düzelttiğini iddia ederek"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Ont beau célébrer » övgülerin boşa çıktığını gösterirken « force est de constater » önyargıların büyütülerek sürdüğünü saptar."
+  },
+  {
+    "id": "C2.3-DR-004",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le philosophe A : « Vous réclamez une preuve empirique d'un principe normatif. »\nLe philosophe B : « Non, j'observe simplement que votre déduction confond ce qui est souhaitable avec ce qui est ontologiquement fondé. »",
+    "prompt": "Filozof B muhatabını hangi mantıksal kaymayla eleştirmektedir?",
+    "options": [
+      "Deneysel verileri felsefi ilkelere tercih etmekle",
+      "Normatif bir ilke ile varlıksal (ontolojik) temeli birbirine karıştırıp arzu edileni varlık zorunluluğu gibi sunmakla",
+      "Felsefede tümdengelim yöntemini bütünüyle reddetmekle",
+      "Kendi savlarını ampirik gözlemlerle desteklememekle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Filozof B, « ce qui est souhaitable » (olması arzulanan) ile « ontologiquement fondé » (varlıkça temellendirilmiş) ayrımının ihlal edildiğini belirtir."
+  },
+  {
+    "id": "C2.3-DR-005",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Il s'en est fallu de peu que la réforme ne fût adoptée à la sauvette ; l'intervention in extremis de la rapporteure a contraint le cabinet à en ajourner l'examen. »",
+    "prompt": "Cümleye göre raportörün müdahalesi neyi engellemiştir?",
+    "options": [
+      "Reformun halk oylamasına sunulmasını",
+      "Komisyon toplantısının tamamen iptal edilmesini",
+      "Taslağın incelenmesinin ileri bir tarihe ertelenmesini",
+      "Reformun neredeyse aceleyle ve gizlice yasalaşmasını"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Il s'en est fallu de peu que... à la sauvette » düzenlemenin az kalsın aceleyle ve gözden kaçırılarak kabul edileceğini gösterir."
+  },
+  {
+    "id": "C2.3-DR-006",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "La présidente de séance : « Mon cher collègue, votre érudition historique nous honore, mais il ne sied guère à ce conseil de s'égarer dans l'exégèse lorsque l'ordre du jour exige une résolution exécutoire. »",
+    "prompt": "Oturum başkanının meslektaşına verdiği asıl mesaj nedir?",
+    "options": [
+      "Tarihsel analizlerin toplantının sonuna kadar derinleştirilmesini istediğini",
+      "Meslektaşının bilgi birikimini yetersiz bulduğu için sözünü kestiğini",
+      "Kibar bir övgünün ardından konunun pratik bir karar alma zorunluluğundan saptığını uyararak sözü toparlamasını istediğini",
+      "Kurulun bağlayıcı karar alma yetkisine sahip olmadığını hatırlattığını"
+    ],
+    "correctIndex": 2,
+    "explanation": "Başkan « nous honore » övgüsüyle başlayıp « il ne sied guère... de s'égarer dans l'exégèse » diyerek tartışmayı somut karara döndürür."
+  },
+  {
+    "id": "C2.3-DR-007",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Nonobstant les assurances prodiguées en séance, la clause litigieuse demeure inopposable aux tiers faute de publication régulière. »",
+    "prompt": "Bu cümleden çıkarılabilecek doğru hukuki sonuç hangisidir?",
+    "options": [
+      "Usulüne uygun yayımlanmadığı için tartışmalı madde üçüncü kişilere karşı ileri sürülemez.",
+      "Oturumda verilen güvenceler sayesinde madde tüm taraflar için bağlayıcı hâle gelmiştir.",
+      "Üçüncü kişiler maddenin yayımını beklemeden yükümlülük altına girer.",
+      "Tartışmalı hüküm mahkeme kararıyla bütünüyle yürürlükten kaldırılmıştır."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Nonobstant » verilen güvenceleri etkisiz kılar; « inopposable aux tiers » hükmün üçüncü kişilere karşı hüküm doğurmadığını bildirir."
+  },
+  {
+    "id": "C2.3-DR-008",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le critique : « Le romancier n'a eu de cesse qu'il n'ait dépouillé sa phrase de tout ornement superflu ; ce faisant, il a troqué la virtuosité contre une nudité parfois sèche, mais d'une justesse implacable. »",
+    "prompt": "Eleştirmen romancının üslup dönüşümünü nasıl değerlendirmektedir?",
+    "options": [
+      "Süslemelerden arınmanın eseri tamamen kuru ve değersiz kıldığını düşünüyor.",
+      "Gösterişli ustalığı bırakıp yer yer kuru görünse de şaşmaz bir isabet taşıyan yalınlığa ulaştığını vurguluyor.",
+      "Yazarın üslup sadeleştirmesinde başarısız olup yeniden aşırı süslü dile döndüğünü belirtiyor.",
+      "Romancının dil işçiliğine yeterince önem vermediğinden yakınıyor."
+    ],
+    "correctIndex": 1,
+    "explanation": "« N'a eu de cesse que... » bilinçli çabayı, « nudité parfois sèche, mais d'une justesse implacable » ise ölçülü takdiri ifade eder."
+  },
+  {
+    "id": "C2.3-DR-009",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Ce n'est pas tant l'ampleur de la réforme que le procédé subreptice par lequel elle fut introduite qui a suscité la levée de boucliers des juristes. »",
+    "prompt": "Metne göre hukukçuların sert tepkisinin asıl nedeni nedir?",
+    "options": [
+      "Reformun kapsamının beklenenden çok daha dar tutulmuş olması",
+      "Hukukçuların herhangi bir değişikliğe ilkesel olarak karşı çıkması",
+      "Düzenlemenin içeriğinden ziyade gizlice ve usulsüz yöntemle yürürlüğe sokulmuş olması",
+      "Reformun yürürlük tarihinin gereksiz yere ertelenmesi"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Ce n'est pas tant... que le procédé subreptice » kalıbı tepkinin asıl kaynağının gizli/usulsüz yöntem olduğunu belirtir."
+  },
+  {
+    "id": "C2.3-DR-010",
+    "subLevel": "C2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "L'avocat général : « Votre système de défense reposerait sur une équité bien commode s'il suffisait d'invoquer l'ignorance des textes pour s'affranchir d'une obligation d'ordre public. »",
+    "prompt": "Savcı muhatabının savunmasını hangi ironik eleştiriyle çürütmektedir?",
+    "options": [
+      "Savunmanın kamu düzeni kurallarına aşırı derecede saygılı olduğunu överek",
+      "Hukuk metinlerinin bilerek belirsiz yazıldığını kabul ederek",
+      "Haklılık ilkesinin yalnızca ceza davalarında geçerli olduğunu ileri sürerek",
+      "Yasayı bilmemeyi mazeret saymanın kamu düzeni yükümlülüklerinden kaçmak için fazla elverişli bir bahane olacağını vurgulayarak"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Une équité bien commode » (pek işine gelen bir hakkaniyet) ifadesi alaycı biçimde savunmanın hukuken geçersizliğini vurgular."
+  }
+]

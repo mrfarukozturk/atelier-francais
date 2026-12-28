@@ -1,0 +1,2119 @@
+[
+  {
+    "id": "C2.2-MC-001",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cet ___ juriste a présidé pendant vingt ans la plus haute juridiction administrative du pays.",
+    "options": [
+      "imminent",
+      "éminent",
+      "importun",
+      "immérité"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Éminent » seçkin ve saygın kişi anlamına gelirken « imminent » yakında gerçekleşecek olan demektir."
+  },
+  {
+    "id": "C2.2-MC-002",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Les cambrioleurs ont pénétré dans les archives par ___ en forçant la serrure du sous-sol.",
+    "options": [
+      "effraction",
+      "infraction",
+      "collusion",
+      "incursion"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Effraction » kilit veya kapı kırarak zorla içeri girme eylemini, « infraction » ise genel yasa ihlalini ifade eder."
+  },
+  {
+    "id": "C2.2-MC-003",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ brillants que soient ces essais, ils ne répondent pas à l'objection principale.",
+    "options": [
+      "Quels",
+      "Quelques",
+      "Quelles",
+      "Quelque"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sıfatın (« brillants ») önünde yer alan « quelque ... que » belirteçtir ve daima değişmez (tekil) kalır."
+  },
+  {
+    "id": "C2.2-MC-004",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "La ___ économique actuelle incite les investisseurs à privilégier la prudence à court terme.",
+    "options": [
+      "conjecture",
+      "sujétion",
+      "conjoncture",
+      "collusion"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Conjoncture » içinde bulunulan ekonomik veya siyasal durumu, « conjecture » ise varsayım ya da tahmini belirtir."
+  },
+  {
+    "id": "C2.2-MC-005",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les personnes qu'il a ___ venir de Genève ont déjà déposé leur mémoire.",
+    "options": [
+      "fait",
+      "faite",
+      "faits",
+      "faites"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bir mastardan hemen önce gelen « faire » fiilinin geçmiş ortacı (« fait venir ») her zaman değişmez kalır."
+  },
+  {
+    "id": "C2.2-MC-006",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le colloque s'est tenu sous les ___ de l'Académie française et du Collège de France.",
+    "options": [
+      "hospices",
+      "auspices",
+      "prémices",
+      "sévices"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Sous les auspices de » (himayesinde, desteğinde) kalıbında doğru sözcük « auspices » olup « hospices » (bakımevi) ile karıştırılmamalıdır."
+  },
+  {
+    "id": "C2.2-MC-007",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ savantes qu'elles soient, ces deux philologues reconnaissent les limites de leur méthode.",
+    "options": [
+      "Tout",
+      "Toute",
+      "Tous",
+      "Toutes"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Tout ... que » yapısında « tout », ünsüzle başlayan dişil sıfatın (« savantes ») önünde cinsiyet ve sayı uyumu alır: « toutes »."
+  },
+  {
+    "id": "C2.2-MC-008",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Après une longue convalescence, le doyen a enfin ___ l'usage de sa main droite.",
+    "options": [
+      "recouvert",
+      "recouvrée",
+      "recouvré",
+      "recouverte"
+    ],
+    "correctIndex": 2,
+    "explanation": "Yeniden kazanmak anlamındaki fiil « recouvrer » (geçmiş ortacı « recouvré ») olup örtmek anlamındaki « recouvrir » (« recouvert ») ile karıştırılmamalıdır."
+  },
+  {
+    "id": "C2.2-MC-009",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Elles se sont ___ dans une nostalgie stérile au lieu d'affronter les réformes.",
+    "options": [
+      "complues",
+      "complu",
+      "complue",
+      "complus"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Se complaire dans » fiilinde dönüşlülük zamiri dolaylı tümleç olduğundan « complu » geçmiş ortacı daima değişmez kalır."
+  },
+  {
+    "id": "C2.2-MC-010",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Son refus, bien que ferme, demeure parfaitement ___ compte tenu des risques encourus.",
+    "options": [
+      "compréhensible",
+      "compréhensif",
+      "préhensile",
+      "incompréhensif"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Compréhensible » anlaşılabilir durum veya kararlar için, « compréhensif » ise anlayışlı insanlar için kullanılır."
+  },
+  {
+    "id": "C2.2-MC-011",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Ce visiteur ___ interrompait sans cesse nos délibérations par des remarques oiseuses.",
+    "options": [
+      "opportun",
+      "opportuniste",
+      "importun",
+      "inopportunément"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Importun » zamansız ve rahatsız edici kimse ya da durum, « opportun » ise yerinde ve zamanında olan demektir."
+  },
+  {
+    "id": "C2.2-MC-012",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ que soient les précautions prises, un aléa technique demeure toujours concevable.",
+    "options": [
+      "Quelque",
+      "Quelques",
+      "Quels",
+      "Quelles"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Être » fiilinin önünde ayrı yazılan « quel que » özneyle (« les précautions » dişil çoğul) uyum sağlar: « quelles »."
+  },
+  {
+    "id": "C2.2-MC-013",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cette concession ne fut qu'une victoire à la ___ : elle coûta au parti la perte de ses alliés historiques.",
+    "options": [
+      "Pyrrhus",
+      "Damoclès",
+      "Sisyphe",
+      "Pénélope"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Une victoire à la Pyrrhus » kazanana zaferden çok kayıp getiren, bedeli yıkıcı zafer anlamına gelen klasik göndermedir."
+  },
+  {
+    "id": "C2.2-MC-014",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "En renonçant à son hypocrisie, il a cessé de jouer les ___ auprès de ses protecteurs.",
+    "options": [
+      "Harpagon",
+      "Tartuffe",
+      "Rastignac",
+      "Pangloss"
+    ],
+    "correctIndex": 1,
+    "explanation": "Molière'in oyunundan gelen « Tartuffe » ikiyüzlü ve sahte dindar/ahlakçı kimseyi simgeler."
+  },
+  {
+    "id": "C2.2-MC-015",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ érudite qu'elle soit, cette monographie comporte plusieurs coquilles bibliographiques.",
+    "options": [
+      "Toute",
+      "Toutes",
+      "Tout",
+      "Tous"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ünlü harfle başlayan dişil sıfatın (« érudite ») önünde belirteç « tout » uyum almaz ve « tout » olarak kalır."
+  },
+  {
+    "id": "C2.2-MC-016",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le ministre a prononcé une brève ___ inaugurale avant l'ouverture des débats budgétaires.",
+    "options": [
+      "allocation",
+      "locution",
+      "collusion",
+      "allocution"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Allocution » kısa ve resmî açılış konuşması iken « allocation » ödenek veya yardım tahsisi anlamına gelir."
+  },
+  {
+    "id": "C2.2-MC-017",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les deux éditeurs se sont ___ à relever chaque anomalie typographique du manuscrit.",
+    "options": [
+      "plus",
+      "plu",
+      "plue",
+      "plues"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Se plaire à + mastar » fiilinde « se » dolaylı tümleç işlevinde olduğundan geçmiş ortaç « plu » her zaman değişmez kalır."
+  },
+  {
+    "id": "C2.2-MC-018",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "À vouloir fuir la rigueur budgétaire tout en évitant la hausse des impôts, il est tombé de Charybde en ___.",
+    "options": [
+      "Scylla",
+      "Pandore",
+      "Tantale",
+      "Buridan"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Tomber de Charybde en Scylla » bir tehlikeden kaçarken daha büyük bir tehlikeye düşmek anlamına gelir."
+  },
+  {
+    "id": "C2.2-MC-019",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cette odeur d'amande sèche a agi sur le narrateur comme une véritable ___ de Proust, ressuscitant son enfance.",
+    "options": [
+      "lanterne",
+      "alcôve",
+      "chambre",
+      "madeleine"
+    ],
+    "correctIndex": 3,
+    "explanation": "« La madeleine de Proust » bir koku, tat veya duyum yoluyla geçmiş anıların istemsizce canlanmasını ifade eder."
+  },
+  {
+    "id": "C2.2-MC-020",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ concessions que l'exécutif consente, les syndicats exigent l'abrogation totale du texte.",
+    "options": [
+      "Quelque",
+      "Quelles",
+      "Quelques",
+      "Quels"
+    ],
+    "correctIndex": 2,
+    "explanation": "Çoğul isim (« concessions ») önünde belirleyici olan « quelque » sayı uyumu alarak « quelques » şeklinde yazılır."
+  },
+  {
+    "id": "C2.2-MC-021",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "La langue de ce chroniqueur est parfois si ___ que ses portraits tournent au règlement de comptes.",
+    "options": [
+      "venimeuse",
+      "vénéneuse",
+      "ombragée",
+      "luxuriante"
+    ],
+    "correctIndex": 0,
+    "explanation": "Söz ve davranışlardaki zehirli kırıcılık için « venimeux / venimeuse », zehirli bitkiler ve mantarlar için ise « vénéneux » kullanılır."
+  },
+  {
+    "id": "C2.2-MC-022",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "L'enquête administrative a révélé une ___ manifeste entre le fournisseur et l'ancien directeur des achats.",
+    "options": [
+      "collision",
+      "effraction",
+      "sujétion",
+      "collusion"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Collusion » gizli ve hukuka aykırı anlaşma, « collision » ise fiziksel çarpışma veya görüş çatışması demektir."
+  },
+  {
+    "id": "C2.2-MC-023",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ce différend commercial ___ à la compétence exclusive du tribunal consulaire.",
+    "options": [
+      "ressort",
+      "ressortit",
+      "ressortait",
+      "ressorte"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yargı yetkisine girmek anlamındaki « ressortir à » fiili « finir » gibi çekilir ve şimdiki zamanda « il ressortit à » olur."
+  },
+  {
+    "id": "C2.2-MC-024",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Devant l'ampleur de la réforme fiscale, le ministre a préféré trancher le ___ gordien d'un seul décret.",
+    "options": [
+      "fil",
+      "talon",
+      "nœud",
+      "rocher"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Trancher le nœud gordien » karmaşık ve çözümsüz görünen bir sorunu kesin ve cesur bir kararla çözmek demektir."
+  },
+  {
+    "id": "C2.2-MC-025",
+    "subLevel": "C2.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "En prenant ce mot dans son ___ la plus stricte, vous en excluez les emplois figurés.",
+    "options": [
+      "acception",
+      "acceptation",
+      "conjecture",
+      "allocation"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Acception » bir sözcüğün belirli anlamı veya anlam dairesi, « acceptation » ise bir öneriyi kabul etme eylemidir."
+  },
+  {
+    "id": "C2.2-FB-001",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La signature du cessez-le-feu paraît désormais ___ (yaklaşmakta olan, eli kulağında — 'i' ile başlayan paronyme).",
+    "acceptedAnswers": [
+      "imminente"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dişil « signature » ile uyumlu « imminente » çok yakında gerçekleşecek olayı bildirir; « éminente » ise saygın demektir."
+  },
+  {
+    "id": "C2.2-FB-002",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Conduire sans assurance constitue une ___ (yasa/kural ihlali — 'i' ile başlayan paronyme) passible d'amende.",
+    "acceptedAnswers": [
+      "infraction"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Infraction » hukuk veya kural ihlali anlamındadır; « effraction » yalnızca zorla kırma yoluyla girişi ifade eder."
+  },
+  {
+    "id": "C2.2-FB-003",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (ne kadar / hangi düzeyde — « ingénieux » sıfatının önünde değişmez ödün belirteci) ingénieux que soit ce mécanisme, son entretien coûte cher.",
+    "acceptedAnswers": [
+      "Quelque"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Sıfatın (« ingénieux ») önünde yer alan « quelque ... que » belirteç işlevindedir ve daima tekil « Quelque » yazılır."
+  },
+  {
+    "id": "C2.2-FB-004",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (her ne olursa olsun — « puissent être » ardından gelen « vos réserves » ile uyumlu iki sözcüklü kalıp, ilk sözcük) que puissent être vos réserves, le contrat reste valide.",
+    "acceptedAnswers": [
+      "Quelles"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Quelles que puissent être vos réserves » yapısında « quelles » dişil çoğul özne (« vos réserves ») ile uyum sağlar."
+  },
+  {
+    "id": "C2.2-FB-005",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les experts que la présidence a ___ (faire — geçmiş ortaç, ardından « venir » mastarı geliyor) venir ont rendu leur avis.",
+    "acceptedAnswers": [
+      "fait"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Faire + mastar » yapısında « fait » geçmiş ortacı önceki doğrudan tümlece rağmen asla uyum almaz."
+  },
+  {
+    "id": "C2.2-FB-006",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Faute d'archives fiables, les historiens en sont réduits à de simples ___ (varsayım, tahmin — çoğul ad, 'c' ile başlayan paronyme).",
+    "acceptedAnswers": [
+      "conjectures"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Conjecture » eldeki eksik verilere dayanan tahmin veya hipotez anlamına gelir."
+  },
+  {
+    "id": "C2.2-FB-007",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (ne kadar ... olsa da — « vigilante » dişil tekil ünsüzle başlayan sıfatın önünde uyum alan belirteç) vigilante qu'elle soit, la rédaction n'a pu éviter cette coquille.",
+    "acceptedAnswers": [
+      "Toute"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Tout » belirteci ünsüzle başlayan dişil sıfatın (« vigilante ») önünde « Toute » olarak uyum alır."
+  },
+  {
+    "id": "C2.2-FB-008",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ces deux auteures se sont ___ (se plaire — geçmiş ortaç, ardından « à critiquer » geliyor) à critiquer l'académisme ambiant.",
+    "acceptedAnswers": [
+      "plu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Se plaire à » fiilinde « se » dolaylı tümleç olduğu için geçmiş ortaç her zaman « plu » biçiminde değişmez kalır."
+  },
+  {
+    "id": "C2.2-FB-009",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Plutôt que de répondre sur le fond, le porte-parole a habilement ___ (geçiştirmek, kaçınmak — geçmiş ortaç, 'é' ile başlayan paronyme) la question.",
+    "acceptedAnswers": [
+      "éludé"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Éluder » bir soruyu veya güçlüğü ustalıkla geçiştirmek demektir; « élucider » ise aydınlatıp çözmek anlamına gelir."
+  },
+  {
+    "id": "C2.2-FB-010",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le moment ne semble guère ___ (uygun, yerinde — 'o' ile başlayan paronyme) pour rouvrir une querelle institutionnelle.",
+    "acceptedAnswers": [
+      "opportun"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Opportun » koşullara ve zamana uygun anlamında kullanılır; karşıtı « inopportun » veya « importun » sözcükleridir."
+  },
+  {
+    "id": "C2.2-FB-011",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le commissaire se montre toujours très ___ (anlayışlı, hoşgörülü — kişi için 'c' ile başlayan paronyme) envers les jeunes chercheurs.",
+    "acceptedAnswers": [
+      "compréhensif"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Kişilerin empati ve anlayışını niteleyen sıfat « compréhensif » iken anlaşılır olma niteliği « compréhensible » ile anlatılır."
+  },
+  {
+    "id": "C2.2-FB-012",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Pour ___ (telafi etmek, gidermek — doğrudan geçişli resmî fiil, 'p' ile başlar) l'insuffisance des sources, elle recourut aux registres paroissiaux.",
+    "acceptedAnswers": [
+      "pallier"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Pallier » doğrudan geçişli bir fiildir (pallier quelque chose) ve asla « à » edatıyla kullanılmaz."
+  },
+  {
+    "id": "C2.2-FB-013",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Depuis l'___ (yükseliş, tahta çıkış / yeni bir dönemin doğuşu — 'a' ile başlayan paronyme) de l'imprimerie, le savoir circule plus vite.",
+    "acceptedAnswers": [
+      "avènement"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Avènement » köklü bir dönemin, kurumun veya hükümdarın ortaya çıkışını anlatır; « événement » ise sıradan ya da önemli olaydır."
+  },
+  {
+    "id": "C2.2-FB-014",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ces trois réformes se sont ___ (se succéder — geçmiş ortaç) à un rythme soutenu sans jamais porter leurs fruits.",
+    "acceptedAnswers": [
+      "succédé"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Se succéder » fiilinde « se » dolaylı tümleç (« succéder à ») olduğu için geçmiş ortaç değişmez « succédé » kalır."
+  },
+  {
+    "id": "C2.2-FB-015",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tout au long du procès, l'accusé n'a cessé d'___ (dayanak olarak ileri sürmek, sığınmak — 'i' ile başlayan paronyme) la légitime défense.",
+    "acceptedAnswers": [
+      "invoquer"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Bir hukuk normunu veya mazereti dayanak göstermek için « invoquer », bir anıyı ya da konuyu anmak için « évoquer » kullanılır."
+  },
+  {
+    "id": "C2.2-FB-016",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce chantier interminable qu'il faut sans cesse recommencer ressemble à un véritable travail de ___ (mitolojik figür, Odysseus'un eşi).",
+    "acceptedAnswers": [
+      "Pénélope"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Un travail de Pénélope » gündüz örülüp gece sökülen dokuma gibi sonu gelmeyen zahmetli işi simgeler."
+  },
+  {
+    "id": "C2.2-FB-017",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Veuillez trouver ___ (ekli, ilişikte — adın önünde zarf işlevli bileşik ifade) la copie certifiée conforme du jugement.",
+    "acceptedAnswers": [
+      "ci-joint"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Belirli tanımlıklı veya tanımlıksız ad öbeğinin önünde duran « ci-joint » zarf gibi davranır ve değişmez kalır."
+  },
+  {
+    "id": "C2.2-FB-018",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La ___ (süre uzatımı — vize, maç veya süre için 'p' ile başlayan paronyme) de son mandat a été approuvée à l'unanimité.",
+    "acceptedAnswers": [
+      "prolongation"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Zaman ya da görev süresinin uzatılması « prolongation », mekânsal ya da mantıksal uzantı ise « prolongement » ile adlandırılır."
+  },
+  {
+    "id": "C2.2-FB-019",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "En affirmant que le mal s'efface toujours de lui-même, cet éditorialiste affiche un optimisme digne de ___ (Voltaire'in Candide'indeki hoca).",
+    "acceptedAnswers": [
+      "Pangloss"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Voltaire'in « Candide » eserindeki Pangloss karakteri her felakete karşın aşırı ve gerçeklikten kopuk iyimserliği simgeler."
+  },
+  {
+    "id": "C2.2-FB-020",
+    "subLevel": "C2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il convient de commettre le moins d'impairs ___ (olası, mümkün — üstünlük yapısından sonra değişmez sıfat).",
+    "acceptedAnswers": [
+      "possible"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Le moins de / le plus de + çoğul ad » sonrasında gelen « possible » tekil kalır ve çoğul eki almaz."
+  },
+  {
+    "id": "C2.2-WO-001",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak uyumu doğru cümleyi kurun (Savlarınız ne kadar ikna edici olsa da yargıcı ikna etmedi).",
+    "tokens": [
+      "convaincants",
+      "le",
+      "convaincu",
+      "Quelque",
+      "n'ont",
+      ".",
+      "que",
+      ",",
+      "arguments",
+      "pas",
+      "soient",
+      "juge",
+      "ils",
+      "vos"
+    ],
+    "correctOrder": [
+      "Quelque",
+      "convaincants",
+      "que",
+      "soient",
+      "vos",
+      "arguments",
+      ",",
+      "ils",
+      "n'ont",
+      "pas",
+      "convaincu",
+      "le",
+      "juge",
+      "."
+    ],
+    "explanation": "Sıfat önünde « Quelque ... que soient + özne » yapısı kurulurken « quelque » değişmez biçimde tekil kalır."
+  },
+  {
+    "id": "C2.2-WO-002",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak anlamlı cümleyi oluşturun (Niyetleriniz her ne olursa olsun, tüzük değiştirilemez).",
+    "tokens": [
+      "demeure",
+      "Quelles",
+      ",",
+      "vos",
+      "que",
+      "soient",
+      "intangible",
+      "le",
+      "statut",
+      ".",
+      "intentions"
+    ],
+    "correctOrder": [
+      "Quelles",
+      "que",
+      "soient",
+      "vos",
+      "intentions",
+      ",",
+      "le",
+      "statut",
+      "demeure",
+      "intangible",
+      "."
+    ],
+    "explanation": "« Quelles que soient vos intentions » öbeğinde « quelles » dişil çoğul özne ile uyumludur."
+  },
+  {
+    "id": "C2.2-WO-003",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Çağırdığı tanıklar sözlerini geri aldılar).",
+    "tokens": [
+      "comparaître",
+      "qu'il",
+      "rétracté",
+      "témoins",
+      "propos",
+      ".",
+      "Les",
+      "fait",
+      "a",
+      "ont",
+      "leurs"
+    ],
+    "correctOrder": [
+      "Les",
+      "témoins",
+      "qu'il",
+      "a",
+      "fait",
+      "comparaître",
+      "ont",
+      "rétracté",
+      "leurs",
+      "propos",
+      "."
+    ],
+    "explanation": "« Faire + mastar » yapısında « Les témoins qu'il a fait comparaître » öbeğinde « fait » değişmez kalır."
+  },
+  {
+    "id": "C2.2-WO-004",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Kadınlar ne kadar temkinli olsalar da bu tuzaktan kaçınamadılar).",
+    "tokens": [
+      "évité",
+      "Toutes",
+      "qu'elles",
+      ",",
+      "circonspectes",
+      "écueil",
+      "sont",
+      "cet",
+      "elles",
+      "pas",
+      ".",
+      "n'ont"
+    ],
+    "correctOrder": [
+      "Toutes",
+      "circonspectes",
+      "qu'elles",
+      "sont",
+      ",",
+      "elles",
+      "n'ont",
+      "pas",
+      "évité",
+      "cet",
+      "écueil",
+      "."
+    ],
+    "explanation": "Ünsüzle başlayan dişil sıfat (« circonspectes ») önünde « toutes » cinsiyet ve sayı uyumu alır."
+  },
+  {
+    "id": "C2.2-WO-005",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak anlamlı cümleyi oluşturun (Seçkin iktisatçı yaklaşmakta olan krizi öngörmeye çalışmıştı).",
+    "tokens": [
+      "imminente",
+      "avait",
+      "L'éminent",
+      "crise",
+      "tenté",
+      "prévoir",
+      "de",
+      "la",
+      ".",
+      "économiste"
+    ],
+    "correctOrder": [
+      "L'éminent",
+      "économiste",
+      "avait",
+      "tenté",
+      "de",
+      "prévoir",
+      "la",
+      "crise",
+      "imminente",
+      "."
+    ],
+    "explanation": "« L'éminent économiste » saygın kişiyi, « la crise imminente » ise yaklaşan krizi ifade eder."
+  },
+  {
+    "id": "C2.2-WO-006",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak doğru cümleyi kurun (Genç yazarlar meslektaşlarını alaya almaktan hoşlandılar).",
+    "tokens": [
+      "se",
+      "plu",
+      "railler",
+      "Ces",
+      "autrices",
+      "leurs",
+      "à",
+      ".",
+      "confrères",
+      "sont"
+    ],
+    "correctOrder": [
+      "Ces",
+      "autrices",
+      "se",
+      "sont",
+      "plu",
+      "à",
+      "railler",
+      "leurs",
+      "confrères",
+      "."
+    ],
+    "explanation": "« Ces autrices se sont plu à + mastar » cümlesinde « plu » geçmiş ortacı hiçbir ek almaz."
+  },
+  {
+    "id": "C2.2-WO-007",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Bu gece hırsızlığı kurulu sarstı).",
+    "tokens": [
+      "effraction",
+      "a",
+      "bouleversé",
+      "nocturne",
+      "le",
+      ".",
+      "Cette",
+      "conseil"
+    ],
+    "correctOrder": [
+      "Cette",
+      "effraction",
+      "nocturne",
+      "a",
+      "bouleversé",
+      "le",
+      "conseil",
+      "."
+    ],
+    "explanation": "« Cette effraction nocturne » gece vakti zorla içeri girme eylemini belirtir."
+  },
+  {
+    "id": "C2.2-WO-008",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi oluşturun (Bu kadar çaba sarf etseler de sonuca ulaşamadılar).",
+    "tokens": [
+      "déployés",
+      "Quelques",
+      "efforts",
+      "qu'ils",
+      "aient",
+      ",",
+      "a",
+      "le",
+      "résultat",
+      "déçu",
+      "."
+    ],
+    "correctOrder": [
+      "Quelques",
+      "efforts",
+      "qu'ils",
+      "aient",
+      "déployés",
+      ",",
+      "le",
+      "résultat",
+      "a",
+      "déçu",
+      "."
+    ],
+    "explanation": "Çoğul ad önünde « Quelques efforts » çoğul yazılır ve önceki « efforts » nedeniyle « déployés » uyum alır."
+  },
+  {
+    "id": "C2.2-WO-009",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Komite akademinin himayesi altında toplandı).",
+    "tokens": [
+      "sous",
+      "réuni",
+      "les",
+      "Le",
+      "de",
+      ".",
+      "comité",
+      "auspices",
+      "s'est",
+      "l'académie"
+    ],
+    "correctOrder": [
+      "Le",
+      "comité",
+      "s'est",
+      "réuni",
+      "sous",
+      "les",
+      "auspices",
+      "de",
+      "l'académie",
+      "."
+    ],
+    "explanation": "« Sous les auspices de » himayesinde anlamına gelen yerleşik kalıptır."
+  },
+  {
+    "id": "C2.2-WO-010",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Mevcut ekonomik konjonktür her türlü varsayımı kırılgan kılıyor).",
+    "tokens": [
+      "fragile",
+      "conjoncture",
+      "rend",
+      "La",
+      "actuelle",
+      ".",
+      "toute",
+      "conjecture"
+    ],
+    "correctOrder": [
+      "La",
+      "conjoncture",
+      "actuelle",
+      "rend",
+      "toute",
+      "conjecture",
+      "fragile",
+      "."
+    ],
+    "explanation": "« La conjoncture actuelle » güncel durumu, « toute conjecture » ise her türlü tahmini ifade eder."
+  },
+  {
+    "id": "C2.2-WO-011",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Basın, yazarı acımasız bir toplumsal tırmanış hırsının simgesi Rastignac ile kıyasladı).",
+    "tokens": [
+      "à",
+      "journal",
+      "un",
+      "a",
+      "jeune",
+      "Le",
+      "ce",
+      "comparé",
+      "ambitieux",
+      ".",
+      "Rastignac"
+    ],
+    "correctOrder": [
+      "Le",
+      "journal",
+      "a",
+      "comparé",
+      "ce",
+      "jeune",
+      "ambitieux",
+      "à",
+      "un",
+      "Rastignac",
+      "."
+    ],
+    "explanation": "Balzac'ın karakterinden doğan « un Rastignac » her yolu mübah gören hırslı yükseliş arzusunu simgeler."
+  },
+  {
+    "id": "C2.2-WO-012",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Dürüstlükleri ölçüsünde sağduyulu olan yargıçlar beraat kararı verdi).",
+    "tokens": [
+      "qu'elles",
+      "Tout",
+      ",",
+      "relaxèrent",
+      "intègres",
+      "les",
+      "magistrates",
+      "sont",
+      ".",
+      "prévenu",
+      "le"
+    ],
+    "correctOrder": [
+      "Tout",
+      "intègres",
+      "qu'elles",
+      "sont",
+      ",",
+      "les",
+      "magistrates",
+      "relaxèrent",
+      "le",
+      "prévenu",
+      "."
+    ],
+    "explanation": "Ünlüyle başlayan dişil sıfatın (« intègres ») önünde « Tout » değişmez kalır."
+  },
+  {
+    "id": "C2.2-WO-013",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Dekan tam zihin berraklığını yeniden kazandı).",
+    "tokens": [
+      "doyen",
+      "recouvré",
+      "sa",
+      "Le",
+      "a",
+      ".",
+      "pleine",
+      "lucidité"
+    ],
+    "correctOrder": [
+      "Le",
+      "doyen",
+      "a",
+      "recouvré",
+      "sa",
+      "pleine",
+      "lucidité",
+      "."
+    ],
+    "explanation": "« Recouvrer sa lucidité » zihin berraklığını yeniden kazanmak anlamında « recouvré » biçimiyle kurulur."
+  },
+  {
+    "id": "C2.2-WO-014",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Bakanlık bütçe eksikliğini telafi etmeyi başardı).",
+    "tokens": [
+      "parvenu",
+      "à",
+      "est",
+      "pallier",
+      "manque",
+      "Le",
+      "ce",
+      ".",
+      "ministère"
+    ],
+    "correctOrder": [
+      "Le",
+      "ministère",
+      "est",
+      "parvenu",
+      "à",
+      "pallier",
+      "ce",
+      "manque",
+      "."
+    ],
+    "explanation": "« Pallier » fiili araya « à » edatı almadan doğrudan nesnesiyle (« pallier ce manque ») birleşir."
+  },
+  {
+    "id": "C2.2-WO-015",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Bu karar başımıza sürekli bir tehlike gibi Demokles'in kılıcı misali asılı duruyor).",
+    "tokens": [
+      "menace",
+      "sur",
+      "comme",
+      "une",
+      "pèse",
+      "épée",
+      "Cette",
+      "têtes",
+      "nos",
+      "de",
+      ".",
+      "Damoclès"
+    ],
+    "correctOrder": [
+      "Cette",
+      "menace",
+      "pèse",
+      "sur",
+      "nos",
+      "têtes",
+      "comme",
+      "une",
+      "épée",
+      "de",
+      "Damoclès",
+      "."
+    ],
+    "explanation": "« Une épée de Damoclès » her an gerçekleşebilecek yakın tehlike anlamına gelen klasik göndermedir."
+  },
+  {
+    "id": "C2.2-WO-016",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi kurun (Kadınlar bu boş kibrin içinde kendilerinden geçtiler).",
+    "tokens": [
+      "se",
+      "complu",
+      "Elles",
+      "dans",
+      "vanité",
+      "cette",
+      "sont",
+      "."
+    ],
+    "correctOrder": [
+      "Elles",
+      "se",
+      "sont",
+      "complu",
+      "dans",
+      "cette",
+      "vanité",
+      "."
+    ],
+    "explanation": "« Se complaire dans » fiilinin geçmiş ortacı « complu » dişil çoğul öznede bile değişmez."
+  },
+  {
+    "id": "C2.2-WO-017",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Müze müdürünün getirttiği tablolar derhal sergilendi).",
+    "tokens": [
+      "fait",
+      "tableaux",
+      "a",
+      "Les",
+      "exposés",
+      "été",
+      "ont",
+      "que",
+      "venir",
+      "aussitôt",
+      ".",
+      "le",
+      "conservateur"
+    ],
+    "correctOrder": [
+      "Les",
+      "tableaux",
+      "que",
+      "le",
+      "conservateur",
+      "a",
+      "fait",
+      "venir",
+      "ont",
+      "été",
+      "aussitôt",
+      "exposés",
+      "."
+    ],
+    "explanation": "« Les tableaux que le conservateur a fait venir » öbeğinde « fait » değişmezken, edilgen yüklem « exposés » özneyle uyumludur."
+  },
+  {
+    "id": "C2.2-WO-018",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Yönetim kurulu bu rahatsız edici konuğu nazikçe uzaklaştırdı).",
+    "tokens": [
+      "éconduit",
+      "importun",
+      "visiteur",
+      "La",
+      "ce",
+      "courtoisement",
+      "a",
+      "direction",
+      "."
+    ],
+    "correctOrder": [
+      "La",
+      "direction",
+      "a",
+      "courtoisement",
+      "éconduit",
+      "ce",
+      "visiteur",
+      "importun",
+      "."
+    ],
+    "explanation": "« Ce visiteur importun » zamansız ve rahatsız edici konuğu ifade eder; zarf yardımcı fiil ile ortaç arasında yer alır."
+  },
+  {
+    "id": "C2.2-WO-019",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak cümleyi oluşturun (Flaubert'in romanındaki gibi düş kırıklığına dayanan bir bovarizm içine gömüldü).",
+    "tokens": [
+      "dans",
+      "Elle",
+      "un",
+      "bovarysme",
+      "a",
+      "mélancolique",
+      ".",
+      "sombré"
+    ],
+    "correctOrder": [
+      "Elle",
+      "a",
+      "sombré",
+      "dans",
+      "un",
+      "bovarysme",
+      "mélancolique",
+      "."
+    ],
+    "explanation": "Flaubert'in « Madame Bovary » romanından gelen « bovarysme » düşsel beklentilerle gerçeklik arasındaki keskin kırılmayı anlatır."
+  },
+  {
+    "id": "C2.2-WO-020",
+    "subLevel": "C2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak anlamlı cümleyi kurun (Üslubu ne denli anlaşılır olursa olsun, yargısı çok sertti).",
+    "tokens": [
+      "demeurait",
+      "fût",
+      "son",
+      "verdict",
+      "compréhensible",
+      ",",
+      "Tout",
+      "sévère",
+      "que",
+      "propos",
+      "son",
+      "."
+    ],
+    "correctOrder": [
+      "Tout",
+      "compréhensible",
+      "que",
+      "fût",
+      "son",
+      "propos",
+      ",",
+      "son",
+      "verdict",
+      "demeurait",
+      "sévère",
+      "."
+    ],
+    "explanation": "« Compréhensible » anlaşılabilir söz ve düşünceyi tanımlar; « Tout + sıfat + que + fiil » yapısı ödün cümlesi kurar."
+  },
+  {
+    "id": "C2.2-MT-001",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Karıştırılan paronyme sözcükleri Fransızca anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "imminent",
+        "right": "qui est sur le point de se produire"
+      },
+      {
+        "left": "éminent",
+        "right": "remarquable par son rang ou son mérite"
+      },
+      {
+        "left": "opportun",
+        "right": "qui convient exactement aux circonstances"
+      },
+      {
+        "left": "importun",
+        "right": "qui dérange par une présence inopportune"
+      }
+    ],
+    "explanation": "Bu iki paronyme çifti yazım benzerliğine rağmen tamamen farklı anlam alanlarına sahiptir."
+  },
+  {
+    "id": "C2.2-MT-002",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Hukuki ve iktisadi paronyme çiftlerini doğru tanımlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "effraction",
+        "right": "bris de clôture pour pénétrer illégalement"
+      },
+      {
+        "left": "infraction",
+        "right": "transgression d'une règle ou d'une loi"
+      },
+      {
+        "left": "conjecture",
+        "right": "hypothèse fondée sur des indices incomplets"
+      },
+      {
+        "left": "conjoncture",
+        "right": "situation générale résultant d'un concours de faits"
+      }
+    ],
+    "explanation": "« Effraction/infraction » ile « conjecture/conjoncture » ayrımları resmî metinlerde sıklıkla sınanır."
+  },
+  {
+    "id": "C2.2-MT-003",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Diğer önemli paronyme sözcükleri anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "auspices",
+        "right": "patronage ou présages favorables"
+      },
+      {
+        "left": "hospices",
+        "right": "établissements accueillant indigents ou vieillards"
+      },
+      {
+        "left": "compréhensif",
+        "right": "disposé à accueillir autrui avec indulgence"
+      },
+      {
+        "left": "compréhensible",
+        "right": "accessible à l'intelligence et clair"
+      }
+    ],
+    "explanation": "« Auspices/hospices » ve « compréhensif/compréhensible » seçimleri hem anlam hem bağlam uyumu gerektirir."
+  },
+  {
+    "id": "C2.2-MT-004",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Karmaşık sözdizimi uyumlarını doğru kurallarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "quelque habiles que...",
+        "right": "adverbe invariable devant un adjectif"
+      },
+      {
+        "left": "quelques efforts que...",
+        "right": "déterminant variable devant un nom pluriel"
+      },
+      {
+        "left": "quelles que soient...",
+        "right": "locution en deux mots accordée avec le sujet"
+      },
+      {
+        "left": "tout érudite qu'elle est",
+        "right": "invariable devant une voyelle initiale"
+      }
+    ],
+    "explanation": "« Quelque... que », « quel que » ve « tout... que » yapılarındaki uyum sözcük türüne ve ilk sese bağlıdır."
+  },
+  {
+    "id": "C2.2-MT-005",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Geçmiş ortaç (participe passé) kullanım örneklerini kural nedenleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "les gens qu'il a fait venir",
+        "right": "« fait » toujours invariable devant un infinitif"
+      },
+      {
+        "left": "elles se sont plu à rire",
+        "right": "pronom réfléchi COI, participe invariable"
+      },
+      {
+        "left": "elles se sont complu dans ce rôle",
+        "right": "verbe essentiellement pronominal à valeur indirecte"
+      },
+      {
+        "left": "elles se sont aperçues de l'erreur",
+        "right": "accord exceptionnel avec le sujet féminin pluriel"
+      }
+    ],
+    "explanation": "« Faire + mastar », « se plaire à » ve « se complaire dans » yapılarında geçmiş ortaç değişmezken « s'apercevoir de » özneye uyar."
+  },
+  {
+    "id": "C2.2-MT-006",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Klasik mitoloji ve tarih göndermelerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "une victoire à la Pyrrhus",
+        "right": "succès obtenu au prix de pertes ruineuses"
+      },
+      {
+        "left": "le supplice de Tantale",
+        "right": "désir attisé par un bien toujours hors d'atteinte"
+      },
+      {
+        "left": "le rocher de Sisyphe",
+        "right": "tâche absurde qu'il faut recommencer sans fin"
+      },
+      {
+        "left": "le fil d'Ariane",
+        "right": "repère permettant de sortir d'une situation complexe"
+      }
+    ],
+    "explanation": "Fransız entelektüel söyleminde sık kullanılan bu mitolojik göndermeler kalıcı mecaz anlamlar taşır."
+  },
+  {
+    "id": "C2.2-MT-007",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Fransız ve dünya edebiyatı göndermelerini karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "un Tartuffe",
+        "right": "imposteur affichant une dévotion hypocrite"
+      },
+      {
+        "left": "un Harpagon",
+        "right": "avare sordide obsédé par son argent"
+      },
+      {
+        "left": "la madeleine de Proust",
+        "right": "sensation banale éveillant un souvenir enfoui"
+      },
+      {
+        "left": "un Pangloss",
+        "right": "optimiste aveugle niant l'évidence du malheur"
+      }
+    ],
+    "explanation": "Molière, Proust ve Voltaire'in eserlerinden doğan bu adlar Fransız kültüründe tip kavramı hâline gelmiştir."
+  },
+  {
+    "id": "C2.2-MT-008",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Kültürel deyimleri ve deyişleri anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "l'âne de Buridan",
+        "right": "indécision paralysante devant deux choix égaux"
+      },
+      {
+        "left": "un secret de Polichinelle",
+        "right": "faux secret déjà connu de tout le monde"
+      },
+      {
+        "left": "les écuries d'Augias",
+        "right": "désordre ou corruption nécessitant un grand ménage"
+      },
+      {
+        "left": "renvoyer aux calendes grecques",
+        "right": "ajourner à une date qui n'arrivera jamais"
+      }
+    ],
+    "explanation": "Basın ve siyaset dilinde bu tarihsel-edebî kalıplar durumu tek bir imgeyle özetler."
+  },
+  {
+    "id": "C2.2-MT-009",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İleri düzey paronyme çiftlerini tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "recouvrer",
+        "right": "retrouver la possession d'un bien ou d'un droit"
+      },
+      {
+        "left": "recouvrir",
+        "right": "poser une couche ou un voile sur quelque chose"
+      },
+      {
+        "left": "perpétrer",
+        "right": "commettre un crime ou un acte grave"
+      },
+      {
+        "left": "perpétuer",
+        "right": "faire durer une tradition ou un usage"
+      }
+    ],
+    "explanation": "« Recouvrer/recouvrir » ve « perpétrer/perpétuer » arasındaki kök ve çekim farkı C2 düzeyinde kritik önem taşır."
+  },
+  {
+    "id": "C2.2-MT-010",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sık karıştırılan sıfat ve isim çiftlerini eşleştirin.",
+    "pairs": [
+      {
+        "left": "notable",
+        "right": "digne d'être remarqué ou personnalité locale"
+      },
+      {
+        "left": "notoire",
+        "right": "connu de tous, souvent en mauvaise part"
+      },
+      {
+        "left": "original",
+        "right": "qui sort de l'ordinaire ou constitue la source"
+      },
+      {
+        "left": "originel",
+        "right": "qui remonte au commencement premier"
+      }
+    ],
+    "explanation": "« Notable/notoire » ve « original/originel » nüansları değerlendirme ve felsefe metinlerinde belirleyicidir."
+  },
+  {
+    "id": "C2.2-MT-011",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Diğer paronyme ikililerini Fransızca tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "vénéneux",
+        "right": "qui contient du poison (plante, champignon)"
+      },
+      {
+        "left": "venimeux",
+        "right": "qui sécrète du venin ou tient des propos méchants"
+      },
+      {
+        "left": "luxuriant",
+        "right": "d'une végétation abondante et vigoureuse"
+      },
+      {
+        "left": "luxueux",
+        "right": "d'une grande richesse matérielle et somptueuse"
+      }
+    ],
+    "explanation": "Bitki zehri (« vénéneux ») ile hayvan/dil zehri (« venimeux ») ve gür bitki örtüsü (« luxuriant ») ile lüks (« luxueux ») ayrılır."
+  },
+  {
+    "id": "C2.2-MT-012",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Yazım ve anlamı yakın isim çiftlerini eşleştirin.",
+    "pairs": [
+      {
+        "left": "allocation",
+        "right": "prestation financière versée par un organisme"
+      },
+      {
+        "left": "allocution",
+        "right": "bref discours prononcé en public"
+      },
+      {
+        "left": "inclinaison",
+        "right": "angle d'obliquité d'un corps ou d'un axe"
+      },
+      {
+        "left": "inclination",
+        "right": "penchant affectif ou goût naturel"
+      }
+    ],
+    "explanation": "İdari ve edebî metinlerde bu paronymeler arasındaki tek harf ya da ek farkı anlamı tamamen değiştirir."
+  },
+  {
+    "id": "C2.2-MT-013",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Aynı kökten farklı edat ve çekim alan yapıları eşleştirin.",
+    "pairs": [
+      {
+        "left": "il ressortit à cette cour",
+        "right": "relève de la compétence juridique de"
+      },
+      {
+        "left": "il ressort de ce bilan",
+        "right": "apparaît clairement comme une conclusion"
+      },
+      {
+        "left": "obvier à un péril",
+        "right": "prendre des mesures pour prévenir un danger"
+      },
+      {
+        "left": "pallier une carence",
+        "right": "remédier directement à un manque sans préposition"
+      }
+    ],
+    "explanation": "« Ressortir à » ile « ressortir de » farklı çekimlenir; « obvier » « à » alırken « pallier » doğrudan nesne alır."
+  },
+  {
+    "id": "C2.2-MT-014",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Ekonomik ve hukuki terimlerle paronymelerini eşleştirin.",
+    "pairs": [
+      {
+        "left": "percepteur",
+        "right": "fonctionnaire chargé de recouvrer les impôts"
+      },
+      {
+        "left": "précepteur",
+        "right": "enseignant privé chargé d'instruire un élève"
+      },
+      {
+        "left": "suggestion",
+        "right": "proposition soumise à l'appréciation d'autrui"
+      },
+      {
+        "left": "sujétion",
+        "right": "état de dépendance ou de contrainte stricte"
+      }
+    ],
+    "explanation": "« Percepteur/précepteur » ve « suggestion/sujétion » çiftleri tarih ve hukuk metinlerinde sıkça karıştırılır."
+  },
+  {
+    "id": "C2.2-MT-015",
+    "subLevel": "C2.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tarihsel-kültürel deyimleri bağlamsal işlevleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "franchir le Rubicon",
+        "right": "prendre une décision audacieuse et irréversible"
+      },
+      {
+        "left": "jouer les Cassandre",
+        "right": "annoncer des malheurs sans être écouté"
+      },
+      {
+        "left": "l'œuf de Colomb",
+        "right": "idée simple en apparence mais géniale à trouver"
+      },
+      {
+        "left": "s'enfermer dans une tour d'ivoire",
+        "right": "se couper des réalités concrètes du monde"
+      }
+    ],
+    "explanation": "Bu kültürel ifadeler argümantasyonda tutum ve kararların niteliğini kestirmeden aktarır."
+  },
+  {
+    "id": "C2.2-ES-001",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Les dossiers confidentiels",
+      "que la commission",
+      "a faits examiner",
+      "ont révélé plusieurs anomalies."
+    ],
+    "errorIndex": 2,
+    "correction": "a fait examiner",
+    "explanation": "Bir mastardan önce gelen « faire » fiilinin geçmiş ortacı (« fait examiner ») her koşulda değişmez kalır."
+  },
+  {
+    "id": "C2.2-ES-002",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Quelques habiles",
+      "que soient ces manœuvres,",
+      "elles ne tromperont guère",
+      "un magistrat averti."
+    ],
+    "errorIndex": 0,
+    "correction": "Quelque habiles",
+    "explanation": "Sıfatın (« habiles ») önünde yer alan « quelque ... que » belirteçtir ve çoğul eki « -s » almaz."
+  },
+  {
+    "id": "C2.2-ES-003",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Dans cette illusion",
+      "fort commode, les deux",
+      "romancières se sont",
+      "longtemps complues."
+    ],
+    "errorIndex": 3,
+    "correction": "longtemps complu.",
+    "explanation": "« Se complaire dans » fiilinde dönüşlülük zamiri dolaylı tümleç olduğundan « complu » değişmez kalır."
+  },
+  {
+    "id": "C2.2-ES-004",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede sözcük seçimi (paronyme) hatası içeren bölümü seçin.",
+    "segments": [
+      "Le jeune avocat",
+      "a enfin recouvert",
+      "l'ensemble des droits",
+      "dont on l'avait spolié."
+    ],
+    "errorIndex": 1,
+    "correction": "a enfin recouvré",
+    "explanation": "Hakları geri kazanmak « recouvrir » (« recouvert ») değil, « recouvrer » (« recouvré ») fiiliyle ifade edilir."
+  },
+  {
+    "id": "C2.2-ES-005",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Afin de",
+      "surmonter cet écueil,",
+      "il faudra pallier à",
+      "l'insuffisance des effectifs."
+    ],
+    "errorIndex": 2,
+    "correction": "il faudra pallier",
+    "explanation": "« Pallier » doğrudan geçişli bir fiil olduğundan ardından « à » edatı almaz."
+  },
+  {
+    "id": "C2.2-ES-006",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Toute érudite",
+      "qu'elle soit en philologie,",
+      "la conférencière hésitait",
+      "à dater ce codex."
+    ],
+    "errorIndex": 0,
+    "correction": "Tout érudite",
+    "explanation": "Ünlüyle başlayan dişil sıfatın (« érudite ») önünde « tout » belirteci cinsiyet uyumu almaz."
+  },
+  {
+    "id": "C2.2-ES-007",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede sözcük seçimi (paronyme) hatası içeren bölümü seçin.",
+    "segments": [
+      "Placé sous",
+      "les hospices bienveillants",
+      "de l'Académie, ce colloque",
+      "a réuni vingt juristes."
+    ],
+    "errorIndex": 1,
+    "correction": "les auspices bienveillants",
+    "explanation": "Himaye ve destek anlamında « sous les hospices » değil, « sous les auspices » kalıbı kullanılır."
+  },
+  {
+    "id": "C2.2-ES-008",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya fiil çekimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ce litige foncier",
+      "ne relève pas du pénal",
+      "mais, selon le code,",
+      "ressort à la cour civile."
+    ],
+    "errorIndex": 3,
+    "correction": "ressortit à la cour civile.",
+    "explanation": "Yetki alanına girmek anlamındaki « ressortir à » fiili 2. grup gibi çekilerek « ressortit à » olur."
+  },
+  {
+    "id": "C2.2-ES-009",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede sözcük seçimi (paronyme) hatası içeren bölümü seçin.",
+    "segments": [
+      "En omettant de",
+      "déclarer ces revenus,",
+      "le gérant a commis une effraction",
+      "sévèrement réprimée."
+    ],
+    "errorIndex": 2,
+    "correction": "le gérant a commis une infraction",
+    "explanation": "Gelir beyan etmemek kırma yoluyla giriş (« effraction ») değil, yasa ihlali (« infraction ») oluşturur."
+  },
+  {
+    "id": "C2.2-ES-010",
+    "subLevel": "C2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya uyum hatası içeren bölümü seçin.",
+    "segments": [
+      "Bien qu'elle soit",
+      "des plus pertinente",
+      "dans ce débat, votre note",
+      "manque encore de sources."
+    ],
+    "errorIndex": 1,
+    "correction": "des plus pertinentes",
+    "explanation": "« Des plus + sıfat » yapısında sıfat daima çoğul yazılır (« des plus pertinentes »)."
+  },
+  {
+    "id": "C2.2-DR-001",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« En refusant de trancher entre deux réformes également coûteuses, le gouvernement s'est mis dans la posture de l'âne de Buridan, paralysé jusqu'à l'inaction. »",
+    "prompt": "Yazar hükûmetin tutumunu hangi yönüyle eleştirmektedir?",
+    "options": [
+      "İki reformu aynı anda aceleyle yürürlüğe koymasıyla",
+      "Maliyetli olsa da tek bir reformu cesurca seçmesiyle",
+      "Eşit ölçüde sakıncalı iki seçenek arasında karar veremeyip hareketsiz kalmasıyla",
+      "Bütçe kısıtlamalarını tamamen göz ardı ederek harcama yapmasıyla"
+    ],
+    "correctIndex": 2,
+    "explanation": "« L'âne de Buridan » iki denk seçenek arasında kalıp karar verememenin doğurduğu felç hâlini simgeler."
+  },
+  {
+    "id": "C2.2-DR-002",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "La directrice : « Le rapport est parfaitement compréhensible ; ce qui m'échappe, c'est que vous vous attendiez à un conseil aussi compréhensif devant un tel déficit. »",
+    "prompt": "Yönetici burada iki sözcük arasında nasıl bir ayrım kurmaktadır?",
+    "options": [
+      "Raporun açık ve anlaşılır olduğunu, ancak kurulun bu açık karşısında hoşgörülü davranmayacağını vurguluyor.",
+      "Raporun anlaşılmaz yazıldığını ve kurulun da konuya tamamen ilgisiz kaldığını söylüyor.",
+      "Kurul üyelerinin raporu okumakta zorlandığını ancak yazara anlayış göstereceğini belirtiyor.",
+      "Hem raporun dilini hem de kurulun tutumunu aynı ölçüde yetersiz bulduğunu ifade ediyor."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Compréhensible » raporun anlaşılırlığını, « compréhensif » ise kurulun göstereceği (ya da göstermeyeceği) hoşgörüyü anlatır."
+  },
+  {
+    "id": "C2.2-DR-003",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les critiques se sont plu à railler son style précieux, sans voir que sous ces arabesques se dissimulait une satire impitoyable des mœurs mondaines. »",
+    "prompt": "Metne göre eleştirmenlerin gözden kaçırdığı nokta nedir?",
+    "options": [
+      "Yazarın süslü üslubunun bilgisizliğini örtmeye yönelik olduğu",
+      "Gösterişli anlatımın altında sosyete yaşamına yöneltilmiş acımasız bir yergi bulunduğu",
+      "Eserin yalnızca üslup alıştırmasından ibaret kaldığı",
+      "Eleştirmenlerin yazarı gereğinden fazla övdüğü"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yazar, eleştirmenlerin alay ettiği süslü biçimin ardında keskin bir toplumsal taşlama yattığını belirtir."
+  },
+  {
+    "id": "C2.2-DR-004",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "L'avocat : « Mon confrère confond sciemment conjecture et fait établi ; or aucune conjoncture politique ne dispense la défense de produire une preuve. »",
+    "prompt": "Avukat karşı tarafı neyle suçlamaktadır?",
+    "options": [
+      "Siyasi koşulları tamamen yok sayarak gereksiz kanıtlar sunmakla",
+      "Soruşturma dosyasındaki bütün tarihleri yanlış okumakla",
+      "Mahkemeye hiç konuşma hakkı tanımamakla",
+      "Varsayımları kesinleşmiş olgular gibi sunup kanıt gösterme yükümlülüğünden kaçmakla"
+    ],
+    "correctIndex": 3,
+    "explanation": "Avukat, « conjecture » (tahmin) ile kesin olgunun karıştırıldığını ve « conjoncture » (konjonktür) bahanesinin kanıt yerine geçmeyeceğini söyler."
+  },
+  {
+    "id": "C2.2-DR-005",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Quelle que soit l'érudition dont il se pare, ce commentateur reste enfermé dans sa tour d'ivoire, sourd aux bouleversements sociaux qu'il prétend théoriser. »",
+    "prompt": "Yazar yorumcuyu nasıl değerlendirmektedir?",
+    "options": [
+      "Kuramsal bilgisinin toplumsal değişimleri birebir yönlendirdiğini düşünüyor.",
+      "Toplumsal olaylara fazla karıştığı için bilimsel tarafsızlığını yitirdiğini belirtiyor.",
+      "Bilgili görünmesine rağmen gerçek yaşamdan kopuk kaldığını eleştiriyor.",
+      "Bilgi birikimi eksik olsa da halkın sorunlarına duyarlı olduğunu savunuyor."
+    ],
+    "correctIndex": 2,
+    "explanation": "« Tour d'ivoire » (fildişi kule) ve « sourd aux bouleversements » ifadeleri gerçeklikten kopukluğu vurgular."
+  },
+  {
+    "id": "C2.2-DR-006",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le journaliste : « Vous promettez cette réforme depuis dix ans ; ne craignez-vous pas qu'on la dise renvoyée aux calendes grecques ? »\nLa ministre : « Mieux vaut différer un texte mûr que de livrer une victoire à la Pyrrhus. »",
+    "prompt": "Bakanın yanıtındaki strateji nedir?",
+    "options": [
+      "Reformun tamamen iptal edildiğini açıkça kabul etmek",
+      "Gecikmeyi, aceleci ama yıkıcı sonuçlar doğuracak bir başarıdan kaçınma gerekçesiyle savunmak",
+      "Gazetecinin tarih bilgisinin yetersiz olduğunu ileri sürmek",
+      "Reformun çoktan yürürlüğe girdiğini iddia etmek"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bakan, sürüncemede kalma (« calendes grecques ») eleştirisini « victoire à la Pyrrhus » benzetmesiyle aceleciliğe karşı temkin olarak savuşturur."
+  },
+  {
+    "id": "C2.2-DR-007",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les témoins qu'on a fait comparaître n'ont fait que confirmer ce qui était déjà un secret de Polichinelle dans toute la province. »",
+    "prompt": "Cümleye göre tanıkların ifadeleri nasıl bir işlev görmüştür?",
+    "options": [
+      "Zaten herkesin bildiği bir gerçeği yalnızca resmen doğrulamıştır.",
+      "Bölgede hiç kimsenin duymadığı gizli bir skandalı ortaya çıkarmıştır.",
+      "Önceki ifadelerin tümünü geçersiz kılmıştır.",
+      "Duruşmanın gizli tutulmasını zorunlu hâle getirmiştir."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Un secret de Polichinelle » herkesin zaten bildiği sözde sırrı anlatır."
+  },
+  {
+    "id": "C2.2-DR-008",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le conseiller : « Tout éminent qu'il est dans sa discipline, votre candidat risque de paraître importun s'il relance ce litige dès l'allocution d'ouverture. »",
+    "prompt": "Danışmanın adaya yönelik uyarısı nedir?",
+    "options": [
+      "Alanındaki saygınlığının açılış konuşması için yetersiz olduğu",
+      "Açılış konuşmasını tamamen iptal edip yazılı bildiri dağıtması gerektiği",
+      "Üslubunun dinleyiciler tarafından anlaşılmayacağı",
+      "Saygın bir uzman olsa da tartışmayı açılışta gündeme getirmesinin yersiz ve rahatsız edici algılanabileceği"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Éminent » adayın saygınlığını, « importun » ise zamansız müdahalesinin doğuracağı rahatsızlığı vurgular."
+  },
+  {
+    "id": "C2.2-DR-009",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« En voulant pallier la crise financière par une hausse brutale des taxes, l'assemblée est tombée de Charybde en Scylla : le déficit s'est creusé tandis que la consommation s'effondrait. »",
+    "prompt": "Metne göre meclisin aldığı önlemin sonucu ne olmuştur?",
+    "options": [
+      "Vergi artışı sayesinde bütçe açığı tamamen kapanmıştır.",
+      "Bir sorunu çözmeye çalışırken daha ağır bir ikili krize yol açılmıştır.",
+      "Tüketim artmış ancak kamu gelirleri azalmıştır.",
+      "Alınan önlemler etkisini göstermeden iptal edilmiştir."
+    ],
+    "correctIndex": 1,
+    "explanation": "« Tomber de Charybde en Scylla » bir beladan kaçarken daha kötüsüne sürüklenmek anlamına gelir."
+  },
+  {
+    "id": "C2.2-DR-010",
+    "subLevel": "C2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le romancier : « On me reproche de cultiver mon jardin au lieu de descendre dans l'arène politique ; c'est oublier que Candide lui-même n'y parvint qu'après avoir épuisé les chimères du siècle. »",
+    "prompt": "Romancı bu göndermeyle kendisini nasıl savunmaktadır?",
+    "options": [
+      "Siyasal tartışmaların her zaman edebiyattan daha değerli olduğunu kabullenerek",
+      "Voltaire'in eserini hiçbir zaman gerçekçi bulmadığını belirterek",
+      "Kendi uğraşına çekilmesinin kaçış değil, çağın yanılsamalarını tanıdıktan sonra varılmış bilinçli bir olgunluk olduğunu savunarak",
+      "Okurlarını yalnızca güncel siyasetle ilgilenmeye çağırarak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Voltaire'in « Candide » eserinin sonundaki « cultiver son jardin » sözüne gönderme yapan yazar, çekilmesini bilinçli bir bilgelik olarak sunar."
+  }
+]

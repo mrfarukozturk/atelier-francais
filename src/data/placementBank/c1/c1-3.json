@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "C1.3-MC-001",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Face à la fermeté de la majorité parlementaire, le rapporteur a dû ___ afin de sauver l'essentiel de son amendement.",
+    "prompt": "« Taleplerini yumuşatmak / uzlaşmaya razı olmak » anlamındaki deyimi seçin.",
+    "options": [
+      "mettre de l'eau dans son vin",
+      "jeter de l'huile sur le feu",
+      "monter sur ses grands chevaux",
+      "brûler ses vaisseaux"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Mettre de l'eau dans son vin » sert veya iddialı tutumundan ödün verip ılımlılaşmak anlamına gelen klasik Fransızca deyimdir."
+  },
+  {
+    "id": "C1.3-MC-002",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Malgré vingt ans d'avertissements documentés, les climatologues ont souvent eu le sentiment de ___ devant l'inertie politique.",
+    "prompt": "« Kimseye sesini duyuramadan boşuna konuşmak » anlamındaki deyimi seçin.",
+    "options": [
+      "prendre le taureau par les cornes",
+      "prêcher dans le désert",
+      "tirer son épingle du jeu",
+      "donner carte blanche"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Prêcher dans le désert » haklı veya önemli bir uyarıyı kimsenin dinlemediği bir ortamda boşuna yinelemek demektir."
+  },
+  {
+    "id": "C1.3-MC-003",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Alors que l'échéance approche, s'attarder sur une nuance typographique revient à ___ au détriment du fond.",
+    "prompt": "« Önemsiz ayrıntılar üzerinde aşırı kılı kırk yarmak » anlamındaki deyimi seçin.",
+    "options": [
+      "mettre les pieds dans le plat",
+      "prendre la mouche",
+      "couper les cheveux en quatre",
+      "payer les pots cassés"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Couper les cheveux en quatre » gereksiz incelikler ve önemsiz ayrıntılar üzerinde aşırı oyalanmak anlamına gelir."
+  },
+  {
+    "id": "C1.3-MC-004",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "En refusant de trancher entre les revendications syndicales et celles du patronat, le médiateur cherche manifestement à ___.",
+    "prompt": "« İki zıt tarafı da kırmamaya / idare etmeye çalışmak » anlamındaki deyimi seçin.",
+    "options": [
+      "jeter un pavé dans la mare",
+      "enfoncer des portes ouvertes",
+      "jeter l'éponge",
+      "ménager la chèvre et le chou"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Ménager la chèvre et le chou » çıkarları çatışan iki tarafı birden memnun etmeye veya gücendirmemeye çalışmak demektir."
+  },
+  {
+    "id": "C1.3-MC-005",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Faute de décrets d'application, cette loi pourtant votée à l'unanimité risque fort de ___.",
+    "prompt": "« Yürürlüğe giremeyip yalnızca kâğıt üzerinde kalmak » anlamındaki edebi deyimi seçin.",
+    "options": [
+      "avoir le vent en poupe",
+      "tenir le haut du pavé",
+      "rester lettre morte",
+      "faire bonne figure"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Rester lettre morte » bir yasanın, uyarının ya da kararın fiilen uygulanmayıp etkisiz kalması demektir."
+  },
+  {
+    "id": "C1.3-MC-006",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Ce nouveau règlement ___ des usages établis depuis plus d'un siècle dans la profession.",
+    "prompt": "« Küçümseyerek görmezden gelmek / hiçe saymak » anlamındaki edebi kalıbı seçin.",
+    "options": [
+      "fait cas",
+      "fait fi",
+      "fait foi",
+      "fait suite"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Faire fi de quelque chose » bir geleneği, kuralı veya uyarıyı hiçe saymak anlamında yüksek üsluplu bir deyimdir."
+  },
+  {
+    "id": "C1.3-MC-007",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Interrogé sur les pertes cachées de la filiale, le dirigeant a multiplié les digressions techniques pour ___.",
+    "prompt": "« Lafı dolandırarak dikkati başka yöne çekip gerçeği bulandırmak » anlamındaki deyimi seçin.",
+    "options": [
+      "prendre des gants",
+      "vendre la mèche",
+      "revenir à ses moutons",
+      "noyer le poisson"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Noyer le poisson » karşısındakinin kafasını karmaşık ayrıntılarla karıştırarak asıl konuyu örtbas etmek demektir."
+  },
+  {
+    "id": "C1.3-MC-008",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Plutôt que d'assumer la responsabilité de ce retard, le ministère a préféré ___ en renvoyant l'affaire à une commission ultérieure.",
+    "prompt": "« Sorumluluktan kaçıp topu taca atmak / kararı ertelemek » anlamındaki deyimi seçin.",
+    "options": [
+      "mordre à l'hameçon",
+      "aller droit au but",
+      "prendre fait et cause",
+      "botter en touche"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Botter en touche » zor bir soru veya sorumluluk karşısında yanıt vermekten kaçınıp konuyu savuşturmak anlamına gelir."
+  },
+  {
+    "id": "C1.3-MC-009",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Affirmer qu'une croissance infinie est impossible dans un monde fini revient aujourd'hui à ___.",
+    "prompt": "« Herkesin zaten bildiği apaçık bir gerçeği yeni bir keşif gibi sunmak » anlamındaki deyimi seçin.",
+    "options": [
+      "chercher une aiguille dans une botte de foin",
+      "enfoncer des portes ouvertes",
+      "remuer le couteau dans la plaie",
+      "bâtir des châteaux en Espagne"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Enfoncer des portes ouvertes » tartışmasız ve herkesçe bilinen bir şeyi büyük bir savmış gibi dile getirmek demektir."
+  },
+  {
+    "id": "C1.3-MC-010",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "En publiant ce manifeste critique au cœur de la campagne, l'essayiste a délibérément ___.",
+    "prompt": "« Beklenmedik ve tartışma yaratan bir çıkışla ortalığı sarsmak » anlamındaki deyimi seçin.",
+    "options": [
+      "ménagé ses effets",
+      "tourné autour du pot",
+      "jeté un pavé dans la mare",
+      "suivi le mouvement"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Jeter un pavé dans la mare » sessizliği veya uzlaşıyı bozan sarsıcı bir gerçek ya da çıkış ortaya atmak anlamına gelir."
+  },
+  {
+    "id": "C1.3-MC-011",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Forte de sa position dominante sur le marché, cette firme entend bien ___ à ses concurrents lors des négociations.",
+    "prompt": "« Rakiplere kolay boyun eğmemek, yüksek şartlar dayatıp üstünlük kurmak » anlamındaki deyimi seçin.",
+    "options": [
+      "baisser pavillon",
+      "courber l'échine",
+      "tenir la dragée haute",
+      "lâcher prise"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Tenir la dragée haute à quelqu'un » karşı tarafa zorlu koşullar dayatmak ve kolay taviz vermemek anlamına gelir."
+  },
+  {
+    "id": "C1.3-MC-012",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Pour avoir dénoncé ces irrégularités, l'inspecteur s'est retrouvé à ___ avec sa propre hiérarchie.",
+    "prompt": "« Biriyle çatışma veya ciddi anlaşmazlık içine girmek » anlamındaki edebi deyimi seçin.",
+    "options": [
+      "avoir maille à partir",
+      "faire patte de velours",
+      "être sur la même longueur d'onde",
+      "trouver chaussure à son pied"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Avoir maille à partir avec quelqu'un » biriyle tartışma, sürtüşme veya hukuki/idari anlaşmazlık yaşamak demektir."
+  },
+  {
+    "id": "C1.3-MC-013",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "À l'issue de la représentation, le critique théâtral écrit : « Cette mise en scène ne brille guère par sa subtilité. »",
+    "prompt": "Yazarın kullandığı « litote » (eksiltili/yumuşatılmış anlatım) aslında ne ifade etmektedir?",
+    "options": [
+      "Sahnelemenin incelikli ve zekice olduğunu",
+      "Sahnelemenin oldukça kaba, yüzeysel ve incelikten yoksun olduğunu",
+      "Sahnelemenin ışık tasarımının çok parlak olduğunu",
+      "Oyunun süresinin gereğinden kısa tutulduğunu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fransızca litote sanatında olumsuz bir küçültme (« ne brille guère par... »), aslında güçlü bir olumsuz yargıyı (« incelikten tamamen yoksun ») zarif ama keskin biçimde iletir."
+  },
+  {
+    "id": "C1.3-MC-014",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Aşağıdaki cümlelerden hangisi Fransızcada klasik bir « litote » (az söyleyerek çok şey anlatma) örneğidir?",
+    "options": [
+      "Ce roman est un chef-d'œuvre absolument inoubliable !",
+      "Cette erreur a provoqué un désastre sans précédent.",
+      "Le train est arrivé exactement à l'heure prévue.",
+      "Il n'est pas dénué d'un certain talent, quoi qu'en disent ses détracteurs."
+    ],
+    "correctIndex": 3,
+    "explanation": "« Il n'est pas dénué de talent » (yetenekten yoksun değil) yapısı olumsuzlamayla aslında belirgin bir yeteneği ima eden tipik bir litote'tur."
+  },
+  {
+    "id": "C1.3-MC-015",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Un éditorialiste commente une réforme fiscale complexe : « Quel prodige de clarté administrative : il ne faut désormais que douze formulaires pour demander une exonération ! »",
+    "prompt": "Bu cümlede baskın olan retorik tutum hangisidir?",
+    "options": [
+      "Samimi hayranlık",
+      "Yönetsel bürokrasiyi öven nesnel betimleme",
+      "Antifraz yoluyla kurulan keskin ironi",
+      "Tarihsel tarafsızlık"
+    ],
+    "correctIndex": 2,
+    "explanation": "On iki form gerektiren karmaşıklığı « quel prodige de clarté » (ne büyük bir açıklık mucizesi) diye nitelemek tam bir ironik antifrazdır."
+  },
+  {
+    "id": "C1.3-MC-016",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le rapport d'audit conclut : « Les résultats de cette filiale laissent, pour le moins, songeur. »",
+    "prompt": "« Laisser pour le moins songeur » örtülü ifadesi gerçekte neyi anlatmaktadır?",
+    "options": [
+      "Sonuçların kaygı verici veya ciddi biçimde sorgulanabilir olduğunu",
+      "Şubenin beklentilerin üzerinde kâr ettiğini",
+      "Denetçilerin verileri incelemeyi unuttuğunu",
+      "Sonuçların gelecek yıl çok daha iyi olacağını"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Laisser pour le moins songeur » profesyonel ve edebi Fransızcada derin kuşku veya memnuniyetsizlik belirten zarif bir understatement kalıbıdır."
+  },
+  {
+    "id": "C1.3-MC-017",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "A-t-on enfin résolu les disparités régionales ? ___ : l'écart s'est encore creusé cette année.",
+    "prompt": "« Kesinlikle hayır / Hiç de öyle değil » anlamındaki edebi pekiştirme kalıbını seçin.",
+    "options": [
+      "À peu de chose près",
+      "Quoi qu'il en soit",
+      "À vrai dire",
+      "Loin s'en faut"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Loin s'en faut » (veya « tant s'en faut ») önceki önermenin tam tersinin geçerli olduğunu vurgulayan C1-C2 kalıbıdır."
+  },
+  {
+    "id": "C1.3-MC-018",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "« Ce bilan n'est guère flatteur pour l'équipe sortante », note le chroniqueur.",
+    "prompt": "Bu cümlenin gerçek anlam tonu nedir?",
+    "options": [
+      "Görevden ayrılan ekibin bilançosunu son derece başarılı bulmaktadır.",
+      "Bilançonun ekip için aslında oldukça olumsuz ve eleştirel olduğunu ölçülü bir dille ifade etmektedir.",
+      "Gelecek ekibin de aynı sonuçları alacağını söylemektedir.",
+      "Bilançonun yayımlanmasına karşı çıkmaktadır."
+    ],
+    "correctIndex": 1,
+    "explanation": "« N'être guère flatteur » (pek de övünülecek gibi olmamak) sert bir başarısızlık yargısını yumuşatarak aktaran litote örneğidir."
+  },
+  {
+    "id": "C1.3-MC-019",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "La commission a ___ multiplier les auditions, aucun témoin clé n'a accepté de comparaître.",
+    "prompt": "« Ne kadar çabalasa da sonuç değişmedi » anlamında ödünleme (concession) yapısını tamamlayın.",
+    "options": [
+      "beau",
+      "beau de",
+      "eu beau à",
+      "eu beau"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Avoir beau + mastar » (burada passé composé: « a eu beau multiplier ») « ...ne kadar yaparsa yapsın nafile » anlamı taşır ve araya edat almaz."
+  },
+  {
+    "id": "C1.3-MC-020",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "___ ces preuves se révéleraient recevables, elles ne suffiraient pas à annuler le scrutin.",
+    "prompt": "Varsayımsal zıtlık bildiren ve conditionnel gerektiren bağlacı seçin.",
+    "options": [
+      "Quoique",
+      "Pourvu que",
+      "Quand bien même",
+      "Attendu que"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Quand bien même + conditionnel » (= öyle olsa bile) güçlü bir varsayımsal ödünleme kurar."
+  },
+  {
+    "id": "C1.3-MC-021",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Il refuse toute concession, ___ symbolique, sur la souveraineté budgétaire.",
+    "prompt": "« Sembolik bile olsa / küçük bir düzeyde dahi olsa » anlamında subjonctif imparfait kalıbını seçin.",
+    "options": [
+      "fût-elle",
+      "soit-elle",
+      "était-elle",
+      "serait-elle"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Fût-il / fût-elle / fût-ce » kalıplaşmış edebi yapılardır ve « ...bile olsa » anlamıyla C1-C2 yazınında yaygın kullanılır."
+  },
+  {
+    "id": "C1.3-MC-022",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Cette découverte archéologique vient ___ la thèse longtemps admise d'un isolement complet de la cité.",
+    "prompt": "« Köklü bir görüşü sarsmak / temelinden çürütmek » anlamındaki edebi deyimi seçin.",
+    "options": [
+      "battre en brèche",
+      "prendre au mot",
+      "passer l'éponge sur",
+      "remettre à plus tard"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Battre en brèche une théorie / un dogme » yerleşik bir inancı veya tezi güçlü kanıtlarla sarsıp yıkmak anlamına gelir."
+  },
+  {
+    "id": "C1.3-MC-023",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "context": "Dans son discours inaugural, l'orateur a soigneusement ___ les échecs industriels de la décennie précédente.",
+    "prompt": "« Bilinçli olarak hiç sözünü etmeden geçmek / suskunlukla örtmek » anlamındaki ifadeyi seçin.",
+    "options": [
+      "mis en exergue",
+      "passé sous silence",
+      "porté aux nues",
+      "tiré au clair"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Passer sous silence » rahatsız edici bir gerçeği veya olayı kasten anmadan geçmek demektir."
+  },
+  {
+    "id": "C1.3-MC-024",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "« Les promesses de réforme n'ont été suivies d'aucun effet tangible ; ___ le projet est mort-né. »",
+    "prompt": "« Başka bir deyişle / Kısacası bu ... demektir » anlamında keskin çıkarım bağlacını seçin.",
+    "options": [
+      "autant dire que",
+      "à moins que",
+      "pour peu que",
+      "faute de quoi"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Autant dire que... » söylenenlerin kaçınılmaz olarak şu anlama geldiğini vurgulayan özlü C1 çıkarım kalıbıdır."
+  },
+  {
+    "id": "C1.3-MC-025",
+    "subLevel": "C1.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "« Vous me laissez entendre ___ que la fusion pourrait être remise en cause ? »",
+    "prompt": "« Üstü kapalı biçimde / satır arasında » anlamındaki zarf öbeğini seçin.",
+    "options": [
+      "à brûle-pourpoint",
+      "à haute voix",
+      "à demi-mot",
+      "à bras raccourcis"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Entendre / laisser entendre à demi-mot » açıkça söylemeden, ima yoluyla anlatmak veya anlamak demektir."
+  },
+  {
+    "id": "C1.3-FB-001",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Après d'âpres débats, les syndicats ont accepté de mettre de l'eau dans leur ___ (şarap / taleplerini yumuşatmak) pour signer l'accord. »",
+    "acceptedAnswers": ["vin"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Mettre de l'eau dans son vin » sert tutumdan ödün verip uzlaşıya yaklaşmak anlamına gelir."
+  },
+  {
+    "id": "C1.3-FB-002",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Mes avertissements répétés sont restés vains : j'ai eu l'impression de prêcher dans le ___ (çöl / boşuna konuşmak). »",
+    "acceptedAnswers": ["désert"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Prêcher dans le désert » kimsenin kulak asmadığı bir ortamda boşuna öğüt veya uyarı vermek demektir."
+  },
+  {
+    "id": "C1.3-FB-003",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Inutile de couper les cheveux en ___ (dört / gereksiz yere kılı kırk yarmak) sur cette formule, le sens est parfaitement clair. »",
+    "acceptedAnswers": ["quatre"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Couper les cheveux en quatre » önemsiz ayrıntılar üzerinde gereğinden fazla oyalanmayı anlatır."
+  },
+  {
+    "id": "C1.3-FB-004",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « En évitant de nommer les responsables, ce rapport cherche manifestement à ménager la chèvre et le ___ (lahana / iki tarafı da idare etmek). »",
+    "acceptedAnswers": ["chou"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Ménager la chèvre et le chou » karşıt iki tarafı birden gücendirmemeye çalışma çabasıdır."
+  },
+  {
+    "id": "C1.3-FB-005",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Faute de volonté politique, cette directive européenne est malheureusement restée lettre ___ (ölü — dişil sıfat uyumuyla). »",
+    "acceptedAnswers": ["morte"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Lettre » dişil olduğu için deyimde sıfat mutlaka « morte » olarak uyumlanır: « rester lettre morte »."
+  },
+  {
+    "id": "C1.3-FB-006",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Edebi deyimi tek sözcükle tamamlayın: « Ce promoteur fait ___ (hiçe saymak: faire ___ de) des règles d'urbanisme pourtant strictes. »",
+    "acceptedAnswers": ["fi"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Faire fi de » bir ilkeyi, kuralı ya da uyarıyı küçümseyerek görmezden gelmek anlamındaki deyimdir."
+  },
+  {
+    "id": "C1.3-FB-007",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Lors de l'émission, l'invité a noyé le ___ (balık / konuyu bulandırmak) pour ne pas dévoiler ses sources de financement. »",
+    "acceptedAnswers": ["poisson"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Noyer le poisson » dikkat dağıtarak asıl sorudan kaçınmak anlamına gelir."
+  },
+  {
+    "id": "C1.3-FB-008",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Face à cette question gênante, le porte-parole a habilement botté en ___ (taç çizgisi / sorumluluğu savuşturmak). »",
+    "acceptedAnswers": ["touche"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Botter en touche » yanıtlaması zor bir konuyu başka bir zamana veya birime havale ederek savuşturmaktır."
+  },
+  {
+    "id": "C1.3-FB-009",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « En critiquant ouvertement la stratégie du groupe, elle a jeté un ___ (kaldırım taşı / ortalığı sarsan çıkış) dans la mare. »",
+    "acceptedAnswers": ["pavé"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Jeter un pavé dans la mare » yerleşik düzeni veya sessiz uzlaşıyı sarsan bir çıkış yapmaktır."
+  },
+  {
+    "id": "C1.3-FB-010",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Pour lui annoncer ce refus délicat, il va falloir prendre des ___ (eldiven / aşırı özen göstermek). »",
+    "acceptedAnswers": ["gants"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Prendre des gants (avec quelqu'un) » kırıcı olmamak için son derece ince ve ihtiyatlı bir dil kullanmaktır."
+  },
+  {
+    "id": "C1.3-FB-011",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Edebi deyimi tek sözcükle tamamlayın: « Ces mesures d'austérité battent en ___ (gedik / yerleşik görüşü sarsmak) les promesses formulées durant la campagne. »",
+    "acceptedAnswers": ["brèche"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Battre en brèche » bir ilkeyi, vaadi veya teoriyi doğrudan sarsıp geçersizleştirmek anlamına gelir."
+  },
+  {
+    "id": "C1.3-FB-012",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Le communiqué officiel passe sous ___ (sessizlik / hiç değinmeden geçmek) les incidents survenus à la frontière. »",
+    "acceptedAnswers": ["silence"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Passer sous silence » bir olayı kasıtlı biçimde metne veya konuşmaya hiç dâhil etmemektir."
+  },
+  {
+    "id": "C1.3-FB-013",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « En tant que membre fondatrice, elle a naturellement voix au ___ (meclis / söz sahibi olmak) lors des décisions stratégiques. »",
+    "acceptedAnswers": ["chapitre"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Avoir voix au chapitre » bir konuda söz hakkına ve karar etkisine sahip olmak demektir."
+  },
+  {
+    "id": "C1.3-FB-014",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Mis au ___ (duvar dibi: au ___ du mur) par ses créanciers, l'industriel a dû céder une partie de ses actifs. »",
+    "acceptedAnswers": ["pied"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Être / mettre au pied du mur » kişiyi kaçacak yeri kalmayacak biçimde karar vermeye zorlamaktır."
+  },
+  {
+    "id": "C1.3-FB-015",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « Ce dirigeant a su tirer son ___ (iğne / zor durumdan kârlı sıyrılmak) du jeu malgré l'effondrement du secteur. »",
+    "acceptedAnswers": ["épingle"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Tirer son épingle du jeu » karmaşık veya tehlikeli bir durumdan zarar görmeden hatta kazançla çıkmaktır."
+  },
+  {
+    "id": "C1.3-FB-016",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Litote kalıbını tek sözcükle tamamlayın: « Son argumentation n'est pas ___ (yoksun — dişil tekil sıfat) d'intérêt, bien qu'elle reste perfectible. »",
+    "acceptedAnswers": ["dénuée"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Son argumentation » dişil olduğu için « n'est pas dénuée d'intérêt » (ilgi çekici yönleri yok değil) biçiminde uyumlanır."
+  },
+  {
+    "id": "C1.3-FB-017",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Kalıbı tek sözcükle tamamlayın: « Avez-vous convaincu le jury ? Loin s'en ___ (falloir — şimdiki zaman, 3. tekil şahıs)! Ils ont rejeté le dossier. »",
+    "acceptedAnswers": ["faut"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Loin s'en faut » (= hiç de öyle değil, tam tersi) kalıplaşmış bir C1-C2 deyimidir."
+  },
+  {
+    "id": "C1.3-FB-018",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ödünleme kalıbını tek sözcükle tamamlayın: « Les économistes ont ___ (avoir ___ + mastar: ne kadar ... yaparlarsa yapsınlar) multiplier les mises en garde, la bulle spéculative a fini par éclater. »",
+    "acceptedAnswers": ["beau"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Avoir beau + mastar » çabaya rağmen sonucun değişmediğini bildiren ödünleme yapısıdır."
+  },
+  {
+    "id": "C1.3-FB-019",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Edebi kalıbı yazın: « Il ne tolérera aucune dérogation, ___ (kısa süreli bile olsa — 'être' fiiliyle subjonctif imparfait + 'ce' devrik kalıbı) pour quelques heures. »",
+    "acceptedAnswers": ["fût-ce"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Fût-ce » (= bir anlığına bile olsa) edebi Fransızcada subjonctif imparfait kipinden kalıplaşmıştır."
+  },
+  {
+    "id": "C1.3-FB-020",
+    "subLevel": "C1.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Deyimi tek sözcükle tamamlayın: « À trop vouloir contredire un interlocuteur irritable, vous risquez de le voir prendre la ___ (sinek / sudan sebeple alınıp öfkelenmek). »",
+    "acceptedAnswers": ["mouche"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Prendre la mouche » küçük bir söze veya eleştiriye aniden alınıp öfkelenmek demektir."
+  },
+  {
+    "id": "C1.3-WO-001",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Uzlaşmaya varmak için taleplerinden ödün vermek zorunda kaldı» cümlesini kurun.",
+    "tokens": ["de l'eau", "Il a dû", "mettre", "dans son vin", "pour", "trouver un compromis", "."],
+    "correctOrder": ["Il a dû", "mettre", "de l'eau", "dans son vin", "pour", "trouver un compromis", "."],
+    "explanation": "« Mettre de l'eau dans son vin » uzlaşı için tutumu yumuşatmayı ifade eder."
+  },
+  {
+    "id": "C1.3-WO-002",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Yıllarca çölde vaaz veriyor gibiydim, kimse dinlemiyordu» cümlesini kurun.",
+    "tokens": ["dans le désert", "J'ai eu", "l'impression", "de prêcher", "pendant", "des années", "."],
+    "correctOrder": ["J'ai eu", "l'impression", "de prêcher", "dans le désert", "pendant", "des années", "."],
+    "explanation": "« Prêcher dans le désert » karşılık bulamayan, dinlenmeyen uyarıları anlatır."
+  },
+  {
+    "id": "C1.3-WO-003",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Önemsiz ayrıntılar üzerinde kılı kırk yarmayı bırakalım» cümlesini kurun.",
+    "tokens": ["en quatre", "Cessons", "de couper", "les cheveux", "sur", "des détails insignifiants", "."],
+    "correctOrder": ["Cessons", "de couper", "les cheveux", "en quatre", "sur", "des détails insignifiants", "."],
+    "explanation": "« Couper les cheveux en quatre » aşırı ve verimsiz ayrıntıcılığı eleştirir."
+  },
+  {
+    "id": "C1.3-WO-004",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu metin iki tarafı da idare etmeye çalışıyor ama kimseyi ikna etmiyor» cümlesini kurun.",
+    "tokens": ["et le chou", "Ce texte", "ménage", "la chèvre", "sans convaincre", "personne", "."],
+    "correctOrder": ["Ce texte", "ménage", "la chèvre", "et le chou", "sans convaincre", "personne", "."],
+    "explanation": "« Ménager la chèvre et le chou » orta yolu bulmaya çalışırken netlikten uzaklaşmayı anlatır."
+  },
+  {
+    "id": "C1.3-WO-005",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Yeterli mali kaynak olmadığından bu yasa kâğıt üzerinde kaldı» cümlesini kurun.",
+    "tokens": ["est demeurée", "Faute de", "moyens financiers,", "cette loi", "lettre morte", "."],
+    "correctOrder": ["Faute de", "moyens financiers,", "cette loi", "est demeurée", "lettre morte", "."],
+    "explanation": "« Rester lettre morte » uygulanmadan etkisiz kalmayı ifade eden kalıptır."
+  },
+  {
+    "id": "C1.3-WO-006",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Yönetim, uzmanların tüm uyarılarını hiçe saydı» cümlesini kurun.",
+    "tokens": ["des experts", "La direction", "a fait fi", "de toutes", "les mises", "en garde", "."],
+    "correctOrder": ["La direction", "a fait fi", "de toutes", "les mises", "en garde", "des experts", "."],
+    "explanation": "« Faire fi de + nesne » açık uyarılara rağmen onları hiç önemsememek demektir."
+  },
+  {
+    "id": "C1.3-WO-007",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu değerlendirme yazar için pek de övünülecek gibi değil» (litote) cümlesini kurun.",
+    "tokens": ["guère flatteur", "Ce bilan", "n'est", "pour", "l'équipe", "dirigeante", "."],
+    "correctOrder": ["Ce bilan", "n'est", "guère flatteur", "pour", "l'équipe", "dirigeante", "."],
+    "explanation": "« N'être guère flatteur » ağır bir eleştiriyi yumuşatılmış olumsuzlamayla ileten bir litote'tur."
+  },
+  {
+    "id": "C1.3-WO-008",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Söyledikleri kesinlikle sıradan değil; aksine oldukça keskin» cümlesini kurun.",
+    "tokens": ["dénué", "Son propos", "n'est pas", "d'une certaine", "pertinence", "analytique", "."],
+    "correctOrder": ["Son propos", "n'est pas", "dénué", "d'une certaine", "pertinence", "analytique", "."],
+    "explanation": "« Ne pas être dénué de... » Fransızca akademik yazında sık kullanılan zarif bir litote biçimidir."
+  },
+  {
+    "id": "C1.3-WO-009",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bakan ne kadar ısrar etse de karar değişmedi» cümlesini kurun.",
+    "tokens": ["insister,", "Le ministre", "a eu beau", "la décision", "est demeurée", "inchangée", "."],
+    "correctOrder": ["Le ministre", "a eu beau", "insister,", "la décision", "est demeurée", "inchangée", "."],
+    "explanation": "« Avoir beau + mastar » ardından zıt sonuç bildiren bağımsız bir cümleyle tamamlanır."
+  },
+  {
+    "id": "C1.3-WO-010",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu reform onaylansa bile tüm açıkları kapatmaya yetmez» cümlesini kurun.",
+    "tokens": ["adoptée,", "Quand bien même", "cette réforme", "serait", "elle ne suffirait", "pas", "."],
+    "correctOrder": ["Quand bien même", "cette réforme", "serait", "adoptée,", "elle ne suffirait", "pas", "."],
+    "explanation": "« Quand bien même » iki cümlecikte de conditionnel kipiyle kurulur."
+  },
+  {
+    "id": "C1.3-WO-011",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Sözcü asıl sorudan kaçmak için lafı dolandırdı» cümlesini kurun.",
+    "tokens": ["le poisson", "L'orateur", "a habilement", "noyé", "pour éluder", "la critique", "."],
+    "correctOrder": ["L'orateur", "a habilement", "noyé", "le poisson", "pour éluder", "la critique", "."],
+    "explanation": "« Noyer le poisson » eleştiriden sıyrılmak için konuyu karmaşıklaştırmaktır."
+  },
+  {
+    "id": "C1.3-WO-012",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu bulgular yerleşik dogmayı temelinden sarsıyor» cümlesini kurun.",
+    "tokens": ["en brèche", "Ces travaux", "battent", "un dogme", "longtemps", "admis", "."],
+    "correctOrder": ["Ces travaux", "battent", "en brèche", "un dogme", "longtemps", "admis", "."],
+    "explanation": "« Battre en brèche » yaygın bir kanıyı bilimsel veya mantıksal kanıtlarla sarsmak demektir."
+  },
+  {
+    "id": "C1.3-WO-013",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Yazar, dönemin toplumsal gerilimlerini kasten hiç anmıyor» cümlesini kurun.",
+    "tokens": ["sous silence", "L'essai", "passe", "les tensions", "sociales", "de l'époque", "."],
+    "correctOrder": ["L'essai", "passe", "sous silence", "les tensions", "sociales", "de l'époque", "."],
+    "explanation": "« Passer sous silence » bir konudan hiç söz etmeden geçmek anlamındadır."
+  },
+  {
+    "id": "C1.3-WO-014",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Sorunu hafifletmek bir yana, bu karar krizi daha da derinleştirdi» cümlesini kurun.",
+    "tokens": ["d'apaiser", "Loin", "les tensions,", "ce décret", "les a", "exacerbées", "."],
+    "correctOrder": ["Loin", "d'apaiser", "les tensions,", "ce décret", "les a", "exacerbées", "."],
+    "explanation": "« Loin de + mastar » beklenen etkinin tam tersinin gerçekleştiğini vurgulayan güçlü bir karşıtlık yapısıdır."
+  },
+  {
+    "id": "C1.3-WO-015",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Başka bir deyişle, bu vaatler hiçbir zaman tutulmayacak» cümlesini kurun.",
+    "tokens": ["ces promesses", "Autant dire", "que", "ne seront", "jamais", "tenues", "."],
+    "correctOrder": ["Autant dire", "que", "ces promesses", "ne seront", "jamais", "tenues", "."],
+    "explanation": "« Autant dire que » örtük gerçeği keskin biçimde özetleyen edebi/gazetecilik kalıbıdır."
+  },
+  {
+    "id": "C1.3-WO-016",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Gerçeklerden kaçmak yerine sorunu cesaretle ele almak gerekir» cümlesini kurun.",
+    "tokens": ["le taureau", "Il faut", "prendre", "par les cornes", "sans", "tergiverser", "."],
+    "correctOrder": ["Il faut", "prendre", "le taureau", "par les cornes", "sans", "tergiverser", "."],
+    "explanation": "« Prendre le taureau par les cornes » ve « tergiverser » (= oyalanmak, kıvırmak) C1 sözvarlığının güçlü parçalarıdır."
+  },
+  {
+    "id": "C1.3-WO-017",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Pek çok gözlemci çekincelerini üstü kapalı biçimde dile getiriyor» cümlesini kurun.",
+    "tokens": ["leurs réserves", "Bien des", "observateurs", "expriment", "à demi-mot", "."],
+    "correctOrder": ["Bien des", "observateurs", "expriment", "leurs réserves", "à demi-mot", "."],
+    "explanation": "« À demi-mot » açıkça söylemeden, ima ederek anlamını taşır."
+  },
+  {
+    "id": "C1.3-WO-018",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu krize rağmen kurum bu sınavdan başarıyla sıyrılmayı bildi» cümlesini kurun.",
+    "tokens": ["du jeu", "L'institution", "a su", "tirer", "son épingle", "avec brio", "."],
+    "correctOrder": ["L'institution", "a su", "tirer", "son épingle", "du jeu", "avec brio", "."],
+    "explanation": "« Tirer son épingle du jeu » zorlu koşullardan zarar görmeden, ustalıkla sıyrılmaktır."
+  },
+  {
+    "id": "C1.3-WO-019",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bütçe kesintisi kısmi bile olsa araştırmaları sekteye uğratacaktır» cümlesini kurun.",
+    "tokens": ["partielle,", "Toute coupe", "budgétaire,", "fût-elle", "freinera", "la recherche", "."],
+    "correctOrder": ["Toute coupe", "budgétaire,", "fût-elle", "partielle,", "freinera", "la recherche", "."],
+    "explanation": "« Fût-elle partielle » ara sözü « kısmi bile olsa » anlamıyla C1-C2 üslubunu pekiştirir."
+  },
+  {
+    "id": "C1.3-WO-020",
+    "subLevel": "C1.3",
+    "type": "word_order",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Dereyi görmeden paçayı sıvamamak gerekir» atasözünü kurun.",
+    "tokens": ["la peau", "Il ne faut pas", "vendre", "de l'ours", "avant de", "l'avoir tué", "."],
+    "correctOrder": ["Il ne faut pas", "vendre", "la peau", "de l'ours", "avant de", "l'avoir tué", "."],
+    "explanation": "« Vendre la peau de l'ours avant de l'avoir tué » henüz kesinleşmemiş bir başarıyı şimdiden kutlamayı uyaran klasik Fransızca deyimdir."
+  },
+  {
+    "id": "C1.3-MT-001",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Fransızca deyimleri anlam karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "mettre de l'eau dans son vin", "right": "modérer ses exigences" },
+      { "left": "prêcher dans le désert", "right": "parler devant des gens indifférents" },
+      { "left": "couper les cheveux en quatre", "right": "ergoter sur des subtilités" },
+      { "left": "ménager la chèvre et le chou", "right": "contenter deux camps opposés" }
+    ],
+    "explanation": "Bu dört deyim müzakere, ikna ve eleştiri bağlamlarında C1-C2 söyleminin temel taşlarıdır."
+  },
+  {
+    "id": "C1.3-MT-002",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Gazetecilik ve siyaset deyimlerini açıklamalarıyla eşleştirin.",
+    "pairs": [
+      { "left": "botter en touche", "right": "esquiver une responsabilité" },
+      { "left": "noyer le poisson", "right": "brouiller les pistes par des détails" },
+      { "left": "jeter un pavé dans la mare", "right": "provoquer un débat dérangeant" },
+      { "left": "rester lettre morte", "right": "ne jamais être appliqué concrètement" }
+    ],
+    "explanation": "Siyasi yorumlarda ve köşe yazılarında bu deyimler kurumların kaçınma veya sarsma hamlelerini özetler."
+  },
+  {
+    "id": "C1.3-MT-003",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Litote (eksiltili anlatım) örneklerini gerçekte taşıdıkları anlamla eşleştirin.",
+    "pairs": [
+      { "left": "Ce bilan n'est guère flatteur.", "right": "Sonuçlar oldukça kötü." },
+      { "left": "Elle n'est pas dénuée de perspicacité.", "right": "Son derece öngörülü ve zeki." },
+      { "left": "Ce projet laisse pour le moins songeur.", "right": "Proje ciddi kaygı uyandırıyor." },
+      { "left": "Ce n'est pas la mer à boire.", "right": "Yapılması son derece kolay." }
+    ],
+    "explanation": "Litote görünüşte hafifletici veya olumsuz bir ifade kullanarak gerçekte çok daha güçlü bir yargıyı iletir."
+  },
+  {
+    "id": "C1.3-MT-004",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Edebi ve tartışma deyimlerini Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "faire fi de", "right": "hiçe saymak, küçümseyip geçmek" },
+      { "left": "battre en brèche", "right": "yerleşik bir görüşü sarsıp yıkmak" },
+      { "left": "passer sous silence", "right": "hiç sözünü etmeden geçmek" },
+      { "left": "avoir maille à partir avec", "right": "biriyle anlaşmazlık/sürtüşme yaşamak" }
+    ],
+    "explanation": "Akademik eleştiri ve tarih metinlerinde bu kalıplar yazarın konuyla kurduğu gerilimi yansıtır."
+  },
+  {
+    "id": "C1.3-MT-005",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Çatışma ve uzlaşı deyimlerini uygun durumlarla eşleştirin.",
+    "pairs": [
+      { "left": "monter sur ses grands chevaux", "right": "küçük bir eleştiriye öfke ve kibirle tepki vermek" },
+      { "left": "jeter de l'huile sur le feu", "right": "zaten gergin olan bir tartışmayı daha da alevlendirmek" },
+      { "left": "prendre des gants", "right": "kırıcı olmamak için aşırı özenli konuşmak" },
+      { "left": "jeter l'éponge", "right": "mücadeleden vazgeçip yenilgiyi kabullenmek" }
+    ],
+    "explanation": "İnsan ilişkilerini ve gerilim düzeyini betimleyen bu deyimler söylem tonunu doğrudan belirler."
+  },
+  {
+    "id": "C1.3-MT-006",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Söylem ve retorik araçlarını Fransızca örnekleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Ironie (antiphrase)", "right": "« Quelle gestion exemplaire ! » (kriz ortasında)" },
+      { "left": "Litote", "right": "« Il ne brille pas par sa modestie. »" },
+      { "left": "Euphémisme", "right": "« Un plan de sauvegarde de l'emploi » (işten çıkarma)" },
+      { "left": "Hyperbole", "right": "« Des délais proprement éternels ! »" }
+    ],
+    "explanation": "C1-C2 okuyucusu yazarın kelimesi kelimesine anlam ile retorik niyet arasındaki farkını ayırt edebilmelidir."
+  },
+  {
+    "id": "C1.3-MT-007",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İleri düzey ödünleme ve pekiştirme yapılarını işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Avoir beau + mastar", "right": "Çabaya karşın sonucun değişmediğini belirtme" },
+      { "left": "Quand bien même + cond.", "right": "En uç varsayımda bile yargının sürdüğünü gösterme" },
+      { "left": "Loin s'en faut", "right": "Önceki iddiayı kesin biçimde yadsıma" },
+      { "left": "Fût-ce", "right": "En küçük/kısa durumu bile kapsama alma" }
+    ],
+    "explanation": "Bu yapılar argümantatif metinlerde karşı tezleri çürütmek ve sınır durumları kapsamak için kullanılır."
+  },
+  {
+    "id": "C1.3-MT-008",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Strateji ve kriz deyimlerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "tirer son épingle du jeu", "right": "karmaşadan zararsız ve kazançlı sıyrılmak" },
+      { "left": "payer les pots cassés", "right": "başkasının hatasının faturasını ödemek" },
+      { "left": "être au pied du mur", "right": "kaçacak yeri kalmayıp karar vermek zorunda kalmak" },
+      { "left": "tenir la dragée haute", "right": "pazarlıkta şartları dayatıp kolay taviz vermemek" }
+    ],
+    "explanation": "İş ve politika basınında bu deyimler güç dengelerini canlı biçimde özetler."
+  },
+  {
+    "id": "C1.3-MT-009",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Örtük yazar tutumu belirteçlerini işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "À en croire le rapport officiel...", "right": "Kaynağa mesafe koyma / şüphe bildirme" },
+      { "left": "Soi-disant innovante...", "right": "İddiayı küçümseyici / alaycı kuşku" },
+      { "left": "Force est de l'admettre...", "right": "İstemeyerek de olsa gerçeği kabullenme" },
+      { "left": "Autant dire que...", "right": "Satır arasındaki sert sonucu netleştirme" }
+    ],
+    "explanation": "« À en croire » ve « soi-disant » gibi belirteçler yazarın aktardığı söze katılmadığını gösterir."
+  },
+  {
+    "id": "C1.3-MT-010",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İletişim ve tartışma kalıplarını açıklamalarıyla eşleştirin.",
+    "pairs": [
+      { "left": "enfoncer des portes ouvertes", "right": "zaten herkesçe bilineni yeniymiş gibi söylemek" },
+      { "left": "chercher midi à quatorze heures", "right": "basit bir durumu gereksizce karmaşıklaştırmak" },
+      { "left": "mettre les pieds dans le plat", "right": "sakınılan bir gerçeği patavatsızca ortaya dökmek" },
+      { "left": "tourner autour du pot", "right": "asıl konuya girmeyip lafı uzatmak" }
+    ],
+    "explanation": "Bu deyimler konuşmacıların tartışma tarzını eleştirmek için sıkça kullanılır."
+  },
+  {
+    "id": "C1.3-MT-011",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Edebi zarf ve bağlaç öbeklerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "à demi-mot", "right": "üstü kapalı, ima yoluyla" },
+      { "left": "à brûle-pourpoint", "right": "beklenmedik anda, pat diye" },
+      { "left": "de guerre lasse", "right": "uzun dirençten yorulup çaresiz kalarak" },
+      { "left": "à bon escient", "right": "yerinde, bilinçli ve ölçülü biçimde" }
+    ],
+    "explanation": "« De guerre lasse » ve « à bon escient » edebi anlatımda psikolojik derinlik katan C1-C2 kalıplarıdır."
+  },
+  {
+    "id": "C1.3-MT-012",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "reading",
+    "weight": 1,
+    "prompt": "Karmaşık metin cümlelerini gerçek çıkarımlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "On ne saurait dire qu'il ait convaincu.", "right": "Kimseyi ikna edemedi." },
+      { "left": "Il s'en faut de beaucoup que le compte y soit.", "right": "Hedefin çok gerisinde kalındı." },
+      { "left": "Il n'est pas exclu qu'il se ravise.", "right": "Fikrini değiştirmesi pekâlâ olası." },
+      { "left": "Ce n'est pas là le moindre paradoxe.", "right": "Bu durum oldukça büyük bir çelişki." }
+    ],
+    "explanation": "Olumsuzlayıcı resmi kalıplar düz bir çeviriden daha güçlü bir anlam vurgusu taşır."
+  },
+  {
+    "id": "C1.3-MT-013",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Güç ve etki bildiren deyimleri eşleştirin.",
+    "pairs": [
+      { "left": "avoir voix au chapitre", "right": "karar mekanizmasında etkili söz hakkı bulunmak" },
+      { "left": "avoir le vent en poupe", "right": "koşulların rüzgârını arkasına alıp hızla yükselmek" },
+      { "left": "donner carte blanche", "right": "birine tam ve koşulsuz hareket serbestisi tanımak" },
+      { "left": "prendre fait et cause pour", "right": "birinin/bir davanın yanında kararlılıkla saf tutmak" }
+    ],
+    "explanation": "Bu deyimler kurumsal güç ilişkilerini ve destek dinamiklerini anlatır."
+  },
+  {
+    "id": "C1.3-MT-014",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Aynı düşüncenin nötr ve ironik/alaycı ifadelerini eşleştirin.",
+    "pairs": [
+      { "left": "Bu karar gecikti.", "right": "Quelle promptitude fulgurante dans la réaction !" },
+      { "left": "Bütçe tamamen tükendi.", "right": "Les caisses ne débordent pas précisément d'abondance." },
+      { "left": "Yöntem çok eski.", "right": "Une audace technologique digne du siècle dernier." },
+      { "left": "Sunum sıkıcıydı.", "right": "Un rythme propre à bercer l'auditoire entier." }
+    ],
+    "explanation": "İronide övgü sözcükleri (« promptitude, audace ») bağlamla çelişerek alaycı bir eleştiri üretir."
+  },
+  {
+    "id": "C1.3-MT-015",
+    "subLevel": "C1.3",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Edebi karşılaştırma ve derecelendirme kalıplarını eşleştirin.",
+    "pairs": [
+      { "left": "Tout érudit qu'il soit,", "right": "il commet parfois des anachronismes." },
+      { "left": "Si convaincant que paraisse ce récit,", "right": "les archives le démentent." },
+      { "left": "Quelque complexes que soient ces lois,", "right": "nul n'est censé les ignorer." },
+      { "left": "Pour brillant qu'il fût,", "right": "son discours manqua d'empathie." }
+    ],
+    "explanation": "« Tout ... que », « si ... que », « quelque ... que » ve « pour ... que » yapıları yüksek üsluplu ödünleme cümleleri kurar."
+  },
+  {
+    "id": "C1.3-ES-001",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Pour parvenir à un accord,",
+      "chaque délégation",
+      "a finalement dû",
+      "mettre de l'eau dans son verre."
+    ],
+    "errorIndex": 3,
+    "correction": "mettre de l'eau dans son vin.",
+    "explanation": "« Talepleri yumuşatmak » deyimi « dans son verre » değil « mettre de l'eau dans son vin » biçimindedir."
+  },
+  {
+    "id": "C1.3-ES-002",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Couper les cheveux en deux",
+      "sur une simple virgule",
+      "à ce stade avancé",
+      "n'a plus aucun sens."
+    ],
+    "errorIndex": 0,
+    "correction": "Couper les cheveux en quatre",
+    "explanation": "« Kılı kırk yarmak » deyimi « en deux » değil « couper les cheveux en quatre » şeklinde kurulur."
+  },
+  {
+    "id": "C1.3-ES-003",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Faute de contrôle effectif,",
+      "ces recommandations",
+      "sont restées lettre mort",
+      "pendant plus d'une décennie."
+    ],
+    "errorIndex": 2,
+    "correction": "sont restées lettre morte",
+    "explanation": "« Lettre » sözcüğü dişil olduğu için deyim « rester lettre morte » şeklinde uyumlanır."
+  },
+  {
+    "id": "C1.3-ES-004",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le nouveau décret",
+      "fait fi aux traditions",
+      "universitaires les mieux établies",
+      "dans ce domaine."
+    ],
+    "errorIndex": 1,
+    "correction": "fait fi des traditions",
+    "explanation": "« Faire fi » kalıbı « à » değil daima « de » edatıyla (« faire fi des traditions ») kullanılır."
+  },
+  {
+    "id": "C1.3-ES-005",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "La présidente",
+      "a eu beau d'insister",
+      "sur l'urgence du vote,",
+      "la salle est restée divisée."
+    ],
+    "errorIndex": 1,
+    "correction": "a eu beau insister",
+    "explanation": "« Avoir beau + mastar » yapısında mastar önüne « de » edatı konmaz: « a eu beau insister »."
+  },
+  {
+    "id": "C1.3-ES-006",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Quand bien même",
+      "cette hypothèse se vérifie,",
+      "elle ne suffirait pas",
+      "à justifier le retard."
+    ],
+    "errorIndex": 1,
+    "correction": "cette hypothèse se vérifierait,",
+    "explanation": "« Quand bien même » bağlacıyla varsayımsal ödünleme kurulurken yan cümlede conditionnel (« se vérifierait ») kullanılır."
+  },
+  {
+    "id": "C1.3-ES-007",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "En refusant de trancher,",
+      "le rapport tente de",
+      "ménager le loup et le chou",
+      "à parts égales."
+    ],
+    "errorIndex": 2,
+    "correction": "ménager la chèvre et le chou",
+    "explanation": "İki tarafı da idare etmek anlamındaki deyim « ménager la chèvre et le chou »dur."
+  },
+  {
+    "id": "C1.3-ES-008",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "À vrai dire,",
+      "ce premier roman",
+      "se révèle finalement",
+      "dénué à toute finesse."
+    ],
+    "errorIndex": 3,
+    "correction": "dénué de toute finesse.",
+    "explanation": "« Dénué » sıfatı « à » değil « de » edatı alır: « dénué de toute finesse »."
+  },
+  {
+    "id": "C1.3-ES-009",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Prêcher sur le désert",
+      "pendant des années",
+      "a fini par lasser",
+      "les membres les plus actifs."
+    ],
+    "errorIndex": 0,
+    "correction": "Prêcher dans le désert",
+    "explanation": "Deyimin doğru edatlı biçimi « prêcher dans le désert »tir."
+  },
+  {
+    "id": "C1.3-ES-010",
+    "subLevel": "C1.3",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede deyim veya dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Plutôt que d'affronter la crise,",
+      "le porte-parole a préféré",
+      "noyer la baleine",
+      "dans un flot de chiffres."
+    ],
+    "errorIndex": 2,
+    "correction": "noyer le poisson",
+    "explanation": "Konuyu bulandırmak anlamındaki yerleşik deyim « noyer le poisson »dur."
+  },
+  {
+    "id": "C1.3-DR-001",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Comment le comité de lecture a-t-il accueilli votre manuscrit ? »\nB : « Disons simplement que personne n'a sabré le champagne en tournant la dernière page. »",
+    "prompt": "B kişisi bu örtülü ifadesiyle (understatement) gerçekte ne anlatmaktadır?",
+    "options": [
+      "Okuma komitesi elyazmasını büyük bir coşkuyla karşıladı.",
+      "Okuma komitesi elyazmasından hiç memnun kalmadı.",
+      "Toplantıda kutlama için yeterli zaman yoktu.",
+      "Komite henüz son sayfayı okumadı."
+    ],
+    "correctIndex": 1,
+    "explanation": "« Personne n'a sabré le champagne » olumsuz tepkiyi esprili ve örtülü bir küçültmeyle aktarmaktadır."
+  },
+  {
+    "id": "C1.3-DR-002",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Sous couvert de simplifier les démarches des usagers, le décret concentre en réalité l'ensemble du pouvoir décisionnel entre les mains d'une unique agence centrale. »",
+    "prompt": "Yazar kararnameye hangi eleştiriyi yöneltmektedir?",
+    "options": [
+      "Görünürdeki gerekçesi ile fiili sonucu arasında keskin bir çelişki bulunduğunu",
+      "Kullanıcı işlemlerini başarıyla basitleştirdiğini",
+      "Karar yetkisini yerel yönetimlere devrettiğini",
+      "Kararnamenin hiçbir pratik sonucu olmadığını"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Sous couvert de... en réalité » görünürdeki amaç (« basitleştirme ») ile gerçek etki (« merkezileşme ») arasındaki tezatı vurgular."
+  },
+  {
+    "id": "C1.3-DR-003",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "« Ah, quelle brillante initiative que de supprimer les guichets d'accueil pour renforcer la proximité humaine avec les administrés ! »",
+    "prompt": "Konuşmacının bu cümledeki tonu nedir?",
+    "options": [
+      "Samimi ve destekleyici",
+      "Resmi ve tarafsız",
+      "Açıkça ironik ve eleştirel",
+      "Çekingen ve kararsız"
+    ],
+    "correctIndex": 2,
+    "explanation": "Danışma gişelerini kaldırıp bunu « insani yakınlığı artırmak » olarak övmek antifraz yoluyla kurulmuş keskin bir ironidir."
+  },
+  {
+    "id": "C1.3-DR-004",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Pour séduisante que soit la prose de cet essai, l'auteur passe sous silence les données démographiques qui battent en brèche sa conclusion. »",
+    "prompt": "Eleştirmenin deneme hakkındaki tutumu nasıl özetlenebilir?",
+    "options": [
+      "Üslubu çekici bulsa da yazarın sonucunu çürüten demografik verileri gizlemesini eleştirmektedir.",
+      "Denemenin hem üslup hem de veri kullanımı açısından kusursuz olduğunu düşünmektedir.",
+      "Demografik verilerin gereksiz yere uzatıldığını savunmaktadır.",
+      "Yazarın üslubunu son derece sıkıcı bulmaktadır."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Pour séduisante que soit... » üsluba hak verirken « passe sous silence... battent en brèche » temel bilimsel eksikliği ortaya koyar."
+  },
+  {
+    "id": "C1.3-DR-005",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu penses que sa tribune dans la presse fera reculer la direction ? »\nB : « À vrai dire, je crains qu'il ne prêche dans le désert ; le conseil a déjà arrêté sa décision. »",
+    "prompt": "B kişisi meslektaşının basın yazısı hakkında ne düşünmektedir?",
+    "options": [
+      "Yönetimin hemen geri adım atacağına inanmaktadır.",
+      "Yazının yönetim kurulu tarafından yazıldığını iddia etmektedir.",
+      "Basın yazısının yayımlanmayacağını söylemektedir.",
+      "Kararın zaten verildiği için yazının hiçbir etki yaratmayacağını düşünmektedir."
+    ],
+    "correctIndex": 3,
+    "explanation": "« Prêcher dans le désert » (= boşuna konuşmak) ifadesi çabanın sonuçsuz kalacağını belirtir."
+  },
+  {
+    "id": "C1.3-DR-006",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Le silence prolongé de l'autorité de régulation équivalait, aux yeux des observateurs, à un blanc-seing tacite accordé aux pratiques les plus contestables. »",
+    "prompt": "Metne göre düzenleyici kurumun uzun süren sessizliği ne anlama gelmektedir?",
+    "options": [
+      "Kurumun tartışmalı uygulamaları derhal yasakladığı",
+      "Kurumun konudan hiç haberdar olmadığı",
+      "Tartışmalı uygulamalara fiilen ve zımnen açık çek verdiği",
+      "Gözlemcilerin kurumdan tamamen memnun olduğu"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Un blanc-seing tacite » açıkça ilan etmeden verilen koşulsuz onay / açık çek anlamına gelir."
+  },
+  {
+    "id": "C1.3-DR-007",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Faut-il vraiment débattre pendant une heure de la place d'une note de bas de page ? »\nB : « Tu as raison, nous coupons les cheveux en quatre alors que la thèse centrale du chapitre 2 s'effondre. »",
+    "prompt": "B kişisi neyi kabul etmektedir?",
+    "options": [
+      "Dipnot yerinin bölümdeki ana tezden daha önemli olduğunu",
+      "2. bölümdeki temel sav çökerken önemsiz ayrıntılarla vakit kaybettiklerini",
+      "1. bölümün tamamen silinmesi gerektiğini",
+      "Tartışmanın bir saat daha uzatılması gerektiğini"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Couper les cheveux en quatre » asıl önemli sorunu görmeyip önemsiz ayrıntıda boğulmayı ifade eder."
+  },
+  {
+    "id": "C1.3-DR-008",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Derrière la courtoisie glacée de sa réponse se devinait une fin de non-recevoir sans appel. »",
+    "prompt": "Yanıtın üslubu ve gerçek anlamı hakkında ne söylenebilir?",
+    "options": [
+      "Sıcak ve uzlaşmaya açık bir davetti.",
+      "Soğuk bir nezaket perdesinin arkasında kesin ve dönüşsüz bir ret taşıyordu.",
+      "Yanıt tamamen öfkeli ve hakaret doluydu.",
+      "Konu gelecek toplantıya bırakılmıştı."
+    ],
+    "correctIndex": 1,
+    "explanation": "« Courtoisie glacée » yüzeydeki soğuk kibarlığı, « fin de non-recevoir sans appel » ise kesin reddi anlatır."
+  },
+  {
+    "id": "C1.3-DR-009",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "« Je n'irai pas jusqu'à qualifier cette réforme de fiasco intégral, mais force est de constater qu'elle laisse beaucoup à désirer. »",
+    "prompt": "Konuşmacının tutumu nasıl tanımlanabilir?",
+    "options": [
+      "Aşırı abartılı ve saldırgan",
+      "Reformu bütünüyle öven",
+      "Konuya tamamen ilgisiz",
+      "Ölçülü, abartıdan kaçınan ama açıkça eleştirel"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Je n'irai pas jusqu'à... » ile aşırı nitelemeden kaçınılır; « laisse beaucoup à désirer » litote'u ile net eleştiri yapılır."
+  },
+  {
+    "id": "C1.3-DR-010",
+    "subLevel": "C1.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Juger une œuvre littéraire du XVIIe siècle à la seule aune de nos sensibilités contemporaines, c'est se condamner à en manquer l'épaisseur historique. »",
+    "prompt": "Yazar hangi tehlikeye karşı uyarmaktadır?",
+    "options": [
+      "17. yüzyıl eserlerinin günümüzde artık okunmadığına",
+      "Çağdaş duyarlılıkların tamamen değersiz olduğuna",
+      "Tarihsel eserleri yalnızca bugünün ölçütleriyle yargılamanın onların tarihsel derinliğini kaçırmaya yol açacağına",
+      "Edebiyat tarihinin tamamen nesnel yazılamayacağına"
+    ],
+    "correctIndex": 2,
+    "explanation": "« À la seule aune de... » (= yalnızca ... ölçütüyle) tarihsel bağlamı yitirme riskini ifade eder."
+  }
+]

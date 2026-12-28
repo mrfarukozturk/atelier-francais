@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "A2.1-MC-001",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Hier matin, Claire ___ très tôt pour prendre le train de Lyon.",
+    "options": ["a parti", "est partie", "est parti", "partait"],
+    "correctIndex": 1,
+    "explanation": "«Partir» fiili passé composé'de «être» yardımcı fiilini alır ve dişil özne «Claire» ile -e uyumu yapar (est partie)."
+  },
+  {
+    "id": "A2.1-MC-002",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mes deux sœurs ___ à la gare avec vingt minutes d'avance.",
+    "options": ["sont arrivées", "ont arrivé", "sont arrivés", "est arrivée"],
+    "correctIndex": 0,
+    "explanation": "«Arriver» fiili «être» ile çekilir ve dişil çoğul özne «mes deux sœurs» ile -es ekini alır."
+  },
+  {
+    "id": "A2.1-MC-003",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La semaine dernière, nous ___ une grande exposition au musée d'Orsay.",
+    "options": ["sommes vus", "avons voyu", "avons vu", "avons voir"],
+    "correctIndex": 2,
+    "explanation": "«Voir» fiili «avoir» ile çekilir ve düzensiz geçmiş zaman ortacı «vu» şeklindedir."
+  },
+  {
+    "id": "A2.1-MC-004",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ce matin, Thomas ___ à sept heures et demie parce qu'il avait une réunion.",
+    "options": ["s'est réveillé", "a réveillé", "est réveillé", "se réveillait"],
+    "correctIndex": 0,
+    "explanation": "Dönüşlü fiiller (se réveiller) passé composé'de her zaman «être» yardımcı fiiliyle çekilir."
+  },
+  {
+    "id": "A2.1-MC-005",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu ___ ce roman policier que je t'ai prêté lundi ?",
+    "options": ["es lu", "as lit", "as lis", "as lu"],
+    "correctIndex": 3,
+    "explanation": "«Lire» fiilinin passé composé çekimi «avoir» yardımcı fiili ve düzensiz ortaç «lu» ile yapılır."
+  },
+  {
+    "id": "A2.1-MC-006",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Quand j'étais enfant, je ___ chez mes grands-parents tous les étés.",
+    "options": ["suis allé", "allais", "irai", "vais"],
+    "correctIndex": 1,
+    "explanation": "Geçmişteki tekrar eden alışkanlıkları (tous les étés) anlatmak için imparfait (allais) kullanılır."
+  },
+  {
+    "id": "A2.1-MC-007",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il ___ très froid et il neigeait quand nous sommes sortis de l'hôtel.",
+    "options": ["a fait", "fait", "faisait", "fera"],
+    "correctIndex": 2,
+    "explanation": "Geçmişte hava durumunu ve ortamı betimlemek için imparfait (il faisait) kullanılır."
+  },
+  {
+    "id": "A2.1-MC-008",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Hier soir, je ___ tranquillement dans le salon quand le téléphone a sonné.",
+    "options": ["lisais", "ai lu", "lirai", "lis"],
+    "correctIndex": 0,
+    "explanation": "Telefon çaldığında devam etmekte olan arka plan eylemi imparfait (lisais), araya giren ani olay ise passé composé ile verilir."
+  },
+  {
+    "id": "A2.1-MC-009",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "En 2015, ma petite sœur ___ seulement six ans.",
+    "options": ["a eu", "avait", "aura", "est"],
+    "correctIndex": 1,
+    "explanation": "Geçmişteki yaşı belirtmek için «avoir» fiilinin imparfait çekimi (avait) kullanılır."
+  },
+  {
+    "id": "A2.1-MC-010",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Demain après-midi, nous ___ au bord de la mer si le temps reste beau.",
+    "options": ["allerons", "allions", "irons", "sommes allés"],
+    "correctIndex": 2,
+    "explanation": "«Aller» fiilinin futur simple kökü düzensizdir ve «ir-» köküne «-ons» eki getirilerek «irons» olur."
+  },
+  {
+    "id": "A2.1-MC-011",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'année prochaine, tu ___ dix-huit ans et tu passeras ton permis.",
+    "options": ["as", "avais", "seras", "auras"],
+    "correctIndex": 3,
+    "explanation": "Yaş ifade ederken «avoir» fiili kullanılır ve «avoir»ın futur simple kökü «aur-» (tu auras) şeklindedir."
+  },
+  {
+    "id": "A2.1-MC-012",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ne t'inquiète pas, je ___ les courses demain matin avant d'aller travailler.",
+    "options": ["ferai", "faisais", "faiserai", "ai fait"],
+    "correctIndex": 0,
+    "explanation": "«Faire» fiilinin futur simple kökü düzensiz «fer-»dir; birinci tekil kişi çekimi «je ferai» olur."
+  },
+  {
+    "id": "A2.1-MC-013",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Est-ce que vous ___ venir à notre dîner samedi prochain ?",
+    "options": ["pouvez", "pourrez", "pouverez", "pouviez"],
+    "correctIndex": 1,
+    "explanation": "Gelecek zamandaki (samedi prochain) olasılık veya yapabilme için «pouvoir»ın futur simple hâli «pourrez» kullanılır."
+  },
+  {
+    "id": "A2.1-MC-014",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Dans cinq ans, cette ville ___ encore plus verte et plus calme.",
+    "options": ["était", "a été", "sera", "être"],
+    "correctIndex": 2,
+    "explanation": "«Dans cinq ans» gelecek zaman belirtir; «être» fiilinin futur simple çekimi «sera»dır."
+  },
+  {
+    "id": "A2.1-MC-015",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu aimes ces nouvelles chaussures ? — Oui, je ___ trouve très confortables.",
+    "options": ["leur", "la", "le", "les"],
+    "correctIndex": 3,
+    "explanation": "«Ces nouvelles chaussures» çoğul dolaysız nesne olduğu için yerine çoğul nesne zamiri «les» kullanılır."
+  },
+  {
+    "id": "A2.1-MC-016",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Où est ma veste bleue ? — Je ___ vois sur la chaise de l'entrée.",
+    "options": ["la", "le", "lui", "les"],
+    "correctIndex": 0,
+    "explanation": "«La veste» dişil tekil bir isimdir ve «voir» fiilinin dolaysız nesnesi olduğu için «la» zamiriyle karşılanır."
+  },
+  {
+    "id": "A2.1-MC-017",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mon cousin habite à Marseille ___ quatre ans et il adore cette ville.",
+    "options": ["il y a", "depuis", "dans", "pendant"],
+    "correctIndex": 1,
+    "explanation": "Geçmişte başlayıp hâlâ devam eden eylemlerde şimdiki zamanla birlikte «depuis» (-den beri) kullanılır."
+  },
+  {
+    "id": "A2.1-MC-018",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le train partira ___ dix minutes, dépêchons-nous d'aller sur le quai !",
+    "options": ["depuis", "il y a", "dans", "pendant"],
+    "correctIndex": 2,
+    "explanation": "Gelecek zamanla «X süre sonra» anlamını vermek için «dans» edatı kullanılır."
+  },
+  {
+    "id": "A2.1-MC-019",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Nous sommes arrivés à Paris ___ deux jours.",
+    "options": ["dans", "depuis", "pendant", "il y a"],
+    "correctIndex": 3,
+    "explanation": "Geçmişte gerçekleşmiş bir olayın ne kadar süre önce olduğunu söylemek için «il y a + süre» kullanılır."
+  },
+  {
+    "id": "A2.1-MC-020",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'été dernier, ils ont voyagé en Bretagne ___ trois semaines.",
+    "options": ["pendant", "depuis", "dans", "il y a"],
+    "correctIndex": 0,
+    "explanation": "Başlangıcı ve bitişi belli olan tamamlanmış bir süreyi ifade etmek için «pendant» (boyunca) kullanılır."
+  },
+  {
+    "id": "A2.1-MC-021",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il y a ___ monde dans le métro à huit heures du matin, on ne peut même pas s'asseoir.",
+    "options": ["trop du", "trop de", "beaucoup des", "assez des"],
+    "correctIndex": 1,
+    "explanation": "Miktar bildiren «trop, beaucoup, assez, un peu» ifadelerinden sonra artikelsiz sadece «de / d'» gelir."
+  },
+  {
+    "id": "A2.1-MC-022",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Nous avons ___ farine pour faire une crêpe, mais pas assez pour un grand gâteau.",
+    "options": ["trop de", "beaucoup de", "un peu de", "plusieurs"],
+    "correctIndex": 2,
+    "explanation": "«Büyük bir kek için yeterli değil ama krep için var» bağlamı sınırlı, az miktarda un (un peu de farine) olduğunu gösterir."
+  },
+  {
+    "id": "A2.1-MC-023",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Notre vol a deux heures de ___ à cause du brouillard à l'aéroport.",
+    "options": ["billet", "valise", "place", "retard"],
+    "correctIndex": 3,
+    "explanation": "Uçuşun gecikmesini ifade eden kalıp «avoir du retard» / «avoir deux heures de retard» şeklindedir."
+  },
+  {
+    "id": "A2.1-MC-024",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "À la boulangerie, j'ai acheté une ___ de pain bien chaude et deux croissants.",
+    "options": ["baguette", "bouteille", "tranche", "boîte"],
+    "correctIndex": 0,
+    "explanation": "Fırından alınan uzun Fransız ekmeği «une baguette (de pain)» olarak adlandırılır."
+  },
+  {
+    "id": "A2.1-MC-025",
+    "subLevel": "A2.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "À la caisse du supermarché, la caissière demande : « Vous réglez comment ? »",
+    "prompt": "Müşterinin «Kartla ödeyeceğim.» anlamındaki en doğal yanıtı hangisidir?",
+    "options": [
+      "J'achète un sac, merci.",
+      "Par carte bancaire, s'il vous plaît.",
+      "Il y a beaucoup de clients aujourd'hui.",
+      "Le magasin ferme à vingt heures."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ödeme şekli sorulduğunda «par carte bancaire» (banka kartıyla) veya «en espèces» (nakit) kalıbı kullanılır."
+  },
+  {
+    "id": "A2.1-FB-001",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Hier soir, Sophie ___ (aller — passé composé: gitti) au théâtre avec sa cousine.",
+    "acceptedAnswers": ["est allée"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Aller» fiili passé composé'de «être» alır ve dişil tekil özne «Sophie» nedeniyle ortaca -e eklenir."
+  },
+  {
+    "id": "A2.1-FB-002",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce matin, j'___ (prendre — passé composé: aldım) le bus parce qu'il pleuvait.",
+    "acceptedAnswers": ["ai pris"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Prendre» fiili «avoir» ile çekilir ve düzensiz ortacı «pris»tir (j'ai pris)."
+  },
+  {
+    "id": "A2.1-FB-003",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les touristes ___ (partir — passé composé, eril çoğul: ayrıldılar) de l'hôtel après le petit-déjeuner.",
+    "acceptedAnswers": ["sont partis"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Partir» fiili «être» alır ve çoğul özne «les touristes» ile -s uyumu yapar (sont partis)."
+  },
+  {
+    "id": "A2.1-FB-004",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Dimanche dernier, mes amis ___ (faire — passé composé: yaptılar) un long tour à vélo.",
+    "acceptedAnswers": ["ont fait"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Faire» fiili «avoir» yardımcı fiiliyle ve düzensiz «fait» ortacıyla çekilir."
+  },
+  {
+    "id": "A2.1-FB-005",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ma grand-mère ___ (naître — passé composé: doğdu) en 1948 dans un petit village.",
+    "acceptedAnswers": ["est née"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Naître» fiili «être» ile çekilir; düzensiz ortacı «né»dir ve dişil özne için «est née» olur."
+  },
+  {
+    "id": "A2.1-FB-006",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Hier à midi, je me ___ (reposer — passé composé, kadın konuşmacı: dinlendim) une heure sur le canapé.",
+    "acceptedAnswers": ["suis reposée"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dönüşlü «se reposer» fiili «être» ile çekilir ve kadın konuşmacı için -e uyumu alarak «suis reposée» olur."
+  },
+  {
+    "id": "A2.1-FB-007",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Autrefois, nous ___ (habiter — imparfait: oturuyorduk) près de la rivière.",
+    "acceptedAnswers": ["habitions"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişteki süreklilik ve alışkanlık belirten «autrefois» ile imparfait «habitions» kullanılır."
+  },
+  {
+    "id": "A2.1-FB-008",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Quand Lucas était au lycée, il ___ (avoir — imparfait: vardı/sahipti) un vieux vélo rouge.",
+    "acceptedAnswers": ["avait"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişteki bir durumu anlatırken «avoir» fiilinin imparfait çekimi «avait» kullanılır."
+  },
+  {
+    "id": "A2.1-FB-009",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Pendant que tu ___ (dormir — imparfait: uyuyordun), le facteur a déposé un colis.",
+    "acceptedAnswers": ["dormais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Pendant que» ile anlatılan devam eden geçmiş eylemde imparfait (tu dormais) kullanılır."
+  },
+  {
+    "id": "A2.1-FB-010",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce matin-là, il ___ (pleuvoir — imparfait: yağmur yağıyordu) très fort quand j'ai ouvert les volets.",
+    "acceptedAnswers": ["pleuvait"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişte hava durumunu tasvir etmek için «pleuvoir» fiilinin imparfait çekimi «il pleuvait» kullanılır."
+  },
+  {
+    "id": "A2.1-FB-011",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Demain soir, nous ___ (être — futur simple: olacağız) à l'aéroport vers dix-neuf heures.",
+    "acceptedAnswers": ["serons"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Être» fiilinin futur simple kökü «ser-» olup «nous» öznesiyle «serons» biçiminde çekilir."
+  },
+  {
+    "id": "A2.1-FB-012",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La semaine prochaine, j'___ (voir — futur simple: göreceğim) mon professeur pour discuter du projet.",
+    "acceptedAnswers": ["verrai"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Voir» fiilinin futur simple kökü çift r ile «verr-»dir; «j'» ardından «verrai» gelir."
+  },
+  {
+    "id": "A2.1-FB-013",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Si tu finis tôt, tu ___ (pouvoir — futur simple: yapabileceksin) nous rejoindre au café.",
+    "acceptedAnswers": ["pourras"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Pouvoir» fiilinin futur simple kökü «pourr-» şeklindedir ve «tu» öznesiyle «pourras» olur."
+  },
+  {
+    "id": "A2.1-FB-014",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "L'été prochain, Julie ___ (partir — düzenli futur simple: gidecek/ayrılacak) en Espagne avec sa famille.",
+    "acceptedAnswers": ["partira"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Partir» düzenli futur simple köküne sahiptir ve üçüncü tekil kişide «partira» olur."
+  },
+  {
+    "id": "A2.1-FB-015",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu connais cette chanson ? — Oui, je ___ (onu biliyorum — connaître, şimdiki zaman, COD zamiri) par cœur !",
+    "acceptedAnswers": ["la connais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dişil tekil «cette chanson» yerine «la» dolaysız nesne zamiri çekimli fiilin önüne gelir (je la connais)."
+  },
+  {
+    "id": "A2.1-FB-016",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce documentaire est passionnant ; je ___ (onu izliyorum — regarder, şimdiki zaman, COD zamiri) avec beaucoup d'attention.",
+    "acceptedAnswers": ["le regarde"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Eril tekil «ce documentaire» için «le» dolaysız nesne zamiri kullanılır (je le regarde)."
+  },
+  {
+    "id": "A2.1-FB-017",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "J'apprends le français ___ (-den beri) deux ans et j'aime beaucoup cette langue.",
+    "acceptedAnswers": ["depuis"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişte başlayıp şimdiki zamanda süren eylemin süresini «depuis» edatı belirtir."
+  },
+  {
+    "id": "A2.1-FB-018",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ils ont attendu le bus ___ (boyunca) vingt minutes sous la pluie.",
+    "acceptedAnswers": ["pendant"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişte tamamlanmış bir sürenin uzunluğunu belirtmek için «pendant» kullanılır."
+  },
+  {
+    "id": "A2.1-FB-019",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Notre avion décollera ___ (içinde / sonra — gelecek zaman edatı) une demi-heure.",
+    "acceptedAnswers": ["dans"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Şimdiden itibaren belirli bir süre sonra gerçekleşecek gelecek eylemde «dans» kullanılır."
+  },
+  {
+    "id": "A2.1-FB-020",
+    "subLevel": "A2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Cette valise est trop lourde, tu as pris ___ (çok fazla) vêtements pour trois jours.",
+    "acceptedAnswers": ["trop de"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Çok fazla» anlamındaki «trop de» miktar ifadesi isimden önce artikelsiz sadece «de» ile kullanılır."
+  },
+  {
+    "id": "A2.1-WO-001",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Dün sinemaya gittik.» anlamındaki cümleyi doğru sırayla kurun.",
+    "tokens": ["allés", "sommes", "Hier,", "au", "cinéma", "nous", "."],
+    "correctOrder": ["Hier,", "nous", "sommes", "allés", "au", "cinéma", "."],
+    "explanation": "Passé composé'de yardımcı fiil «sommes» ve ortaç «allés» öznenin ardından sırayla gelir."
+  },
+  {
+    "id": "A2.1-WO-002",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Marie trene binmek için erken ayrıldı.» anlamındaki cümleyi oluşturun.",
+    "tokens": ["partie", "Marie", "tôt", "est", "prendre", "pour", "le", "train", "."],
+    "correctOrder": ["Marie", "est", "partie", "tôt", "pour", "prendre", "le", "train", "."],
+    "explanation": "«Est partie» bileşik çekiminden sonra zaman zarfı «tôt» ve amaç bildiren «pour + mastar» gelir."
+  },
+  {
+    "id": "A2.1-WO-003",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Küçükken sık sık sahilde yüzerdik.» anlamındaki cümleyi kurun.",
+    "tokens": ["étions", "nous", "Quand", "petits,", "souvent", "nagions", "nous", "à", "la", "plage", "."],
+    "correctOrder": ["Quand", "nous", "étions", "petits,", "nous", "nagions", "souvent", "à", "la", "plage", "."],
+    "explanation": "«Quand» yan cümlesinde imparfait kullanılır; temel cümlede sıklık zarfı «souvent» çekimli fiilden sonra gelir."
+  },
+  {
+    "id": "A2.1-WO-004",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Ben çalışırken kardeşim müzik dinliyordu.» anlamındaki cümleyi kurun.",
+    "tokens": ["travaillais,", "mon", "Pendant", "que", "je", "écoutait", "frère", "de", "la", "musique", "."],
+    "correctOrder": ["Pendant", "que", "je", "travaillais,", "mon", "frère", "écoutait", "de", "la", "musique", "."],
+    "explanation": "Eş zamanlı iki geçmiş eylemi bağlayan «Pendant que» yapısında her iki fiil de imparfait ile çekilir."
+  },
+  {
+    "id": "A2.1-WO-005",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Yarın öğleden sonra amcamı ziyaret edeceğim.» anlamındaki cümleyi kurun.",
+    "tokens": ["mon", "Demain", "après-midi,", "rendrai", "je", "visite", "à", "oncle", "."],
+    "correctOrder": ["Demain", "après-midi,", "je", "rendrai", "visite", "à", "mon", "oncle", "."],
+    "explanation": "Birine ziyarette bulunmak «rendre visite à quelqu'un» kalıbıyla kurulur ve futur simple «rendrai» özneyi izler."
+  },
+  {
+    "id": "A2.1-WO-006",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Onu okulda sık sık görüyorum.» anlamındaki cümleyi kurun.",
+    "tokens": ["vois", "Je", "souvent", "le", "à", "l'école", "."],
+    "correctOrder": ["Je", "le", "vois", "souvent", "à", "l'école", "."],
+    "explanation": "Dolaysız nesne zamiri «le» çekimli fiil «vois»nın hemen önüne yerleşir."
+  },
+  {
+    "id": "A2.1-WO-007",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«İki yıldan beri Lyon'da çalışıyorum.» anlamındaki cümleyi oluşturun.",
+    "tokens": ["ans,", "Depuis", "deux", "je", "à", "travaille", "Lyon", "."],
+    "correctOrder": ["Depuis", "deux", "ans,", "je", "travaille", "à", "Lyon", "."],
+    "explanation": "Yer tamlayıcısının ardından süre bildiren «depuis deux ans» gelir ve şimdiki zamanla kullanılır."
+  },
+  {
+    "id": "A2.1-WO-008",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Yeterince zamanımız yok.» anlamındaki olumsuz cümleyi kurun.",
+    "tokens": ["pas", "Nous", "assez", "n'avons", "de", "temps", "."],
+    "correctOrder": ["Nous", "n'avons", "pas", "assez", "de", "temps", "."],
+    "explanation": "Olumsuzluk «n'avons pas» fiili sarar ve ardından artikelsiz «assez de temps» gelir."
+  },
+  {
+    "id": "A2.1-WO-009",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bu sabah geç kaldılar.» anlamındaki cümleyi kurun.",
+    "tokens": ["sont", "Ce", "matin,", "arrivés", "en", "retard", "ils", "."],
+    "correctOrder": ["Ce", "matin,", "ils", "sont", "arrivés", "en", "retard", "."],
+    "explanation": "«Être en retard» kalıbının passé composé'de «ils» öznesiyle çekimi «ils sont arrivés en retard» olur."
+  },
+  {
+    "id": "A2.1-WO-010",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Müzede çok fotoğraf çektik.» anlamındaki cümleyi oluşturun.",
+    "tokens": ["beaucoup", "Nous", "pris", "de", "avons", "photos", "au", "musée", "."],
+    "correctOrder": ["Nous", "avons", "pris", "beaucoup", "de", "photos", "au", "musée", "."],
+    "explanation": "«Prendre des photos» kalıbı «beaucoup de» ile kullanıldığında «des» düşer ve «beaucoup de photos» olur."
+  },
+  {
+    "id": "A2.1-WO-011",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Ben uyurken kardeşim içeri girdi.» anlamındaki cümleyi kurun.",
+    "tokens": ["Je", "mon", "dormais", "frère", "quand", "est", "entré", "."],
+    "correctOrder": ["Je", "dormais", "quand", "mon", "frère", "est", "entré", "."],
+    "explanation": "Devam eden arka plan eylemi «Je dormais» ile araya giren eylem «est entré» birleşir."
+  },
+  {
+    "id": "A2.1-WO-012",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Biletleri üç gün önce satın aldım.» anlamındaki cümleyi kurun.",
+    "tokens": ["trois", "J'ai", "acheté", "ces", "billets", "il", "y", "a", "jours", "."],
+    "correctOrder": ["J'ai", "acheté", "ces", "billets", "il", "y", "a", "trois", "jours", "."],
+    "explanation": "«Il y a trois jours» (üç gün önce) ifadesi cümlenin sonunda geçmiş zamanı netleştirir."
+  },
+  {
+    "id": "A2.1-WO-013",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Gelecek yıl İspanyolca öğrenecek misin?» anlamındaki soruyu kurun.",
+    "tokens": ["l'année", "Est-ce", "que", "tu", "prochaine", "l'espagnol", "apprendras", "?"],
+    "correctOrder": ["Est-ce", "que", "tu", "apprendras", "l'espagnol", "l'année", "prochaine", "?"],
+    "explanation": "«Est-ce que» soru kalıbından sonra özne, futur simple fiil «apprendras», nesne ve zaman zarfı gelir."
+  },
+  {
+    "id": "A2.1-WO-014",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Dün yarım saat boyunca yürüdüler.» anlamındaki cümleyi kurun.",
+    "tokens": ["une", "Hier,", "elles", "se", "sont", "promenées", "pendant", "demi-heure", "."],
+    "correctOrder": ["Hier,", "elles", "se", "sont", "promenées", "pendant", "une", "demi-heure", "."],
+    "explanation": "Dönüşlü «se promener» fiili dişil çoğul «elles» ile «se sont promenées» şeklinde uyum sağlar."
+  },
+  {
+    "id": "A2.1-WO-015",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Biletlerinizi çabucak kontrol edeceğiz.» anlamındaki cümleyi kurun.",
+    "tokens": ["contrôlerons", "Nous", "vos", "billets", "dans", "un", "instant", "."],
+    "correctOrder": ["Nous", "contrôlerons", "vos", "billets", "dans", "un", "instant", "."],
+    "explanation": "Futur simple çekimli «contrôlerons» doğrudan nesne «vos billets» ve zaman zarfı «dans un instant» ile devam eder."
+  },
+  {
+    "id": "A2.1-WO-016",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bu mektupları bu akşam postalayacağım.» anlamındaki cümleyi kurun.",
+    "tokens": ["posterai", "Je", "ce", "les", "soir", "."],
+    "correctOrder": ["Je", "les", "posterai", "ce", "soir", "."],
+    "explanation": "Çoğul dolaysız nesne zamiri «les», futur simple fiil «posterai»nin önüne yerleşir."
+  },
+  {
+    "id": "A2.1-WO-017",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Kahvemde biraz şeker istiyorum.» anlamındaki cümleyi kurun.",
+    "tokens": ["un", "Je", "peu", "voudrais", "de", "sucre", "dans", "mon", "café", "."],
+    "correctOrder": ["Je", "voudrais", "un", "peu", "de", "sucre", "dans", "mon", "café", "."],
+    "explanation": "«Un peu de + isim» yapısı kibar istek kalıbı «Je voudrais»ten sonra gelir."
+  },
+  {
+    "id": "A2.1-WO-018",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«O zamanlar hava çok güneşliydi.» anlamındaki cümleyi kurun.",
+    "tokens": ["très", "faisait", "Il", "à", "beau", "époque", "cette", "."],
+    "correctOrder": ["Il", "faisait", "très", "beau", "à", "cette", "époque", "."],
+    "explanation": "Geçmişteki hava durumu «Il faisait très beau» imparfait kalıbıyla kurulur."
+  },
+  {
+    "id": "A2.1-WO-019",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«On dakika içinde hazır olacağım.» anlamındaki cümleyi kurun.",
+    "tokens": ["serai", "Je", "prêt", "dans", "dix", "minutes", "."],
+    "correctOrder": ["Je", "serai", "prêt", "dans", "dix", "minutes", "."],
+    "explanation": "«Être prêt» sıfat tamlaması futur simple'da «Je serai prêt» olur ve «dans dix minutes» ile tamamlanır."
+  },
+  {
+    "id": "A2.1-WO-020",
+    "subLevel": "A2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Geçen hafta sonu hiç dinlenmedim.» anlamındaki cümleyi kurun.",
+    "tokens": ["ne", "Je", "suis", "me", "pas", "reposé", "le", "week-end", "dernier", "."],
+    "correctOrder": ["Je", "ne", "me", "suis", "pas", "reposé", "le", "week-end", "dernier", "."],
+    "explanation": "Olumsuz dönüşlü fiilde «ne» zamirin önüne, «pas» ise yardımcı fiil «suis»nın hemen ardına gelir."
+  },
+  {
+    "id": "A2.1-MT-001",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mastar fiilleri düzensiz geçmiş zaman ortaçlarıyla (participe passé) eşleştirin.",
+    "pairs": [
+      { "left": "ouvrir", "right": "ouvert" },
+      { "left": "boire", "right": "bu" },
+      { "left": "écrire", "right": "écrit" },
+      { "left": "savoir", "right": "su" }
+    ],
+    "explanation": "Düzensiz fiillerin participe passé biçimleri ezberlenmelidir: ouvert, bu, écrit, su."
+  },
+  {
+    "id": "A2.1-MT-002",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Fiilleri futur simple (je) çekimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "être", "right": "je serai" },
+      { "left": "avoir", "right": "j'aurai" },
+      { "left": "aller", "right": "j'irai" },
+      { "left": "pouvoir", "right": "je pourrai" }
+    ],
+    "explanation": "Bu temel fiiller futur simple'da düzensiz kökler alır: ser-, aur-, ir-, pourr-."
+  },
+  {
+    "id": "A2.1-MT-003",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Zaman ifadelerini doğru Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "depuis deux heures", "right": "iki saattir (hâlâ sürüyor)" },
+      { "left": "il y a deux heures", "right": "iki saat önce" },
+      { "left": "dans deux heures", "right": "iki saat sonra" },
+      { "left": "pendant deux heures", "right": "iki saat boyunca (tamamlanmış süre)" }
+    ],
+    "explanation": "Fransızcada depuis, il y a, dans ve pendant zamanın yönünü ve sürekliliğini ayırt eder."
+  },
+  {
+    "id": "A2.1-MT-004",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümle başlangıçlarını uygun dolaysız nesne zamirli devamlarla eşleştirin.",
+    "pairs": [
+      { "left": "Tu achètes ce journal ?", "right": "Oui, je l'achète chaque matin." },
+      { "left": "Vous voyez cette montagne ?", "right": "Oui, nous la voyons très bien." },
+      { "left": "Tu prends ces valises ?", "right": "Oui, je les prends tout de suite." },
+      { "left": "Elle connaît Paul ?", "right": "Oui, elle le connaît depuis le lycée." }
+    ],
+    "explanation": "COD zamirleri yerine geçtikleri ismin cinsiyet, sayı ve ünlü durumuna göre le, la, l' veya les olur."
+  },
+  {
+    "id": "A2.1-MT-005",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Miktar ve kap ifadelerini en uygun yiyecek veya içeceklerle eşleştirin.",
+    "pairs": [
+      { "left": "une bouteille d'", "right": "eau minérale" },
+      { "left": "une tranche de", "right": "jambon" },
+      { "left": "un pot de", "right": "confiture" },
+      { "left": "une tasse de", "right": "thé vert" }
+    ],
+    "explanation": "Fransızcada yiyecek ve içecekler bouteille, tranche, pot ve tasse gibi kap/ölçü adlarıyla «de/d'» üzerinden bağlanır."
+  },
+  {
+    "id": "A2.1-MT-006",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Özne-fiil çiftlerini doğru passé composé biçimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Claire (tomber)", "right": "est tombée" },
+      { "left": "Les garçons (entrer)", "right": "sont entrés" },
+      { "left": "Mes amies (venir)", "right": "sont venues" },
+      { "left": "Lucas (rester)", "right": "est resté" }
+    ],
+    "explanation": "«Être» ile çekilen fiillerde ortaç öznenin cinsiyet ve sayısına göre -e, -s veya -es alır."
+  },
+  {
+    "id": "A2.1-MT-007",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Hava durumu ifadelerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Il y a du brouillard.", "right": "Sisli bir hava var." },
+      { "left": "Il fait un froid de canard.", "right": "Hava çok soğuk." },
+      { "left": "Il y a de l'orage.", "right": "Fırtına ve gök gürültüsü var." },
+      { "left": "Le ciel est nuageux.", "right": "Gökyüzü bulutlu." }
+    ],
+    "explanation": "Günlük hava durumu konuşmalarında «il fait», «il y a» ve «le ciel est» kalıpları yaygın kullanılır."
+  },
+  {
+    "id": "A2.1-MT-008",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tren istasyonu ve seyahat sorularını uygun yanıtlarla eşleştirin.",
+    "pairs": [
+      { "left": "De quel quai part le train ?", "right": "Du quai numéro quatre." },
+      { "left": "Le train a-t-il du retard ?", "right": "Oui, environ quinze minutes." },
+      { "left": "C'est un aller simple ?", "right": "Non, un aller-retour, s'il vous plaît." },
+      { "left": "À quelle heure arrivons-nous ?", "right": "À dix-huit heures précises." }
+    ],
+    "explanation": "Yolculuk sırasında peron (quai), gecikme (retard) ve gidiş-dönüş (aller-retour) temel kavramlardır."
+  },
+  {
+    "id": "A2.1-MT-009",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Geçmiş zaman cümle başlangıçlarını zaman mantığına göre tamamlayın.",
+    "pairs": [
+      { "left": "Je prenais ma douche", "right": "quand on a frappé à la porte." },
+      { "left": "Quand il était petit,", "right": "il avait peur du noir." },
+      { "left": "Hier soir à huit heures,", "right": "nous avons dîné au restaurant." },
+      { "left": "En ce moment,", "right": "il attend le bus depuis dix minutes." }
+    ],
+    "explanation": "Süren eylem imparfait, ani kesinti passé composé ve şu an devam eden süre şimdiki zaman + depuis ile kurulur."
+  },
+  {
+    "id": "A2.1-MT-010",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Seyahat ve konaklama sözcüklerini tanımlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "la carte d'embarquement", "right": "uçağa biniş kartı" },
+      { "left": "la consigne", "right": "istasyonda bavul emanet bölümü" },
+      { "left": "le guichet", "right": "bilet veya işlem gişesi" },
+      { "left": "la demi-pension", "right": "kahvaltı ve bir ana öğün içeren konaklama" }
+    ],
+    "explanation": "Günlük seyahat iletişiminde biniş kartı, emanet, gişe ve yarım pansiyon sık kullanılan terimlerdir."
+  },
+  {
+    "id": "A2.1-MT-011",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Restoran ve kafe diyaloglarını doğal yanıtlarla eşleştirin.",
+    "pairs": [
+      { "left": "Vous avez choisi ?", "right": "Oui, je vais prendre la soupe à l'oignon." },
+      { "left": "Comme dessert, que désirez-vous ?", "right": "Une tarte aux pommes, s'il vous plaît." },
+      { "left": "C'était délicieux, merci.", "right": "Je vous en prie, je vous apporte l'addition ?" },
+      { "left": "Avez-vous une table pour deux ?", "right": "Oui, près de la fenêtre, suivez-moi." }
+    ],
+    "explanation": "Restoranda sipariş verme, tatlı seçimi, hesap isteme ve masa talep etme kalıpları günlük iletişimin parçasıdır."
+  },
+  {
+    "id": "A2.1-MT-012",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Zıt anlamlı A2 sıfatlarını eşleştirin.",
+    "pairs": [
+      { "left": "bruyant", "right": "calme" },
+      { "left": "bon marché", "right": "cher" },
+      { "left": "lourd", "right": "léger" },
+      { "left": "étroit", "right": "large" }
+    ],
+    "explanation": "Gürültülü/sakin, ucuz/pahalı, ağır/hafif ve dar/geniş sıfatları günlük betimlemelerde temel zıtlıklardır."
+  },
+  {
+    "id": "A2.1-MT-013",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Miktar ifadelerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "beaucoup de", "right": "çok (fazla sayıda/miktarda)" },
+      { "left": "trop de", "right": "gereğinden fazla / aşırı" },
+      { "left": "assez de", "right": "yeterli miktarda" },
+      { "left": "un peu de", "right": "biraz (az miktarda)" }
+    ],
+    "explanation": "Miktar belirteçleri her zaman «de/d'» edatıyla bağlanır ve ölçüyü net biçimde ayırır."
+  },
+  {
+    "id": "A2.1-MT-014",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Alışveriş sorularını en uygun satış görevlisi yanıtlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Combien coûte ce pull ?", "right": "Il fait quarante-cinq euros." },
+      { "left": "Je peux l'essayer ?", "right": "Bien sûr, les cabines sont au fond." },
+      { "left": "Vous l'avez en taille M ?", "right": "Je vais vérifier en réserve." },
+      { "left": "Vous acceptez les chèques ?", "right": "Non, uniquement les cartes et les espèces." }
+    ],
+    "explanation": "Mağaza diyaloglarında fiyat sorma, deneme kabini isteme, beden sorma ve ödeme yöntemi temel kalıplardır."
+  },
+  {
+    "id": "A2.1-MT-015",
+    "subLevel": "A2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Günlük fiilleri en doğal isimlerle eşleştirin.",
+    "pairs": [
+      { "left": "manquer", "right": "le dernier métro" },
+      { "left": "faire", "right": "sa valise" },
+      { "left": "réserver", "right": "une chambre double" },
+      { "left": "perdre", "right": "ses clés" }
+    ],
+    "explanation": "«Manquer le métro» (metroyu kaçırmak) ve «faire sa valise» (bavul hazırlamak) sık kullanılan eşdizimlerdir."
+  },
+  {
+    "id": "A2.1-ES-001",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Hier soir,",
+      "mon frère",
+      "a venu",
+      "chez moi."
+    ],
+    "errorIndex": 2,
+    "correction": "est venu",
+    "explanation": "«Venir» hareket fiili passé composé'de «avoir» ile değil «être» yardımcı fiiliyle çekilir (est venu)."
+  },
+  {
+    "id": "A2.1-ES-002",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Nos cousines",
+      "sont arrivé",
+      "à la maison",
+      "avant midi."
+    ],
+    "errorIndex": 1,
+    "correction": "sont arrivées",
+    "explanation": "«Être» ile çekilen passé composé'de dişil çoğul özne «nos cousines» için ortaç «arrivées» şeklinde uyum alır."
+  },
+  {
+    "id": "A2.1-ES-003",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Nous avons",
+      "beaucoup des",
+      "livres français",
+      "dans notre salon."
+    ],
+    "errorIndex": 1,
+    "correction": "beaucoup de",
+    "explanation": "«Beaucoup» miktar zarfından sonra çoğul artikeli «des» kullanılmaz, doğrudan «de» gelir (beaucoup de)."
+  },
+  {
+    "id": "A2.1-ES-004",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "J'allerai",
+      "au marché",
+      "demain matin",
+      "avec ma mère."
+    ],
+    "errorIndex": 0,
+    "correction": "J'irai",
+    "explanation": "«Aller» fiilinin futur simple kökü düzensizdir; «allerai» yerine «j'irai» kullanılır."
+  },
+  {
+    "id": "A2.1-ES-005",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Je joue souvent",
+      "dans ce jardin",
+      "quand j'étais",
+      "encore petit."
+    ],
+    "errorIndex": 0,
+    "correction": "Je jouais souvent",
+    "explanation": "Geçmişteki alışkanlık «quand j'étais encore petit» ile birlikte fiil şimdiki zamanda değil imparfait'de (je jouais) olmalıdır."
+  },
+  {
+    "id": "A2.1-ES-006",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Cette lettre",
+      "est urgente,",
+      "je poste la",
+      "tout de suite."
+    ],
+    "errorIndex": 2,
+    "correction": "je la poste",
+    "explanation": "Dolaysız nesne zamiri «la» çekimli fiilin arkasına değil önüne gelir (je la poste)."
+  },
+  {
+    "id": "A2.1-ES-007",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Il est",
+      "parti pour Rome",
+      "en vacances",
+      "dans trois jours."
+    ],
+    "errorIndex": 3,
+    "correction": "il y a trois jours.",
+    "explanation": "Geçmiş zamanlı bir cümlede «üç gün önce» demek için gelecek edatı «dans» değil «il y a» kullanılır."
+  },
+  {
+    "id": "A2.1-ES-008",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Pendant que",
+      "j'ai dormi,",
+      "mon chien a aboyé",
+      "dans le couloir."
+    ],
+    "errorIndex": 1,
+    "correction": "je dormais,",
+    "explanation": "«Pendant que» ile süren arka plan eylemi passé composé değil imparfait (je dormais) olmalıdır."
+  },
+  {
+    "id": "A2.1-ES-009",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Avant de sortir,",
+      "ma sœur",
+      "a prendu",
+      "son parapluie."
+    ],
+    "errorIndex": 2,
+    "correction": "a pris",
+    "explanation": "«Prendre» fiilinin geçmiş zaman ortacı düzensizdir; «prendu» değil «pris» kullanılır."
+  },
+  {
+    "id": "A2.1-ES-010",
+    "subLevel": "A2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Dans cette boîte,",
+      "il reste",
+      "seulement",
+      "un peu des biscuits."
+    ],
+    "errorIndex": 3,
+    "correction": "un peu de biscuits.",
+    "explanation": "«Un peu» miktar ifadesi «des» yerine artikelsiz «de» alır (un peu de)."
+  },
+  {
+    "id": "A2.1-DR-001",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Oh non, j'ai oublié mon parapluie et il pleut très fort dehors ! »",
+    "prompt": "B kişisinin en doğal ve yardımcı yanıtı hangisidir?",
+    "options": [
+      "Attends une seconde, je vais te prêter le mien.",
+      "Je dormais quand il a neigé hier.",
+      "Il y a trop de soleil dans cette pièce.",
+      "Tu es parti en vacances il y a deux mois."
+    ],
+    "correctIndex": 0,
+    "explanation": "Şemsiyesini unutan birine anında çözüm sunan «Sana benimkini ödünç vereceğim» yanıtı duruma en uygundur."
+  },
+  {
+    "id": "A2.1-DR-002",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Dimanche dernier, nous voulions faire un pique-nique au bord du lac, mais pendant que nous préparions les sandwichs, un orage a éclaté. Finalement, nous sommes restés à la maison et nous avons joué aux cartes. »",
+    "prompt": "Metne göre arkadaşlar pazar gününü nasıl geçirmiştir?",
+    "options": [
+      "Göl kenarında uzun bir yürüyüş yapmışlardır.",
+      "Fırtına çıktığı için evde kalıp iskambil oynamışlardır.",
+      "Sandviç almayı unuttukları için restorana gitmişlerdir.",
+      "Yağmur altında piknik yapmışlardır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Metinde fırtına çıktığı için evde kalıp kâğıt oyunu oynadıkları (restés à la maison / joué aux cartes) belirtilmektedir."
+  },
+  {
+    "id": "A2.1-DR-003",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu as déjà lu ce livre sur l'histoire de Paris ? »",
+    "prompt": "B kişisinin «Evet, onu geçen ay okudum.» anlamındaki doğal yanıtı hangisidir?",
+    "options": [
+      "Oui, je le lirai il y a un mois.",
+      "Non, j'ai beaucoup des livres.",
+      "Oui, je l'ai lu le mois dernier.",
+      "Oui, je suis lu ce livre hier."
+    ],
+    "correctIndex": 2,
+    "explanation": "«Le livre» eril nesne için «l'» zamiri kullanılır ve tamamlanmış geçmiş zaman «ai lu» ile «le mois dernier» uyumludur."
+  },
+  {
+    "id": "A2.1-DR-004",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Salut Thomas, je suis au supermarché. Nous avons assez de fromage et de tomates, mais il reste seulement un peu de café. Est-ce que j'en achète deux paquets ? » — Camille",
+    "prompt": "Camille'in mesajına göre evde hangisi az kalmıştır?",
+    "options": [
+      "Peynir",
+      "Domates",
+      "Ekmek",
+      "Kahve"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mesajda yeterince peynir ve domates olduğu, yalnızca biraz kahve kaldığı (seulement un peu de café) yazmaktadır."
+  },
+  {
+    "id": "A2.1-DR-005",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Quels sont vos projets pour les vacances d'été ? »",
+    "prompt": "B kişisinin gelecek planını anlatan en doğal yanıt hangisidir?",
+    "options": [
+      "Nous irons en Bretagne et nous resterons deux semaines près de la mer.",
+      "Nous sommes allés à Nice il y a deux ans.",
+      "Il pleuvait beaucoup quand je suis sorti.",
+      "J'ai pris trop de bagages hier."
+    ],
+    "correctIndex": 0,
+    "explanation": "Yaz tatili planı sorulduğunda gelecek zaman (futur simple: irons, resterons) ile verilen yanıt en doğaldır."
+  },
+  {
+    "id": "A2.1-DR-006",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Annonce SNCF : Le TGV 6204 à destination de Marseille partira du quai B au lieu du quai D dans dix minutes. »",
+    "prompt": "Bu duyuruya göre yolcular ne yapmalıdır?",
+    "options": [
+      "Tren iptal olduğu için gişeye gitmelidir.",
+      "D peronu yerine B peronuna geçmelidir.",
+      "Trenin kalkması için iki saat beklemelidir.",
+      "Biletlerini başka bir güne değiştirmelidir."
+    ],
+    "correctIndex": 1,
+    "explanation": "Duyuruda trenin D peronu yerine (au lieu du quai D) B peronundan on dakika içinde kalkacağı belirtilmiştir."
+  },
+  {
+    "id": "A2.1-DR-007",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Pourquoi tu n'as pas répondu à mon appel à seize heures ? »",
+    "prompt": "B kişisinin geçmişteki durumu açıklayan en mantıklı yanıtı hangisidir?",
+    "options": [
+      "Je ferai les courses demain matin.",
+      "J'habite ici depuis trois ans.",
+      "Désolé, je conduisais sur l'autoroute et je n'ai pas entendu le téléphone.",
+      "Nous irons au cinéma dans une heure."
+    ],
+    "correctIndex": 2,
+    "explanation": "Belirli bir saatte telefonun neden açılmadığını açıklarken süren eylem imparfait (conduisais) ve passé composé kullanılır."
+  },
+  {
+    "id": "A2.1-DR-008",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Quand Léa est arrivée à l'hôtel, sa chambre n'était pas encore prête. Elle a donc laissé sa valise à la réception et elle est sortie visiter le quartier. »",
+    "prompt": "Léa otele vardığında ne yapmıştır?",
+    "options": [
+      "Hemen odasına çıkıp uyumuştur.",
+      "Odası hazır olmadığı için başka bir otele geçmiştir.",
+      "Resepsiyon görevlisini bir saat beklemiştir.",
+      "Bavulunu resepsiyona bırakıp mahalleyi gezmeye çıkmıştır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Metinde bavulunu resepsiyona bırakıp (laissé sa valise) çevreyi gezmeye çıktığı (sortie visiter) açıkça belirtilmektedir."
+  },
+  {
+    "id": "A2.1-DR-009",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Depuis combien de temps est-ce que tu joues du piano ? »",
+    "prompt": "B kişisinin en doğru yanıtı hangisidir?",
+    "options": [
+      "Je joue du piano depuis cinq ans.",
+      "J'ai joué du piano dans cinq ans.",
+      "Je jouerai du piano il y a cinq ans.",
+      "Je joue du piano il y a cinq ans."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Ne kadar zamandır» (depuis combien de temps) sorusuna şimdiki zaman ve «depuis» ile yanıt verilir."
+  },
+  {
+    "id": "A2.1-DR-010",
+    "subLevel": "A2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Quand j'étais collégien, je prenais le bus tous les matins avec mon meilleur ami Karim. Il faisait souvent froid en janvier, alors nous portions de gros manteaux. »",
+    "prompt": "Bu parçadan hangisi çıkarılabilir?",
+    "options": [
+      "Konuşmacı ortaokulda okula her gün yürüyerek giderdi.",
+      "Konuşmacı ile Karim ortaokulda her sabah birlikte otobüse binerdi.",
+      "Ocak aylarında hava her zaman çok sıcaktı.",
+      "Karim geçen hafta yeni bir palto satın aldı."
+    ],
+    "correctIndex": 1,
+    "explanation": "İmparfait kipindeki anlatımda konuşmacının en iyi arkadaşı Karim ile her sabah otobüse bindiği ifade edilmektedir."
+  }
+]

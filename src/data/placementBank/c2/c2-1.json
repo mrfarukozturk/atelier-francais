@@ -1,0 +1,2135 @@
+[
+  {
+    "id": "C2.1-MC-001",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Son ton ___ ne laissait aucune place au doute ni à la moindre objection de l'auditoire.",
+    "options": [
+      "péremptoire",
+      "sibyllin",
+      "apocryphe",
+      "timoré"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Péremptoire » itiraza veya şüpheye yer bırakmayan, kesin ve otoriter tonu ifade eder."
+  },
+  {
+    "id": "C2.1-MC-002",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le gouverneur ordonna que la frontière ___ sur-le-champ fermée aux convois étrangers.",
+    "options": [
+      "fut",
+      "fût",
+      "fuit",
+      "ferait"
+    ],
+    "correctIndex": 1,
+    "explanation": "Geçmiş zamanlı (ordonna) yan cümlede edebî uyum gereği « être » fiilinin subjonctif imparfait çekimi « fût » kullanılır."
+  },
+  {
+    "id": "C2.1-MC-003",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Les propos ___ de l'oracle prêtaient à trois interprétations contradictoires.",
+    "options": [
+      "obvies",
+      "prolixes",
+      "sibyllins",
+      "péremptoires"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Sibyllin » bilerek muğlak, kehanetvari ve birden çok yoruma açık ifadeler için kullanılır."
+  },
+  {
+    "id": "C2.1-MC-004",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "___ renoncer à une part de ses prérogatives, le conseil ne céderait point sur ce principe.",
+    "options": [
+      "Fussent-ils",
+      "Eût-il",
+      "Dussent-ils",
+      "Dût-il"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tekil özne « le conseil » ile devrik ödünlü yapı « dût-il + mastar » (-mek zorunda kalsa bile) kurulur."
+  },
+  {
+    "id": "C2.1-MC-005",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Les historiens ont vite établi que cette correspondance attribuée à Pascal était en réalité ___.",
+    "options": [
+      "apocryphe",
+      "laconique",
+      "obvie",
+      "irréfragable"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Apocryphe » bir yazara atfedildiği hâlde gerçekliği kanıtlanamamış, uydurma veya sahte eserleri tanımlar."
+  },
+  {
+    "id": "C2.1-MC-006",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Encore ___ qu'il nous avertît de son départ avant la levée de la séance.",
+    "options": [
+      "eut-il fallu",
+      "aurait-il fallu",
+      "eût-il fallu",
+      "fallût-il"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Encore eût-il fallu que + subjonctif imparfait » kalıbı geçmişte gerçekleşmemiş zorunlu bir koşulu bildirir."
+  },
+  {
+    "id": "C2.1-MC-007",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Contrairement aux discours ___ de ses prédécesseurs, son allocution ne dura que quatre minutes.",
+    "options": [
+      "laconiques",
+      "prolixes",
+      "concis",
+      "elliptiques"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Prolixe » gereğinden fazla uzun, ayrıntılara boğulmuş ve sözü uzatan anlatım için kullanılır."
+  },
+  {
+    "id": "C2.1-MC-008",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il n'y avait aucun indice qui ___ étayer une accusation aussi grave.",
+    "options": [
+      "pût-il",
+      "put",
+      "puisse",
+      "pût"
+    ],
+    "correctIndex": 3,
+    "explanation": "Olumsuz geçmiş öncül (n'y avait aucun indice) ardındaki ilgi cümlesi edebî dilde subjonctif imparfait « pût » alır."
+  },
+  {
+    "id": "C2.1-MC-009",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sous des dehors rigoureux, ce raisonnement repose sur une analogie ___ qui masque une pétition de principe.",
+    "options": [
+      "péremptoire",
+      "obvie",
+      "fallacieuse",
+      "laconique"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Fallacieux / fallacieuse » ilk bakışta ikna edici görünüp aslında mantıksal olarak yanıltıcı olan akıl yürütmeleri niteler."
+  },
+  {
+    "id": "C2.1-MC-010",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "___ de l'issue du scrutin, la réforme institutionnelle demeurera à l'ordre du jour.",
+    "options": [
+      "Quoi qu'il en soit",
+      "Quoiqu'il en soit",
+      "Quand bien même",
+      "Si tant est"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Her ne olursa olsun » anlamına gelen kalıp ifade ayrı yazılan « Quoi qu'il en soit » biçimindedir."
+  },
+  {
+    "id": "C2.1-MC-011",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Quand bien même la cour ___ ce recours, la jurisprudence antérieure resterait applicable.",
+    "options": [
+      "rejetterait-elle",
+      "rejetterait",
+      "rejette",
+      "rejetât"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Quand bien même » bağlacı özne devrikligi olmadan doğrudan conditionnel kipi (« rejetterait ») ile kullanılır."
+  },
+  {
+    "id": "C2.1-MC-012",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Plutôt que de se perdre en commentaires, le général envoya un télégramme ___ : « Tenir coûte que coûte. »",
+    "options": [
+      "prolixe",
+      "dithyrambique",
+      "redondant",
+      "laconique"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Laconique » az sözle çok şey anlatan, son derece kısa ve özlü ifade tarzını belirtir."
+  },
+  {
+    "id": "C2.1-MC-013",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "S'il eût pressenti la trahison de son lieutenant, il n'___ point signé ce traité.",
+    "options": [
+      "eût",
+      "eut",
+      "aurait",
+      "ait"
+    ],
+    "correctIndex": 0,
+    "explanation": "« S'il eût pressenti » koşuluna koşut temel cümlede edebî conditionnel passé 2e forme (« n'eût point signé ») tercih edilir."
+  },
+  {
+    "id": "C2.1-MC-014",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Une vérité aussi ___ ne méritait assurément pas trois pages de démonstration superflue.",
+    "options": [
+      "absconse",
+      "sibylline",
+      "obvie",
+      "hermétique"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Obvie » akıl yürütmeye bile gerek bırakmayacak kadar açık, besbelli olan gerçekleri ifade eder."
+  },
+  {
+    "id": "C2.1-MC-015",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Il faut relire ces archives avec rigueur, ___ pour dissiper les légendes tenaces.",
+    "options": [
+      "ne fut-ce que",
+      "quand bien même",
+      "à moins que",
+      "ne fût-ce que"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Sırf ... için bile olsa » anlamındaki kalıpta « être » fiilinin subjonctif imparfait biçimi « ne fût-ce que » şapkalı yazılır."
+  },
+  {
+    "id": "C2.1-MC-016",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le chancelier craignait que les délégués ne ___ pas à s'accorder avant minuit.",
+    "options": [
+      "parvînssent",
+      "parvinssent",
+      "parviennent",
+      "parviendraient"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subjonctif imparfait 3. çoğul şahıs çekiminde « ^ » işareti bulunmaz: doğru yazım « parvinssent » biçimindedir."
+  },
+  {
+    "id": "C2.1-MC-017",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Son essai est d'une prose si ___ que même les spécialistes peinent à en démêler la thèse centrale.",
+    "options": [
+      "absconse",
+      "limpide",
+      "obvie",
+      "lapidaire"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Abscons / absconse » aşırı karmaşık, anlaşılması güç ve derinliği nedeniyle kapalı kalan metinleri tanımlar."
+  },
+  {
+    "id": "C2.1-MC-018",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bien qu'elle ___ longtemps hésité, la doyenne finit par ratifier le règlement intérieur.",
+    "options": [
+      "eut",
+      "ait",
+      "eût",
+      "avait"
+    ],
+    "correctIndex": 2,
+    "explanation": "Geçmişteki eylemden önceki bir tereddüdü aktaran « bien que » yan cümlesi edebî dilde subjonctif plus-que-parfait (« eût hésité ») alır."
+  },
+  {
+    "id": "C2.1-MC-019",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cette chronique ___ encense le nouveau recueil sans émettre la moindre réserve critique.",
+    "options": [
+      "acerbe",
+      "dithyrambique",
+      "caustique",
+      "laconique"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Dithyrambique » aşırı coşkulu, ölçüsüz övgülerle dolu eleştiri veya yazı anlamına gelir."
+  },
+  {
+    "id": "C2.1-MC-020",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "___ connu l'ampleur réelle du déficit, l'assemblée n'aurait jamais voté cette dotation.",
+    "options": [
+      "Fût-elle",
+      "Aurait-elle",
+      "Eut-elle",
+      "Eût-elle"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Si elle avait connu » yerine kullanılan devrik edebî koşul cümlesi « Eût-elle connu » biçiminde kurulur."
+  },
+  {
+    "id": "C2.1-MC-021",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le procureur prononça un ___ implacable contre les auteurs de la fraude fiscale.",
+    "options": [
+      "réquisitoire",
+      "panégyrique",
+      "épilogue",
+      "palimpseste"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Réquisitoire » savcının suçlama konuşması ve mecazen sert, tavizsiz eleştiri metni demektir."
+  },
+  {
+    "id": "C2.1-MC-022",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le souverain refusa qu'on ___ une seule ligne de son testament politique.",
+    "options": [
+      "retranchat",
+      "retranchât",
+      "retrancha",
+      "retranchait"
+    ],
+    "correctIndex": 1,
+    "explanation": "1. grup (-er) fiillerin subjonctif imparfait 3. tekil şahıs çekimi « -ât » ekiyle biter: « retranchât »."
+  },
+  {
+    "id": "C2.1-MC-023",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Malgré ses promesses de transparence, le cabinet multiplia les ___ pour différer la publication de l'audit.",
+    "options": [
+      "panacées",
+      "truismes",
+      "atermoiements",
+      "apories"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Atermoiement » karar veya eylemi sürekli erteleme, oyalama taktiği anlamına gelir."
+  },
+  {
+    "id": "C2.1-MC-024",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Dire que « l'eau mouille » ou que « la mort est inéluctable » relève du pur ___.",
+    "options": [
+      "paradoxe",
+      "néologisme",
+      "solécisme",
+      "truisme"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Truisme » söylenmesine gerek olmayacak kadar bilinen, basmakalıp ve aşikâr gerçektir."
+  },
+  {
+    "id": "C2.1-MC-025",
+    "subLevel": "C2.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Avant que le messager ne ___, la garnison avait déjà évacué la citadelle.",
+    "options": [
+      "parvint",
+      "parvînt",
+      "parvienne",
+      "parvenait"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Avant que » bağlacından sonra ana fiil geçmişteyken edebî uyum « parvînt » (subjonctif imparfait) gerektirir."
+  },
+  {
+    "id": "C2.1-FB-001",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le doyen souhaitait que la séance ___ (être — subjonctif imparfait, 3. tekil şahıs) ajournée sans délai.",
+    "acceptedAnswers": [
+      "fût"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Être » fiilinin subjonctif imparfait 3. tekil şahıs çekimi düzeltme şapkalı « fût » biçimindedir."
+  },
+  {
+    "id": "C2.1-FB-002",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il fallut attendre l'aube avant que le jury ne ___ (rendre — subjonctif imparfait, 3. tekil şahıs) son arrêt.",
+    "acceptedAnswers": [
+      "rendît"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Rendre » fiilinin subjonctif imparfait 3. tekil şahıs çekimi « rendît » olarak yazılır."
+  },
+  {
+    "id": "C2.1-FB-003",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Sa réponse, volontairement ___ (muğlak, kehanetvari — 's' ile başlayan dişil tekil sıfat), déconcerta les journalistes.",
+    "acceptedAnswers": [
+      "sibylline"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dişil tekil isim « réponse » ile uyumlu sıfat « sibylline » (belirsiz, bilmecemsi) olur."
+  },
+  {
+    "id": "C2.1-FB-004",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "On ___ (dire — conditionnel passé 2e forme, 3. tekil şahıs « on » ile) une cathédrale engloutie sous les brumes.",
+    "acceptedAnswers": [
+      "eût dit"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Edebî « on eût dit » kalıbı (sanki ... denebilirdi) conditionnel passé 2e forme ile kurulur."
+  },
+  {
+    "id": "C2.1-FB-005",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (devrik kalıp: être + ce, « bir anlık bile olsa ») un bref instant, je voudrais consulter le manuscrit original.",
+    "acceptedAnswers": [
+      "Fût-ce"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Fût-ce » kısaçası tekil ve çoğul isimlerin önünde « ... bile olsa » anlamında değişmez biçimde kullanılır."
+  },
+  {
+    "id": "C2.1-FB-006",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le président rejeta la motion d'un geste ___ (kesin, itiraz kabul etmeyen — 'p' ile başlayan eril tekil sıfat).",
+    "acceptedAnswers": [
+      "péremptoire"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Péremptoire » kesin, tartışmaya kapalı anlamında her iki cinste de aynı yazılan bir sıfattır."
+  },
+  {
+    "id": "C2.1-FB-007",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je ne croyais pas qu'il ___ (falloir — subjonctif plus-que-parfait, 3. tekil şahıs) tant de ténacité pour aboutir.",
+    "acceptedAnswers": [
+      "eût fallu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Falloir » fiilinin subjonctif plus-que-parfait çekimi « eût fallu » biçimindedir."
+  },
+  {
+    "id": "C2.1-FB-008",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (devrik ödünlü yapı: devoir + il) y perdre son siège, le sénateur maintiendrait son veto.",
+    "acceptedAnswers": [
+      "Dût-il"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Dût-il + mastar » (kaybetmek pahasına da olsa) resmi devrik ödün cümlesinin başını kurar."
+  },
+  {
+    "id": "C2.1-FB-009",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce document prétendument médiéval fut déclaré ___ (sahte, uydurma — 'a' ile başlayan sıfat) par les paléographes.",
+    "acceptedAnswers": [
+      "apocryphe"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Apocryphe » özgünlüğü sahte çıkan metin ve belgeler için kullanılan akademik sıfattır."
+  },
+  {
+    "id": "C2.1-FB-010",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "S'il m'eût consulté à temps, je lui ___ (éviter — conditionnel passé 2e forme, 1. tekil şahıs) cette bévue.",
+    "acceptedAnswers": [
+      "eusse évité"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Je » öznesi ile « éviter » fiilinin conditionnel passé 2e forme çekimi « eusse évité » olur."
+  },
+  {
+    "id": "C2.1-FB-011",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Un raisonnement ___ (yanıltıcı, aldatıcı — 'f' ile başlayan eril tekil sıfat) séduit souvent par son apparence logique.",
+    "acceptedAnswers": [
+      "fallacieux"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Eril tekil « raisonnement » ile uyumlu « fallacieux » aldatıcı veya safsata içeren anlamına gelir."
+  },
+  {
+    "id": "C2.1-FB-012",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "L'archiviste veillait à ce que nulle pièce ne ___ (disparaître — subjonctif imparfait, 3. tekil şahıs) du fonds.",
+    "acceptedAnswers": [
+      "disparût"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Disparaître » fiilinin subjonctif imparfait 3. tekil şahıs çekimi « disparût » biçimindedir."
+  },
+  {
+    "id": "C2.1-FB-013",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Loin de se montrer ___ (geveze, sözü uzatan — 'p' ile başlayan sıfat), l'orateur condensa sa thèse en trois axiomes.",
+    "acceptedAnswers": [
+      "prolixe"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Prolixe » gereğinden fazla uzun konuşan veya yazan kişileri ve metinleri niteleyen sıfattır."
+  },
+  {
+    "id": "C2.1-FB-014",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (bağlaç öbeği: « her ne olursa olsun » — iki ayrı sözcükle başlayan kalıp), la réforme ne saurait être différée.",
+    "acceptedAnswers": [
+      "Quoi qu'il en soit"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Quoi qu'il en soit » kalıbında « quoi » ve « qu'il » mutlaka ayrı yazılır."
+  },
+  {
+    "id": "C2.1-FB-015",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Quoique ses collègues l'___ (avertir — subjonctif plus-que-parfait, 3. çoğul şahıs), il persista dans son erreur.",
+    "acceptedAnswers": [
+      "eussent averti"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Ils/ses collègues » öznesi ile subjonctif plus-que-parfait « eussent averti » şapkasız yazılır."
+  },
+  {
+    "id": "C2.1-FB-016",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Dans ce billet ___ (kısa ve öz, az sözlü — 'l' ile başlayan sıfat), l'éditeur se borne à un seul adverbe.",
+    "acceptedAnswers": [
+      "laconique"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Laconique » kısa, özlü ve süssüz anlatımı tanımlar."
+  },
+  {
+    "id": "C2.1-FB-017",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il exigea que les deux secrétaires ___ (tenir — subjonctif imparfait, 3. çoğul şahıs) le registre à jour.",
+    "acceptedAnswers": [
+      "tinssent"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Tenir » fiilinin subjonctif imparfait 3. çoğul şahıs çekimi « tinssent » biçimindedir."
+  },
+  {
+    "id": "C2.1-FB-018",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Une conséquence si ___ (apaçık, ilk bakışta belli — 'o' ile başlayan sıfat) n'appelle aucune exégèse.",
+    "acceptedAnswers": [
+      "obvie"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Obvie » kendini doğrudan gösteren, apaçık anlamındaki nadir edebî sıfattır."
+  },
+  {
+    "id": "C2.1-FB-019",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Bien qu'elle ___ (pouvoir — subjonctif imparfait, 3. tekil şahıs) invoquer la prescription, elle préféra plaider au fond.",
+    "acceptedAnswers": [
+      "pût"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Pouvoir » fiilinin subjonctif imparfait 3. tekil şahıs biçimi « pût » şeklindedir."
+  },
+  {
+    "id": "C2.1-FB-020",
+    "subLevel": "C2.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (ödün bağlacı: « olsa bile », conditionnel kipi yöneten üç sözcüklü kalıp) l'opposition voterait contre, le décret passerait.",
+    "acceptedAnswers": [
+      "Quand bien même"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Quand bien même » ardından daima conditionnel kipi alarak « ... bile olsa » anlamını verir."
+  },
+  {
+    "id": "C2.1-WO-001",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak devrik ödünlü cümleyi kurun (İtibarını yitirmek pahasına da olsa gerçeği susmayacaktı).",
+    "tokens": [
+      "y",
+      "Dût-il",
+      ".",
+      "sa",
+      "taire",
+      ",",
+      "perdre",
+      "la",
+      "il",
+      "ne",
+      "vérité",
+      "réputation",
+      "pouvait"
+    ],
+    "correctOrder": [
+      "Dût-il",
+      "y",
+      "perdre",
+      "sa",
+      "réputation",
+      ",",
+      "il",
+      "ne",
+      "pouvait",
+      "taire",
+      "la",
+      "vérité",
+      "."
+    ],
+    "explanation": "« Dût-il + mastar » devrik ödün cümlesi cümle başında yer alır ve temel cümlede yargı devam eder."
+  },
+  {
+    "id": "C2.1-WO-002",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî koşul cümlesini oluşturun (Daha erken gelmiş olsaydı, felaketi önleyebilirdi).",
+    "tokens": [
+      "plus",
+      "Fût-il",
+      "la",
+      "tôt",
+      ".",
+      ",",
+      "venu",
+      "pu",
+      "il",
+      "catastrophe",
+      "eût",
+      "conjurer"
+    ],
+    "correctOrder": [
+      "Fût-il",
+      "venu",
+      "plus",
+      "tôt",
+      ",",
+      "il",
+      "eût",
+      "pu",
+      "conjurer",
+      "la",
+      "catastrophe",
+      "."
+    ],
+    "explanation": "« Venir » fiili « être » yardımcı fiilini aldığından edebî devrik koşul « Fût-il venu » biçiminde kurulur, temel cümle ise « il eût pu + mastar » ile devam eder."
+  },
+  {
+    "id": "C2.1-WO-003",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak anlamlı bir cümle kurun (Her ne olursa olsun, antlaşma bağlayıcılığını korur).",
+    "tokens": [
+      "obligatoire",
+      "en",
+      ",",
+      "demeure",
+      "traité",
+      "Quoi",
+      ".",
+      "le",
+      "qu'il",
+      "soit",
+      "caractère",
+      "du"
+    ],
+    "correctOrder": [
+      "Quoi",
+      "qu'il",
+      "en",
+      "soit",
+      ",",
+      "le",
+      "caractère",
+      "obligatoire",
+      "du",
+      "traité",
+      "demeure",
+      "."
+    ],
+    "explanation": "« Quoi qu'il en soit » giriş öbeğinin ardından özne « le caractère obligatoire du traité » ve fiil « demeure » gelir."
+  },
+  {
+    "id": "C2.1-WO-004",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Bir anlığına bile olsa bu el yazmasını incelemek isterdim).",
+    "tokens": [
+      "voudrais",
+      "manuscrit",
+      "ce",
+      "instant",
+      ".",
+      "Fût-ce",
+      "un",
+      ",",
+      "je",
+      "examiner"
+    ],
+    "correctOrder": [
+      "Fût-ce",
+      "un",
+      "instant",
+      ",",
+      "je",
+      "voudrais",
+      "examiner",
+      "ce",
+      "manuscrit",
+      "."
+    ],
+    "explanation": "« Fût-ce un instant » (... bir anlığına bile olsa) cümle başında devrik ödün öbeği oluşturur."
+  },
+  {
+    "id": "C2.1-WO-005",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî cümleyi kurun (Bunun için tanıkların önceden uyarılması gerekirdi).",
+    "tokens": [
+      "prévenus",
+      "fallu",
+      "eût-il",
+      "témoins",
+      "Encore",
+      ".",
+      "fussent",
+      "les",
+      "que"
+    ],
+    "correctOrder": [
+      "Encore",
+      "eût-il",
+      "fallu",
+      "que",
+      "les",
+      "témoins",
+      "fussent",
+      "prévenus",
+      "."
+    ],
+    "explanation": "« Encore eût-il fallu que » kalıbı geçmişteki edilgen yan cümlede « fussent prévenus » yapısını yönetir."
+  },
+  {
+    "id": "C2.1-WO-006",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Kanıtları reddetse bile karar değişmeyecektir).",
+    "tokens": [
+      "les",
+      "Quand",
+      ",",
+      "l'arrêt",
+      "même",
+      "il",
+      ".",
+      "bien",
+      "récuserait",
+      "changerait",
+      "ne",
+      "preuves",
+      "point"
+    ],
+    "correctOrder": [
+      "Quand",
+      "bien",
+      "même",
+      "il",
+      "récuserait",
+      "les",
+      "preuves",
+      ",",
+      "l'arrêt",
+      "ne",
+      "changerait",
+      "point",
+      "."
+    ],
+    "explanation": "« Quand bien même » bağlacından sonra özne-yüklem sırası bozulmaz ve fiil conditionnel kipinde çekilir."
+  },
+  {
+    "id": "C2.1-WO-007",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî cümleyi oluşturun (Komiser kimsenin salondan ayrılmamasını buyurdu).",
+    "tokens": [
+      "que",
+      "salle",
+      "Le",
+      "commissaire",
+      "la",
+      "ne",
+      ".",
+      "quittât",
+      "exigea",
+      "personne"
+    ],
+    "correctOrder": [
+      "Le",
+      "commissaire",
+      "exigea",
+      "que",
+      "personne",
+      "ne",
+      "quittât",
+      "la",
+      "salle",
+      "."
+    ],
+    "explanation": "Geçmiş zamanlı « exigea » ardından gelen « personne ne quittât » yan cümlesi subjonctif imparfait kullanır."
+  },
+  {
+    "id": "C2.1-WO-008",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Onun böylesine aldatıcı bir savı öne sürmesi şaşırtıcıydı).",
+    "tokens": [
+      "qu'il",
+      ".",
+      "Il",
+      "un",
+      "si",
+      "avançât",
+      "argument",
+      "fallacieux",
+      "surprenant",
+      "était"
+    ],
+    "correctOrder": [
+      "Il",
+      "était",
+      "surprenant",
+      "qu'il",
+      "avançât",
+      "un",
+      "argument",
+      "si",
+      "fallacieux",
+      "."
+    ],
+    "explanation": "« Il était surprenant que » öznel değerlendirme kalıbı edebî dilde « avançât » çekimini gerektirir."
+  },
+  {
+    "id": "C2.1-WO-009",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî cümleyi kurun (Sırf kuşkuları gidermek için bile olsa bu tutanağı yayımlamak gerekir).",
+    "tokens": [
+      "ce",
+      "publier",
+      "ne",
+      "que",
+      ".",
+      "procès-verbal",
+      "doutes",
+      "convient",
+      "de",
+      "fût-ce",
+      "dissiper",
+      "pour",
+      "les",
+      "Il"
+    ],
+    "correctOrder": [
+      "Il",
+      "convient",
+      "de",
+      "publier",
+      "ce",
+      "procès-verbal",
+      "ne",
+      "fût-ce",
+      "que",
+      "pour",
+      "dissiper",
+      "les",
+      "doutes",
+      "."
+    ],
+    "explanation": "« Il convient de... » gereklilik girişinin ardından « ne fût-ce que pour... » amaç öbeği gelir."
+  },
+  {
+    "id": "C2.1-WO-010",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Birkaç satır dışında bu mektup uydurmadır).",
+    "tokens": [
+      ",",
+      "cette",
+      "quelques",
+      "épître",
+      "apocryphe",
+      ".",
+      "est",
+      "lignes",
+      "Hormis"
+    ],
+    "correctOrder": [
+      "Hormis",
+      "quelques",
+      "lignes",
+      ",",
+      "cette",
+      "épître",
+      "est",
+      "apocryphe",
+      "."
+    ],
+    "explanation": "« Hormis » edatı ile başlayan istisna öbeği virgülle ayrılır ve ana yargı onu izler."
+  },
+  {
+    "id": "C2.1-WO-011",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî cümleyi kurun (Mecburen susmak zorunda kalsalar da boyun eğmediler).",
+    "tokens": [
+      "se",
+      "point",
+      "ils",
+      "Dussent-ils",
+      ",",
+      "ne",
+      "taire",
+      ".",
+      "cèderaient"
+    ],
+    "correctOrder": [
+      "Dussent-ils",
+      "se",
+      "taire",
+      ",",
+      "ils",
+      "ne",
+      "cèderaient",
+      "point",
+      "."
+    ],
+    "explanation": "Çoğul özneli « Dussent-ils se taire » devrik yapısı conditionnel kipiyle uyumlu bir temel cümleye bağlanır."
+  },
+  {
+    "id": "C2.1-WO-012",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak anlamlı cümleyi oluşturun (Öyle kesin bir üslupla konuştu ki kimse itiraz etmedi).",
+    "tokens": [
+      "péremptoire",
+      "répliqua",
+      "que",
+      "Il",
+      "nul",
+      "si",
+      ".",
+      "parla",
+      "ne",
+      "d'un",
+      "ton"
+    ],
+    "correctOrder": [
+      "Il",
+      "parla",
+      "d'un",
+      "ton",
+      "si",
+      "péremptoire",
+      "que",
+      "nul",
+      "ne",
+      "répliqua",
+      "."
+    ],
+    "explanation": "« D'un ton si péremptoire que... » sonuç cümleciğinde edebî olumsuzluk zamiri « nul ne » kullanılır."
+  },
+  {
+    "id": "C2.1-WO-013",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Yazarın bu derece muğlak kalması okuru şaşırtıyordu).",
+    "tokens": [
+      "l'auteur",
+      "sibyllin",
+      "déroutait",
+      "lecteur",
+      "demeurât",
+      "le",
+      ".",
+      "Que",
+      "aussi"
+    ],
+    "correctOrder": [
+      "Que",
+      "l'auteur",
+      "demeurât",
+      "aussi",
+      "sibyllin",
+      "déroutait",
+      "le",
+      "lecteur",
+      "."
+    ],
+    "explanation": "« Que + subjonctif imparfait » cümle başında özne yan cümlesi olarak « déroutait » fiiline bağlanır."
+  },
+  {
+    "id": "C2.1-WO-014",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî cümleyi kurun (Tehlikeyi bilmiş olsaydık, bu sefere hiç çıkmazdık).",
+    "tokens": [
+      "ce",
+      "péril",
+      ",",
+      "point",
+      "entrepris",
+      "le",
+      ".",
+      "Eussions-nous",
+      "n'eussions",
+      "connu",
+      "voyage",
+      "nous"
+    ],
+    "correctOrder": [
+      "Eussions-nous",
+      "connu",
+      "le",
+      "péril",
+      ",",
+      "nous",
+      "n'eussions",
+      "point",
+      "entrepris",
+      "ce",
+      "voyage",
+      "."
+    ],
+    "explanation": "Devrik « Eussions-nous connu » edebî koşul cümlesinde temel cümle « nous n'eussions point entrepris » biçiminde kurulur."
+  },
+  {
+    "id": "C2.1-WO-015",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Yargıç her türlü dolambaçlı ertelemeyi reddetti).",
+    "tokens": [
+      "écarta",
+      "magistrat",
+      ".",
+      "atermoiement",
+      "Le",
+      "tout",
+      "dilatoire"
+    ],
+    "correctOrder": [
+      "Le",
+      "magistrat",
+      "écarta",
+      "tout",
+      "atermoiement",
+      "dilatoire",
+      "."
+    ],
+    "explanation": "Fransızcada tanımlık olmadan « tout + tekil ad » öbeği « her türlü ... » anlamını taşır."
+  },
+  {
+    "id": "C2.1-WO-016",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî cümleyi kurun (Büyükelçi kısa ve öz konuşmakla birlikte mesajını açıkça verdi).",
+    "tokens": [
+      "fût",
+      "laconique",
+      "clairement",
+      "se",
+      "Bien",
+      ",",
+      "l'ambassadeur",
+      "comprendre",
+      "qu'il",
+      "fit",
+      "."
+    ],
+    "correctOrder": [
+      "Bien",
+      "qu'il",
+      "fût",
+      "laconique",
+      ",",
+      "l'ambassadeur",
+      "se",
+      "fit",
+      "clairement",
+      "comprendre",
+      "."
+    ],
+    "explanation": "« Bien qu'il fût laconique » ödün yan cümlesini « l'ambassadeur se fit clairement comprendre » temel cümlesi izler."
+  },
+  {
+    "id": "C2.1-WO-017",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak devrik edebî cümleyi oluşturun (Hiçbir belge bu iddiayı doğrulayamamıştı).",
+    "tokens": [
+      "allégation",
+      "cette",
+      "document",
+      "corroborer",
+      "Nul",
+      "n'avait",
+      ".",
+      "pu"
+    ],
+    "correctOrder": [
+      "Nul",
+      "document",
+      "n'avait",
+      "pu",
+      "corroborer",
+      "cette",
+      "allégation",
+      "."
+    ],
+    "explanation": "Belgisiz sıfat « nul » tanımlık olmaksızın isimle birleşir ve « ne » ile tam olumsuzluk kurar."
+  },
+  {
+    "id": "C2.1-WO-018",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri doğru sıraya koyun (Şayet bu hipotez doğrulansaydı bile sonuç değişmezdi).",
+    "tokens": [
+      "cette",
+      "demeurerait",
+      "Quand",
+      "se",
+      "hypothèse",
+      "même",
+      ",",
+      "la",
+      "vérifierait",
+      "bien",
+      "inchangée",
+      "conclusion",
+      "."
+    ],
+    "correctOrder": [
+      "Quand",
+      "bien",
+      "même",
+      "cette",
+      "hypothèse",
+      "se",
+      "vérifierait",
+      ",",
+      "la",
+      "conclusion",
+      "demeurerait",
+      "inchangée",
+      "."
+    ],
+    "explanation": "« Quand bien même » ardından gelen özne-fiil öbeği conditionnel kipindedir ve temel cümle yine conditionnel ile kurulur."
+  },
+  {
+    "id": "C2.1-WO-019",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak edebî cümleyi kurun (Çözüm ne kadar apaçık olsa da herkes ondan yüz çevirdi).",
+    "tokens": [
+      "Si",
+      "la",
+      "chacun",
+      "détourna",
+      "s'en",
+      "solution",
+      ".",
+      "que",
+      "fût",
+      ",",
+      "obvie"
+    ],
+    "correctOrder": [
+      "Si",
+      "obvie",
+      "que",
+      "fût",
+      "la",
+      "solution",
+      ",",
+      "chacun",
+      "s'en",
+      "détourna",
+      "."
+    ],
+    "explanation": "« Si + sıfat + que + devrik subjonctif imparfait (fût la solution) » ne kadar ... olsa da anlamında edebî ödün cümlesi kurar."
+  },
+  {
+    "id": "C2.1-WO-020",
+    "subLevel": "C2.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Sözcükleri sıralayarak anlamlı cümleyi kurun (Başkanın sözünü bitirmesiyle tartışma alevlendi).",
+    "tokens": [
+      "eut-il",
+      "le",
+      "que",
+      "À",
+      "polémique",
+      "peine",
+      ".",
+      "éclata",
+      "la",
+      "conclu",
+      "président"
+    ],
+    "correctOrder": [
+      "À",
+      "peine",
+      "le",
+      "président",
+      "eut-il",
+      "conclu",
+      "que",
+      "la",
+      "polémique",
+      "éclata",
+      "."
+    ],
+    "explanation": "« À peine + karmaşık devrik özne (le président eut-il conclu) + que » zaman açısından anlık ardışıklık kurar."
+  },
+  {
+    "id": "C2.1-MT-001",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Nadir C2 sıfatlarını Fransızca tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "péremptoire",
+        "right": "qui tranche sans admettre de réplique"
+      },
+      {
+        "left": "sibyllin",
+        "right": "volontairement obscur et énigmatique"
+      },
+      {
+        "left": "laconique",
+        "right": "bref et concis à l'extrême"
+      },
+      {
+        "left": "prolixe",
+        "right": "excessivement long et verbeux"
+      }
+    ],
+    "explanation": "Bu dört sıfat özellikle söylem ve üslup çözümlemesinde konuşma veya metin biçimini tanımlar."
+  },
+  {
+    "id": "C2.1-MT-002",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Akademik ve edebî sıfatları anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "fallacieux",
+        "right": "trompeur sous une apparence logique"
+      },
+      {
+        "left": "apocryphe",
+        "right": "dont l'authenticité est contestée ou fausse"
+      },
+      {
+        "left": "obvie",
+        "right": "évident dès le premier regard"
+      },
+      {
+        "left": "abscons",
+        "right": "difficile à pénétrer par son obscurité"
+      }
+    ],
+    "explanation": "Bilimsel ve filolojik metinlerde kanıt, kaynak ve anlam açıklığı bu sıfatlarla değerlendirilir."
+  },
+  {
+    "id": "C2.1-MT-003",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Edebî fiil çekimlerini ait oldukları kip ve zamanlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "qu'il fût",
+        "right": "subjonctif imparfait de « être »"
+      },
+      {
+        "left": "qu'il eût fallu",
+        "right": "subjonctif plus-que-parfait de « falloir »"
+      },
+      {
+        "left": "qu'il vînt",
+        "right": "subjonctif imparfait de « venir »"
+      },
+      {
+        "left": "qu'elle eût su",
+        "right": "subjonctif plus-que-parfait de « savoir »"
+      }
+    ],
+    "explanation": "Basit biçimler (fût, vînt) subjonctif imparfait, « eût + geçmiş ortaç » yapıları ise subjonctif plus-que-parfait çekimidir."
+  },
+  {
+    "id": "C2.1-MT-004",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Resmî ödünlü ve koşul girişlerini doğru devamlarla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Dût-il y perdre son rang,",
+        "right": "il ne trahirait pas son serment."
+      },
+      {
+        "left": "Encore eût-il fallu",
+        "right": "qu'on nous avertît en temps utile."
+      },
+      {
+        "left": "Quoi qu'il en soit,",
+        "right": "la procédure suit son cours."
+      },
+      {
+        "left": "Ne fût-ce que pour la forme,",
+        "right": "il convient de rédiger un procès-verbal."
+      }
+    ],
+    "explanation": "Her kalıp kendi yapısal devamını (mastar + şart kipi, que + subjonctif veya bağımsız yargı) gerektirir."
+  },
+  {
+    "id": "C2.1-MT-005",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Söylem türlerini ve eleştirel terimleri tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "réquisitoire",
+        "right": "discours d'accusation sans ménagement"
+      },
+      {
+        "left": "panégyrique",
+        "right": "éloge solennel et appuyé d'une personne"
+      },
+      {
+        "left": "palinodie",
+        "right": "rétractation publique de propos antérieurs"
+      },
+      {
+        "left": "diatribe",
+        "right": "critique violente et acerbe"
+      }
+    ],
+    "explanation": "Fransız retoriğinde övgü, suçlama, sert yergi ve geri adım bu terimlerle ayrılır."
+  },
+  {
+    "id": "C2.1-MT-006",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Zıt anlamlı C2 sıfat çiftlerini eşleştirin.",
+    "pairs": [
+      {
+        "left": "laconique",
+        "right": "prolixe"
+      },
+      {
+        "left": "obvie",
+        "right": "abscons"
+      },
+      {
+        "left": "pérenne",
+        "right": "éphémère"
+      },
+      {
+        "left": "dithyrambique",
+        "right": "caustique"
+      }
+    ],
+    "explanation": "Kısalık/uzunluk, açıklık/kapalılık, kalıcılık/geçicilik ve coşkulu övgü/yakıcı alay zıt kutupları oluşturur."
+  },
+  {
+    "id": "C2.1-MT-007",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Felsefe ve mantık kavramlarını tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "aporie",
+        "right": "impasse logique sans issue apparente"
+      },
+      {
+        "left": "truisme",
+        "right": "vérité banale et évidente à l'excès"
+      },
+      {
+        "left": "solipsisme",
+        "right": "doctrine réduisant le réel au seul moi pensant"
+      },
+      {
+        "left": "exégèse",
+        "right": "interprétation critique et savante d'un texte"
+      }
+    ],
+    "explanation": "Bu terimler C2 düzeyindeki felsefi denemelerde ve metin yorumlamada sıkça karşımıza çıkar."
+  },
+  {
+    "id": "C2.1-MT-008",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Subjonctif imparfait çekimlerini mastar fiilleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "qu'il résolût",
+        "right": "résoudre"
+      },
+      {
+        "left": "qu'il vécût",
+        "right": "vivre"
+      },
+      {
+        "left": "qu'il naquît",
+        "right": "naître"
+      },
+      {
+        "left": "qu'il crût",
+        "right": "croire"
+      }
+    ],
+    "explanation": "Düzensiz fiillerin subjonctif imparfait çekimi passé simple gövdesinden türetilir."
+  },
+  {
+    "id": "C2.1-MT-009",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İleri düzey eşdizimleri (collocations) tamamlayın.",
+    "pairs": [
+      {
+        "left": "un ton",
+        "right": "péremptoire"
+      },
+      {
+        "left": "un manuscrit",
+        "right": "apocryphe"
+      },
+      {
+        "left": "un oracle",
+        "right": "sibyllin"
+      },
+      {
+        "left": "un sophisme",
+        "right": "fallacieux"
+      }
+    ],
+    "explanation": "Doğal C2 sözcük birliktelikleri sıfatların bağlamsal kullanım alanını netleştirir."
+  },
+  {
+    "id": "C2.1-MT-010",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Edebî ve ahlaki nitelikleri tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "pusillanimité",
+        "right": "manque de courage face à l'adversité"
+      },
+      {
+        "left": "mansuétude",
+        "right": "indulgence bienveillante envers autrui"
+      },
+      {
+        "left": "probité",
+        "right": "droiture morale et honnêteté scrupuleuse"
+      },
+      {
+        "left": "inanité",
+        "right": "caractère vain et vide de sens"
+      }
+    ],
+    "explanation": "Klasik Fransız düzyazısında karakter ve davranış çözümlemesi bu soyut adlarla yapılır."
+  },
+  {
+    "id": "C2.1-MT-011",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Retorik sanatları Fransızca tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "litote",
+        "right": "dire moins pour suggérer davantage"
+      },
+      {
+        "left": "prétérition",
+        "right": "feindre de taire ce que l'on dit pourtant"
+      },
+      {
+        "left": "anacoluthe",
+        "right": "rupture volontaire ou brusque de construction"
+      },
+      {
+        "left": "oxymore",
+        "right": "alliance de deux termes contradictoires"
+      }
+    ],
+    "explanation": "Edebî metin incelemesinde söz sanatlarının işlevini ayırt etmek C2 pragmatik yetkinliğinin parçasıdır."
+  },
+  {
+    "id": "C2.1-MT-012",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Resmî fiilleri anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "étayer",
+        "right": "appuyer une thèse par des preuves"
+      },
+      {
+        "left": "infirmer",
+        "right": "démontrer la fausseté d'une hypothèse"
+      },
+      {
+        "left": "différer",
+        "right": "remettre à une date ultérieure"
+      },
+      {
+        "left": "enjoindre",
+        "right": "ordonner formellement d'accomplir un acte"
+      }
+    ],
+    "explanation": "Akademik ve hukuki Fransızcada argüman kurma ve buyurma eylemleri bu resmî fiillerle ifade edilir."
+  },
+  {
+    "id": "C2.1-MT-013",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Nadir kişi veya konum adlarını tanımlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "épigone",
+        "right": "disciple tardif imitant sans génie un maître"
+      },
+      {
+        "left": "thuriféraire",
+        "right": "flatteur complaisant et servile"
+      },
+      {
+        "left": "iconoclaste",
+        "right": "personne qui s'attaque aux dogmes établis"
+      },
+      {
+        "left": "parangon",
+        "right": "modèle achevé d'une vertu ou d'un art"
+      }
+    ],
+    "explanation": "Kültürel eleştiri yazılarında taklitçi, dalkavuk, düzen yıkıcı ve kusursuz örnek bu adlarla adlandırılır."
+  },
+  {
+    "id": "C2.1-MT-014",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Edebî koşul ve zaman yan cümlelerini uygun temel cümlelerle eşleştirin.",
+    "pairs": [
+      {
+        "left": "S'il eût agi avec prudence,",
+        "right": "il n'eût point essuyé pareil revers."
+      },
+      {
+        "left": "Quand bien même il protesterait,",
+        "right": "le règlement resterait inchangé."
+      },
+      {
+        "left": "À peine eut-il pris la parole",
+        "right": "que le silence se fit dans l'hémicycle."
+      },
+      {
+        "left": "Pour peu qu'elle y consentît,",
+        "right": "la réforme aboutirait sur-le-champ."
+      }
+    ],
+    "explanation": "Conditionnel passé 2e forme, conditionnel présent ve passé simple zaman uyumları bu yapıları birbirine bağlar."
+  },
+  {
+    "id": "C2.1-MT-015",
+    "subLevel": "C2.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Soyut isimleri ilgili sıfatlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "acuité",
+        "right": "aigu"
+      },
+      {
+        "left": "prolixité",
+        "right": "prolixe"
+      },
+      {
+        "left": "sagacité",
+        "right": "sagace"
+      },
+      {
+        "left": "vétusté",
+        "right": "vétuste"
+      }
+    ],
+    "explanation": "C2 düzeyinde üslup ve düşünce keskinliğini belirten soyut adlar ile sıfat kökleri arasındaki dönüşüm önemlidir."
+  },
+  {
+    "id": "C2.1-ES-001",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Quoiqu'il en soit",
+      "des réserves formulées",
+      "par le rapporteur,",
+      "le texte sera promulgué."
+    ],
+    "errorIndex": 0,
+    "correction": "Quoi qu'il en soit",
+    "explanation": "« Her ne olursa olsun » anlamında « quoi » ile « qu'il » ayrı yazılır; bitişik « quoiqu'il » yanlıştır."
+  },
+  {
+    "id": "C2.1-ES-002",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Le gouverneur ordonna",
+      "que le décret fut",
+      "affiché sans retard",
+      "sur toutes les places."
+    ],
+    "errorIndex": 1,
+    "correction": "que le décret fût",
+    "explanation": "« Ordonner que » ardından subjonctif gerekir; « être » fiilinin subjonctif imparfait 3. tekil şahsı şapkalı « fût » biçimindedir."
+  },
+  {
+    "id": "C2.1-ES-003",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Il craignait vivement",
+      "que les délégués",
+      "ne fûssent pas avertis",
+      "à temps de l'ajournement."
+    ],
+    "errorIndex": 2,
+    "correction": "ne fussent pas avertis",
+    "explanation": "Subjonctif imparfait 3. çoğul şahıs çekimi olan « fussent » üzerinde düzeltme şapkası kullanılmaz."
+  },
+  {
+    "id": "C2.1-ES-004",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Quand bien même",
+      "le comité adopterait",
+      "ce rapport apocryphe,",
+      "la cour le cassât."
+    ],
+    "errorIndex": 3,
+    "correction": "la cour le casserait.",
+    "explanation": "« Quand bien même » yapısı temel cümlede conditionnel gerektirir; burada subjonctif imparfait « cassât » kullanılamaz."
+  },
+  {
+    "id": "C2.1-ES-005",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Dut-il affronter",
+      "l'hostilité ouverte de",
+      "toute sa faculté,",
+      "il défendrait son élève."
+    ],
+    "errorIndex": 0,
+    "correction": "Dût-il affronter",
+    "explanation": "Devrik ödünlü kalıpta « devoir » fiilinin subjonctif imparfait çekimi şapkalı « Dût-il » şeklinde yazılır."
+  },
+  {
+    "id": "C2.1-ES-006",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Encore eût-il",
+      "fallut que le greffier",
+      "consignât chaque déposition",
+      "dans le registre officiel."
+    ],
+    "errorIndex": 1,
+    "correction": "fallu que le greffier",
+    "explanation": "« Falloir » fiilinin geçmiş ortacı (participe passé) « fallu » olup sonunda « -t » bulunmaz."
+  },
+  {
+    "id": "C2.1-ES-007",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Cümlede sözcük veya kullanım hatası içeren bölümü seçin.",
+    "segments": [
+      "Sa démonstration",
+      "était tellement prolixe",
+      "qu'elle tenait tout entière",
+      "en deux mots secs."
+    ],
+    "errorIndex": 1,
+    "correction": "était tellement laconique",
+    "explanation": "İki kuru sözcükten oluşan bir ifade « prolixe » (uzun ve geveze) değil, « laconique » (kısa ve öz) olur."
+  },
+  {
+    "id": "C2.1-ES-008",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Bien que le recteur",
+      "eût approuvé le projet,",
+      "il exigea que chaque",
+      "faculté renonça à l'ancien cursus."
+    ],
+    "errorIndex": 3,
+    "correction": "faculté renonçât à l'ancien cursus.",
+    "explanation": "« Exiger que » yapısı subjonctif gerektirir; geçmiş zaman uyumunda « renonça » yerine şapkalı « renonçât » kullanılır."
+  },
+  {
+    "id": "C2.1-ES-009",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "Il conviendrait de relire",
+      "ce fragment sibyllin,",
+      "ne fut-ce que pour",
+      "en éclairer le contexte."
+    ],
+    "errorIndex": 2,
+    "correction": "ne fût-ce que pour",
+    "explanation": "« Sırf ... için bile olsa » anlamındaki « ne fût-ce que » kalıbında « être » fiili şapkalı « fût » biçimindedir."
+  },
+  {
+    "id": "C2.1-ES-010",
+    "subLevel": "C2.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya yazım hatası içeren bölümü seçin.",
+    "segments": [
+      "S'il eût voulu",
+      "qu'elle lui répondit",
+      "par un billet laconique,",
+      "il l'eût précisé d'emblée."
+    ],
+    "errorIndex": 1,
+    "correction": "qu'elle lui répondît",
+    "explanation": "« Vouloir que » subjonctif istediğinden, « répondre » fiilinin subjonctif imparfait biçimi şapkalı « répondît » olur."
+  },
+  {
+    "id": "C2.1-DR-001",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Loin d'étayer sa thèse, cet ouvrage prolixe noie une idée somme toute obvie sous un déluge de digressions sibyllines. »",
+    "prompt": "Eleştirmen söz konusu kitap hakkında hangi yargıya varmaktadır?",
+    "options": [
+      "Kitabın çok kısa olması nedeniyle temel tezini kanıtlayamadığını söylüyor.",
+      "Aslında son derece açık bir fikri gereksiz uzunlukta ve muğlak ara sözlerle boğduğunu belirtiyor.",
+      "Yazarın herkesçe bilinen gerçeklere özgün ve derinlikli bir yorum kattığını savunuyor.",
+      "Metnin akademik üslubunun okur için son derece akıcı ve berrak olduğunu vurguluyor."
+    ],
+    "correctIndex": 1,
+    "explanation": "« Prolixe » (gereğinden uzun), « obvie » (apaçık) ve « sibyllines » (muğlak) sözcükleri bu eleştiriyi özetler."
+  },
+  {
+    "id": "C2.1-DR-002",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le doyen : « Votre ton péremptoire eût peut-être convaincu un auditoire novice ; devant un jury rompu aux sophismes, il dessert votre plaidoyer. »",
+    "prompt": "Dekanın adaya verdiği mesajın temel anlamı nedir?",
+    "options": [
+      "Kesin tavrının deneyimli jüri üzerinde güçlü bir hayranlık uyandırdığı",
+      "Deneyimsiz bir dinleyici karşısında bile savunmasının tamamen yetersiz kalacağı",
+      "İddialı ve keskin üslubunun uzman jüri nezdinde savunmasını zayıflattığı",
+      "Jürinin safsatalara karşı yeterince donanımlı olmadığı"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Eût convaincu » (ikna edebilirdi) ifadesi geçmişe yönelik gerçek dışı bir karşıtlık kurarak mevcut üslubun ters teptiğini bildirir."
+  },
+  {
+    "id": "C2.1-DR-003",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Quand bien même cette lettre eût été authentique, elle n'eût point suffi à infirmer la chronologie établie par les archives notariales. »",
+    "prompt": "Bu cümleden çıkarılabilecek en doğru sonuç hangisidir?",
+    "options": [
+      "Mektup gerçek olsaydı bile noter arşivlerinin kurduğu kronolojiyi çürütemezdi.",
+      "Mektubun gerçek olduğu kesinleştiği için noter arşivleri yeniden düzenlenmelidir.",
+      "Mektup sahte olduğu için arşiv belgelerinin doğruluğu tamamen ortadan kalkmıştır.",
+      "Kronolojiyi değiştirmek için yalnızca tek bir belge bile yeterli olabilirdi."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Quand bien même ... eût été » ve « n'eût point suffi » yapıları, koşul gerçekleşse bile sonucun değişmeyeceğini belirtir."
+  },
+  {
+    "id": "C2.1-DR-004",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "L'éditrice : « Ce manuscrit prétendu inédit porte toutes les marques d'un pastiche tardif. »\nL'historien : « Autant dire que vous le tenez pour apocryphe. »",
+    "prompt": "Tarihçi editörün sözünü nasıl yorumlamaktadır?",
+    "options": [
+      "El yazmasının yeni keşfedilmiş özgün bir başyapıt olduğunu onayladığını düşünüyor.",
+      "Metnin yalnızca üslup bakımından küçük düzeltmelere ihtiyaç duyduğunu anlıyor.",
+      "Belgenin geç dönem bir öykünme olmasından ötürü tarihsel değeri arttığını varsayıyor.",
+      "Editörün eseri açıkça uydurma ve sahte kabul ettiğini ifade ediyor."
+    ],
+    "correctIndex": 3,
+    "explanation": "« Tenir pour apocryphe » ifadesi eseri gerçek dışı veya uydurma saymak anlamına gelir."
+  },
+  {
+    "id": "C2.1-DR-005",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Dût-il encourir l'opprobre de ses pairs, le rapporteur maintint que le syllogisme de la majorité était fallacieux. »",
+    "prompt": "Raportörün tutumu nasıl tanımlanabilir?",
+    "options": [
+      "Çoğunluğun övgüsünü kazanmak için kendi görüşünden vazgeçmiştir.",
+      "Meslektaşlarının kınamasını göze alarak çoğunluğun akıl yürütmesini yanıltıcı bulmakta ısrar etmiştir.",
+      "Çoğunluğun mantıksal çıkarımını eksiksiz ve kusursuz biçimde desteklemiştir.",
+      "Tepkilerden çekindiği için raporunu açıklamaktan son anda vazgeçmiştir."
+    ],
+    "correctIndex": 1,
+    "explanation": "« Dût-il encourir l'opprobre » kınanmayı göze alsa bile anlamını verirken « fallacieux » savın yanıltıcı olduğunu bildirir."
+  },
+  {
+    "id": "C2.1-DR-006",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le diplomate A : « Son Excellence a livré une déclaration particulièrement laconique à l'issue du sommet. »\nLe diplomate B : « Oui, mais dans sa brièveté même, nul ne s'est mépris sur l'avertissement. »",
+    "prompt": "Diplomat B'nin cevabı neyi vurgulamaktadır?",
+    "options": [
+      "Açıklamanın kısa olmasına karşın uyarının herkesçe net biçimde anlaşıldığını",
+      "Açıklamanın fazla kısa olduğu için mesajın tamamen belirsiz kaldığını",
+      "Zirve sonunda tarafların yanlış anlamalar yüzünden uzlaşamadığını",
+      "Büyükelçinin gereksiz ayrıntılarla toplantıyı uzattığını"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Laconique » kısalığa işaret eder; « nul ne s'est mépris » ise kimsenin mesajı yanlış anlamadığını vurgular."
+  },
+  {
+    "id": "C2.1-DR-007",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Encore eût-il fallu que la commission disposât des pièces comptables originales avant qu'elle ne se prononçât sur la probité du gestionnaire. »",
+    "prompt": "Yazar komisyonun karar sürecine yönelik hangi eksikliğe dikkat çekmektedir?",
+    "options": [
+      "Komisyonun muhasebe belgelerini inceledikten sonra kararı gereksiz yere ertelediğine",
+      "Yöneticinin dürüstlüğünün baştan beri tüm belgelerle kanıtlanmış olduğuna",
+      "Komisyonun karar vermeden önce asıl muhasebe belgelerine sahip olması gerektiğine",
+      "Belgelerin aslına gerek kalmadan kesin hükme varılmasının doğru olduğuna"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Encore eût-il fallu que... » yapısı karar öncesinde asıl belgelerin elde bulunması zorunluluğunun yerine getirilmediğini belirtir."
+  },
+  {
+    "id": "C2.1-DR-008",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le critique : « Il serait excessif de qualifier ce premier roman de chef-d'œuvre ; ne fût-ce que par la tenue de la langue, il mérite toutefois qu'on s'y arrête. »",
+    "prompt": "Eleştirmenin roman hakkındaki yaklaşımı nasıldır?",
+    "options": [
+      "Eseri hiçbir kusuru olmayan ölümsüz bir başyapıt ilan etmektedir.",
+      "Kitabın dil kullanımını zayıf bulduğu için okunmaya değmeyeceğini söylemektedir.",
+      "İlk roman olması sebebiyle eseri tamamen nesnel ölçütlerin dışında tutmaktadır.",
+      "Başyapıt sayılmasa da yalnızca dil işçiliği bakımından bile dikkate değer bulmaktadır."
+    ],
+    "correctIndex": 3,
+    "explanation": "« Ne fût-ce que par... » sırf bu niteliğiyle bile anlamında ölçülü ve dengeli bir takdir ifade eder."
+  },
+  {
+    "id": "C2.1-DR-009",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Quoi qu'il en soit des querelles d'école sur l'attribution du traité, sa portée doctrinale demeure intacte. »",
+    "prompt": "Cümleye göre yazarın üzerinde durduğu temel nokta nedir?",
+    "options": [
+      "Eserin kime ait olduğuna dair tartışmalardan bağımsız olarak kuramsal öneminin sürdüğü",
+      "Yazarlık tartışmaları çözülmeden eserin hiçbir kuramsal değer taşımayacağı",
+      "Farklı ekollerin eserin içeriği konusunda tamamen uzlaştığı",
+      "Metnin doktriner etkisinin zaman içinde tamamen silindiği"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Quoi qu'il en soit de... » önceki tartışmayı bir yana bırakarak asıl yargıyı (portée doctrinale intacte) öne çıkarır."
+  },
+  {
+    "id": "C2.1-DR-010",
+    "subLevel": "C2.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Le philosophe : « Vous me reprochez une aporie ; j'y vois plutôt le point où le langage cesse de pouvoir tout nommer sans se contredire. »",
+    "prompt": "Filozof kendisine yöneltilen eleştiriye nasıl karşılık vermektedir?",
+    "options": [
+      "Düşüncesinde gerçek bir mantık hatası yaptığını ve bunu düzelteceğini kabul ederek",
+      "Dilin her şeyi çelişkisiz adlandırabileceğini savunarak",
+      "Çıkmaz olarak görülen noktayı, dilin sınırlarının açığa çıktığı yer biçiminde yeniden yorumlayarak",
+      "Karşı tarafın felsefi terimleri tamamen yanlış kullandığını iddia ederek"
+    ],
+    "correctIndex": 2,
+    "explanation": "Filozof « aporie » (mantıksal çıkmaz) eleştirisini olumsuz bir kusur değil, dilin sınırını gösteren bir eşik olarak savunur."
+  }
+]

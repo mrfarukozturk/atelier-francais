@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "A1.1-MC-001",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Sabah saat 09:00'da Fransızca öğretmeninize nasıl selam verirsiniz?",
+    "options": [
+      "Bonne nuit !",
+      "Bonjour, madame !",
+      "Au revoir !",
+      "À demain !"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gündüz ve sabah saatlerinde resmî veya kibar selamlaşma için 'Bonjour' kullanılır."
+  },
+  {
+    "id": "A1.1-MC-002",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bonjour ! Je ___ étudiant à Lyon.",
+    "options": ["es", "est", "suis", "sommes"],
+    "correctIndex": 2,
+    "explanation": "'Être' fiili şimdiki zamanda 'je' öznesiyle 'suis' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.1-MC-003",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu ___ quel âge ?",
+    "options": ["as", "a", "ai", "es"],
+    "correctIndex": 0,
+    "explanation": "Fransızcada yaş ifade edilirken 'avoir' fiili kullanılır ve 'tu' öznesiyle 'as' olur."
+  },
+  {
+    "id": "A1.1-MC-004",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« Comment tu ___ ? » — « Je m'appelle Léa. »",
+    "options": ["m'appelle", "s'appelle", "vous appelez", "t'appelles"],
+    "correctIndex": 3,
+    "explanation": "'S'appeler' fiili 'tu' öznesiyle 'tu t'appelles' biçiminde çekimlenir."
+  },
+  {
+    "id": "A1.1-MC-005",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Marc et Paul ___ vingt ans.",
+    "options": ["sont", "ont", "avez", "a"],
+    "correctIndex": 1,
+    "explanation": "Çoğul üçüncü şahısta (ils) yaş söylemek için 'avoir' fiili 'ont' olarak çekimlenir."
+  },
+  {
+    "id": "A1.1-MC-006",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Voici Claire. ___ est suisse.",
+    "options": ["Il", "Ils", "Elle", "Elles"],
+    "correctIndex": 2,
+    "explanation": "Tekil kadın isimlerinin yerine kişi zamiri olarak 'elle' kullanılır."
+  },
+  {
+    "id": "A1.1-MC-007",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "J'ai ___ sœur.",
+    "options": ["un", "des", "le", "une"],
+    "correctIndex": 3,
+    "explanation": "'Sœur' tekil ve dişil (féminin) bir isim olduğu için belirsiz artikel olarak 'une' alır."
+  },
+  {
+    "id": "A1.1-MC-008",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ école est près d'ici.",
+    "options": ["L'", "Le", "La", "Les"],
+    "correctIndex": 0,
+    "explanation": "Sesli harfle başlayan tekil isimlerin önünde 'le' ve 'la' artikelleri kaynaşarak 'l'' olur."
+  },
+  {
+    "id": "A1.1-MC-009",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "J'ai trois ___ dans mon sac.",
+    "options": ["stylo", "crayon", "cahiers", "livre"],
+    "correctIndex": 2,
+    "explanation": "Birden fazla nesne belirtirken isimlerin sonuna çoğul eki '-s' eklenir."
+  },
+  {
+    "id": "A1.1-MC-010",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "C'est mon frère. ___ manteau est bleu.",
+    "options": ["Sa", "Son", "Ses", "Ma"],
+    "correctIndex": 1,
+    "explanation": "Üçüncü tekil şahsa ait eril ve tekil bir isim için iyelik sıfatı 'son' kullanılır."
+  },
+  {
+    "id": "A1.1-MC-011",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu as un sac noir. Où est ___ sac ?",
+    "options": ["mon", "ta", "son", "ton"],
+    "correctIndex": 3,
+    "explanation": "'Tu' öznesine ait tekil eril (le sac) bir isim için 'ton' iyelik sıfatı seçilir."
+  },
+  {
+    "id": "A1.1-MC-012",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "J'aime ma famille. Ce sont ___ parents.",
+    "options": ["mes", "mon", "ma", "ta"],
+    "correctIndex": 0,
+    "explanation": "'Parents' çoğul bir isim olduğu için 'benim' anlamında 'mes' iyelik sıfatı kullanılır."
+  },
+  {
+    "id": "A1.1-MC-013",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "« Dix-neuf » (19) sayısından hemen sonra hangi sayı gelir?",
+    "options": ["dix-huit", "douze", "vingt", "trente"],
+    "correctIndex": 2,
+    "explanation": "Fransızcada 19'dan (dix-neuf) sonra gelen sayı 20'dir (vingt)."
+  },
+  {
+    "id": "A1.1-MC-014",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "35 sayısının Fransızca doğru yazılışı hangisidir?",
+    "options": ["trente-quatre", "trente-cinq", "quarante-cinq", "cinq-trente"],
+    "correctIndex": 1,
+    "explanation": "30 (trente) ile 5 (cinq) birleştiğinde kısa çizgiyle 'trente-cinq' yazılır."
+  },
+  {
+    "id": "A1.1-MC-015",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Aujourd'hui, c'est jeudi. Demain, c'est ___.",
+    "options": ["mardi", "mercredi", "samedi", "vendredi"],
+    "correctIndex": 3,
+    "explanation": "Perşembe (jeudi) gününden sonra gelen gün cuma (vendredi) günüdür."
+  },
+  {
+    "id": "A1.1-MC-016",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Yılın beşinci ayı (Mayıs) Fransızcada hangisidir?",
+    "options": ["mai", "mars", "juin", "avril"],
+    "correctIndex": 0,
+    "explanation": "Fransızcada mayıs ayı 'mai' olarak yazılır."
+  },
+  {
+    "id": "A1.1-MC-017",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Öğle saat 12:00 için en doğal Fransızca ifade hangisidir?",
+    "options": [
+      "Il est minuit.",
+      "Il est douze.",
+      "Il est midi.",
+      "Il est deux heures."
+    ],
+    "correctIndex": 2,
+    "explanation": "Öğle 12:00 için 'Il est midi', gece yarısı 00:00 içinse 'Il est minuit' denir."
+  },
+  {
+    "id": "A1.1-MC-018",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Saat 09:30 için doğru tamamlama hangisidir? « Il est neuf heures ___. »",
+    "options": ["et quart", "et demie", "moins dix", "pile"],
+    "correctIndex": 1,
+    "explanation": "Buçuklu saatleri söylemek için saatin sonuna 'et demie' ifadesi eklenir."
+  },
+  {
+    "id": "A1.1-MC-019",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Lucas habite à Berlin. Il est ___.",
+    "options": ["italien", "espagnol", "français", "allemand"],
+    "correctIndex": 3,
+    "explanation": "Berlin Almanya'nın başkentidir ve erkekler için Alman milliyeti 'allemand' şeklinde söylenir."
+  },
+  {
+    "id": "A1.1-MC-020",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Zeynep est d'Istanbul. Elle est ___.",
+    "options": ["turque", "turc", "Turquie", "française"],
+    "correctIndex": 0,
+    "explanation": "'Turc' sıfatının dişil (féminin) biçimi '-que' eklenerek 'turque' olur."
+  },
+  {
+    "id": "A1.1-MC-021",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« ___ est cet homme ? » — « C'est mon professeur. »",
+    "options": ["Où", "Comment", "Qui", "Quel"],
+    "correctIndex": 2,
+    "explanation": "Bir kişinin kim olduğunu sormak için 'Qui' soru kelimesi kullanılır."
+  },
+  {
+    "id": "A1.1-MC-022",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« ___ habitez-vous ? » — « J'habite à Bordeaux. »",
+    "options": ["Qui", "Où", "Comment", "Quel"],
+    "correctIndex": 1,
+    "explanation": "Yer veya şehir sormak için 'nerede' anlamına gelen 'Où' soru kelimesi kullanılır."
+  },
+  {
+    "id": "A1.1-MC-023",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Birine 'Rica ederim / Bir şey değil' demek için hangisi kullanılır?",
+    "options": [
+      "S'il vous plaît.",
+      "Excusez-moi.",
+      "À bientôt !",
+      "De rien."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Merci' (teşekkürler) ifadesine yanıt olarak 'De rien' (rica ederim) denir."
+  },
+  {
+    "id": "A1.1-MC-024",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "« Erkek çocuk » anlamına gelen kelimenin doğru yazılışı hangisidir?",
+    "options": ["le garçon", "le garcon", "le garson", "le gârcon"],
+    "correctIndex": 0,
+    "explanation": "'Garçon' kelimesinde 'o' harfinden önce 's' sesi vermek için sedilli 'ç' kullanılır."
+  },
+  {
+    "id": "A1.1-MC-025",
+    "subLevel": "A1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Nous ___ très contents aujourd'hui.",
+    "options": ["êtes", "sont", "sommes", "avons"],
+    "correctIndex": 2,
+    "explanation": "'Être' fiili 'nous' öznesiyle şimdiki zamanda 'sommes' olarak çekimlenir."
+  },
+  {
+    "id": "A1.1-FB-001",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Bonjour ! Je ___ (être - şimdiki zaman) Zeynep.",
+    "acceptedAnswers": ["suis"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Je' öznesiyle 'être' fiilinin şimdiki zaman çekimi 'suis'tir."
+  },
+  {
+    "id": "A1.1-FB-002",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu ___ (être - şimdiki zaman) prêt pour le cours ?",
+    "acceptedAnswers": ["es"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Tu' öznesiyle 'être' fiili şimdiki zamanda 'es' biçimini alır."
+  },
+  {
+    "id": "A1.1-FB-003",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Vous ___ (être - şimdiki zaman) professeure de français ?",
+    "acceptedAnswers": ["êtes"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Vous' öznesiyle 'être' fiili düzeltme şapkalı 'ê' ile 'êtes' şeklinde yazılır."
+  },
+  {
+    "id": "A1.1-FB-004",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ils ___ (être - şimdiki zaman) italiens.",
+    "acceptedAnswers": ["sont"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ils' öznesiyle 'être' fiili şimdiki zamanda 'sont' olarak çekimlenir."
+  },
+  {
+    "id": "A1.1-FB-005",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "J'___ (avoir - şimdiki zaman) dix-huit ans.",
+    "acceptedAnswers": ["ai"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Je' öznesi 'avoir' fiilinin önünde 'j'' olur ve fiil 'ai' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.1-FB-006",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Elle ___ (avoir - şimdiki zaman) un chat blanc.",
+    "acceptedAnswers": ["a"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Il' ve 'elle' özneleriyle 'avoir' fiili şimdiki zamanda 'a' olur."
+  },
+  {
+    "id": "A1.1-FB-007",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous ___ (avoir - şimdiki zaman) deux cours aujourd'hui.",
+    "acceptedAnswers": ["avons"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Nous' öznesiyle 'avoir' fiili şimdiki zamanda 'avons' olarak çekimlenir."
+  },
+  {
+    "id": "A1.1-FB-008",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je ___ (s'appeler - şimdiki zaman) Thomas.",
+    "acceptedAnswers": ["m'appelle"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'S'appeler' fiili 'je' öznesiyle 'm'appelle' biçiminde çekimlenir."
+  },
+  {
+    "id": "A1.1-FB-009",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Comment ___ (s'appeler - il öznesi) votre ami ?",
+    "acceptedAnswers": ["s'appelle"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Üçüncü tekil şahısta 's'appeler' fiili 's'appelle' olarak çekimlenir."
+  },
+  {
+    "id": "A1.1-FB-010",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Voici ___ (belirsiz artikel, tekil dişil) gomme rose.",
+    "acceptedAnswers": ["une"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Gomme' dişil bir isim olduğu için tekil belirsiz artikel olarak 'une' alır."
+  },
+  {
+    "id": "A1.1-FB-011",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (belirli artikel, çoğul) livres sont sur la table.",
+    "acceptedAnswers": ["les"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Çoğul isimlerin önünde cinsiyet fark etmeksizin belirli artikel 'les' kullanılır."
+  },
+  {
+    "id": "A1.1-FB-012",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "C'est ___ (iyelik sıfatı: benim - tekil dişil) voiture.",
+    "acceptedAnswers": ["ma"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Voiture' tekil dişil bir isim olduğu için 'benim' anlamında 'ma' iyelik sıfatını alır."
+  },
+  {
+    "id": "A1.1-FB-013",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce sont ___ (iyelik sıfatı: senin - çoğul) clés ?",
+    "acceptedAnswers": ["tes"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Clés' çoğul olduğu için 'senin' anlamında 'tes' iyelik sıfatı kullanılır."
+  },
+  {
+    "id": "A1.1-FB-014",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Dix + quatre = ___ (14 sayısını Fransızca yazıyla yazın).",
+    "acceptedAnswers": ["quatorze"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "10 (dix) + 4 (quatre) toplamı olan 14 sayısı Fransızcada 'quatorze'tur."
+  },
+  {
+    "id": "A1.1-FB-015",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Quarante + dix = ___ (50 sayısını Fransızca yazıyla yazın).",
+    "acceptedAnswers": ["cinquante"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "40 (quarante) + 10 (dix) toplamı olan 50 sayısı 'cinquante' olarak yazılır."
+  },
+  {
+    "id": "A1.1-FB-016",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Mardi, ___, jeudi (haftanın üçüncü gününü Fransızca yazın).",
+    "acceptedAnswers": ["mercredi"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Salı (mardi) ile perşembe (jeudi) arasındaki çarşamba günü 'mercredi'dir."
+  },
+  {
+    "id": "A1.1-FB-017",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Janvier, février, ___ (yılın üçüncü ayını Fransızca yazın).",
+    "acceptedAnswers": ["mars"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Ocak (janvier) ve şubat (février) aylarından sonra gelen mart ayı 'mars'tır."
+  },
+  {
+    "id": "A1.1-FB-018",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "« ___ (Nerede) habites-tu ? » — « À Marseille. »",
+    "acceptedAnswers": ["où"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Nerede' anlamındaki soru kelimesi 'où', 'ou' (veya) bağlacından ayrılmak için aksan alır."
+  },
+  {
+    "id": "A1.1-FB-019",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "« ___ (Kim) est-ce ? » — « C'est ma mère. »",
+    "acceptedAnswers": ["qui"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Bir kişinin kim olduğunu sormak için 'Qui est-ce ?' kalıbı kullanılır."
+  },
+  {
+    "id": "A1.1-FB-020",
+    "subLevel": "A1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce sont mes deux amies, elles sont ___ (étudiant - dişil çoğul).",
+    "acceptedAnswers": ["étudiantes"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Étudiant' kelimesi dişil çoğul olduğunda sonuna '-e' ve '-s' alarak 'étudiantes' olur."
+  },
+  {
+    "id": "A1.1-WO-001",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Benim adım Kerem.)",
+    "tokens": ["m'appelle", "Kerem", "Je", "."],
+    "correctOrder": ["Je", "m'appelle", "Kerem", "."],
+    "explanation": "Kendini tanıtırken 'özne + s'appeler + isim' (Je m'appelle Kerem.) sırası izlenir."
+  },
+  {
+    "id": "A1.1-WO-002",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Senin adın ne?)",
+    "tokens": ["t'appelles", "Comment", "tu", "?"],
+    "correctOrder": ["Comment", "tu", "t'appelles", "?"],
+    "explanation": "Samimi konuşma dilinde soru kelimesi başa gelerek 'Comment tu t'appelles ?' yapısı kurulur."
+  },
+  {
+    "id": "A1.1-WO-003",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Ben Fransızım.)",
+    "tokens": ["français", "suis", "Je", "."],
+    "correctOrder": ["Je", "suis", "français", "."],
+    "explanation": "Milliyet belirtirken artikel kullanılmaz ve doğrudan 'Je suis + milliyet' kurulur."
+  },
+  {
+    "id": "A1.1-WO-004",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Kaç yaşındasın?)",
+    "tokens": ["as-tu", "Quel", "âge", "?"],
+    "correctOrder": ["Quel", "âge", "as-tu", "?"],
+    "explanation": "Yaş sormak için 'Quel âge + avoir fiili + özne' devrik soru kalıbı kullanılır."
+  },
+  {
+    "id": "A1.1-WO-005",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Yirmi iki yaşındayım.)",
+    "tokens": ["ans", "J'ai", "vingt-deux", "."],
+    "correctOrder": ["J'ai", "vingt-deux", "ans", "."],
+    "explanation": "Yaş söylerken 'J'ai + sayı + ans' yapısı kullanılır."
+  },
+  {
+    "id": "A1.1-WO-006",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Uyruğunuz nedir?)",
+    "tokens": ["est", "Quelle", "nationalité", "votre", "?"],
+    "correctOrder": ["Quelle", "est", "votre", "nationalité", "?"],
+    "explanation": "'Nationalité' dişil olduğu için soru sıfatı 'Quelle' ile başlanır."
+  },
+  {
+    "id": "A1.1-WO-007",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (O, Fransızca öğretmenidir.)",
+    "tokens": ["professeure", "est", "français", "Elle", "de", "."],
+    "correctOrder": ["Elle", "est", "professeure", "de", "français", "."],
+    "explanation": "Meslek belirtirken 'être' sonrası artikel konmaz; branş 'de' ile bağlanır."
+  },
+  {
+    "id": "A1.1-WO-008",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Aileniz nerede oturuyor?)",
+    "tokens": ["votre", "Où", "famille", "habite", "?"],
+    "correctOrder": ["Où", "habite", "votre", "famille", "?"],
+    "explanation": "İsim özneli sorularda soru kelimesinden sonra 'Où habite + özne' sırası sık kullanılır."
+  },
+  {
+    "id": "A1.1-WO-009",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Bu benim mavi tükenmez kalemim.)",
+    "tokens": ["stylo", "mon", "C'est", "bleu", "."],
+    "correctOrder": ["C'est", "mon", "stylo", "bleu", "."],
+    "explanation": "Renk sıfatları Fransızcada genellikle niteledikleri isimden sonra gelir."
+  },
+  {
+    "id": "A1.1-WO-010",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Erkek kardeşim yirmi yaşında.)",
+    "tokens": ["a", "frère", "Mon", "ans", "vingt", "."],
+    "correctOrder": ["Mon", "frère", "a", "vingt", "ans", "."],
+    "explanation": "Üçüncü şahsın yaşını söylerken 'özne + a + sayı + ans' yapısı kurulur."
+  },
+  {
+    "id": "A1.1-WO-011",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak saat sorusu oluşturun: (Saat kaç?)",
+    "tokens": ["est-il", "heure", "Quelle", "?"],
+    "correctOrder": ["Quelle", "heure", "est-il", "?"],
+    "explanation": "Saat sormak için standart kalıp 'Quelle heure est-il ?' şeklindedir."
+  },
+  {
+    "id": "A1.1-WO-012",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Saat sekiz buçuk.)",
+    "tokens": ["heures", "Il", "demie", "est", "huit", "et", "."],
+    "correctOrder": ["Il", "est", "huit", "heures", "et", "demie", "."],
+    "explanation": "Saat söylerken 'Il est + sayı + heures + et demie' sırası kullanılır."
+  },
+  {
+    "id": "A1.1-WO-013",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Bugün günlerden pazartesi.)",
+    "tokens": ["lundi", "c'est", "Aujourd'hui,", "."],
+    "correctOrder": ["Aujourd'hui,", "c'est", "lundi", "."],
+    "explanation": "Haftanın günlerini belirtirken 'Aujourd'hui, c'est + gün' kalıbı kullanılır."
+  },
+  {
+    "id": "A1.1-WO-014",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Okul çok büyük.)",
+    "tokens": ["très", "est", "L'école", "grande", "."],
+    "correctOrder": ["L'école", "est", "très", "grande", "."],
+    "explanation": "'École' dişil bir isim olduğu için yüklem sıfatı 'grande' biçiminde uyum sağlar."
+  },
+  {
+    "id": "A1.1-WO-015",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Öğretmen kim?)",
+    "tokens": ["le", "est", "Qui", "professeur", "?"],
+    "correctOrder": ["Qui", "est", "le", "professeur", "?"],
+    "explanation": "Birinin kimliğini sormak için 'Qui est + belirli artikel + isim ?' sırası kullanılır."
+  },
+  {
+    "id": "A1.1-WO-016",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Bizim iki kedimiz var.)",
+    "tokens": ["chats", "Nous", "deux", "avons", "."],
+    "correctOrder": ["Nous", "avons", "deux", "chats", "."],
+    "explanation": "Sahiplik cümlesi 'özne + avons + sayı + çoğul isim' sırasıyla kurulur."
+  },
+  {
+    "id": "A1.1-WO-017",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Kız kardeşim Ankara'da oturuyor.)",
+    "tokens": ["habite", "sœur", "Ankara", "Ma", "à", "."],
+    "correctOrder": ["Ma", "sœur", "habite", "à", "Ankara", "."],
+    "explanation": "Şehir adlarından önce 'de/da' anlamı vermek için 'à' edatı kullanılır."
+  },
+  {
+    "id": "A1.1-WO-018",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Doğum günüm mayıs ayında.)",
+    "tokens": ["en", "anniversaire", "Mon", "mai", "est", "."],
+    "correctOrder": ["Mon", "anniversaire", "est", "en", "mai", "."],
+    "explanation": "Aylardan önce 'içinde/ayında' demek için 'en' edatı kullanılır."
+  },
+  {
+    "id": "A1.1-WO-019",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Paris'te öğrenci misin?)",
+    "tokens": ["à", "étudiant", "Es-tu", "Paris", "?"],
+    "correctOrder": ["Es-tu", "étudiant", "à", "Paris", "?"],
+    "explanation": "Devrik soru yapısında fiil ile özne zamiri arasına kısa çizgi konur: 'Es-tu...'."
+  },
+  {
+    "id": "A1.1-WO-020",
+    "subLevel": "A1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Onlar Lyon'da öğrenciler.)",
+    "tokens": ["étudiants", "Ils", "Lyon", "sont", "à", "."],
+    "correctOrder": ["Ils", "sont", "étudiants", "à", "Lyon", "."],
+    "explanation": "Çoğul özne 'ils' ile hem fiil 'sont' hem de isim 'étudiants' çoğul uyum gösterir."
+  },
+  {
+    "id": "A1.1-MT-001",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Selamlaşma ve nezaket ifadelerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Bonjour", "right": "Günaydın / Merhaba" },
+      { "left": "Bonsoir", "right": "İyi akşamlar" },
+      { "left": "Au revoir", "right": "Hoşça kalın" },
+      { "left": "Merci beaucoup", "right": "Çok teşekkür ederim" }
+    ],
+    "explanation": "Fransızcada selamlaşma ve vedalaşma günün saatine göre 'Bonjour' ve 'Bonsoir' olarak ayrılır."
+  },
+  {
+    "id": "A1.1-MT-002",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Kişi zamirlerini 'être' fiilinin şimdiki zaman çekimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Je", "right": "suis" },
+      { "left": "Tu", "right": "es" },
+      { "left": "Nous", "right": "sommes" },
+      { "left": "Ils", "right": "sont" }
+    ],
+    "explanation": "'Être' düzensiz bir fiildir ve her özneye göre farklı çekimlenir."
+  },
+  {
+    "id": "A1.1-MT-003",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Kişi zamirlerini 'avoir' fiilinin doğru çekimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "J'", "right": "ai" },
+      { "left": "Elle", "right": "a" },
+      { "left": "Vous", "right": "avez" },
+      { "left": "Elles", "right": "ont" }
+    ],
+    "explanation": "'Avoir' fiili şimdiki zamanda j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont olur."
+  },
+  {
+    "id": "A1.1-MT-004",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sayıları Fransızca yazılışlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "12", "right": "douze" },
+      { "left": "16", "right": "seize" },
+      { "left": "30", "right": "trente" },
+      { "left": "60", "right": "soixante" }
+    ],
+    "explanation": "12 (douze), 16 (seize), 30 (trente) ve 60 (soixante) temel sayılar arasındadır."
+  },
+  {
+    "id": "A1.1-MT-005",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Ülkeleri eril milliyet sıfatlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "la Turquie", "right": "turc" },
+      { "left": "la France", "right": "français" },
+      { "left": "l'Italie", "right": "italien" },
+      { "left": "l'Espagne", "right": "espagnol" }
+    ],
+    "explanation": "Milliyet sıfatları ülke adlarından türetilir ve küçük harfle yazılır."
+  },
+  {
+    "id": "A1.1-MT-006",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Haftanın günlerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "lundi", "right": "Pazartesi" },
+      { "left": "mercredi", "right": "Çarşamba" },
+      { "left": "vendredi", "right": "Cuma" },
+      { "left": "dimanche", "right": "Pazar" }
+    ],
+    "explanation": "Fransızcada haftanın günleri cümle başında olmadığı sürece küçük harfle yazılır."
+  },
+  {
+    "id": "A1.1-MT-007",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Ayları Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "janvier", "right": "Ocak" },
+      { "left": "avril", "right": "Nisan" },
+      { "left": "juillet", "right": "Temmuz" },
+      { "left": "octobre", "right": "Ekim" }
+    ],
+    "explanation": "Fransızcada ay adları cinsiyet belirtmez ve küçük harfle başlar."
+  },
+  {
+    "id": "A1.1-MT-008",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Saatleri Fransızca okunuşlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "08:00", "right": "huit heures" },
+      { "left": "12:00 (öğle)", "right": "midi" },
+      { "left": "09:15", "right": "neuf heures et quart" },
+      { "left": "10:30", "right": "dix heures et demie" }
+    ],
+    "explanation": "Çeyrek geçe için 'et quart', buçuk için 'et demie', öğle 12:00 için 'midi' kullanılır."
+  },
+  {
+    "id": "A1.1-MT-009",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Belirli artikelleri uygun isimlerle eşleştirin.",
+    "pairs": [
+      { "left": "le", "right": "livre (tekil eril)" },
+      { "left": "la", "right": "table (tekil dişil)" },
+      { "left": "l'", "right": "hôtel (sesli/h muet ile başlayan tekil)" },
+      { "left": "les", "right": "stylos (çoğul)" }
+    ],
+    "explanation": "Belirli artikeller ismin cinsiyetine, sayısına ve ilk harfine göre le, la, l' veya les olur."
+  },
+  {
+    "id": "A1.1-MT-010",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İyelik sıfatlarını uygun isimlerle eşleştirin.",
+    "pairs": [
+      { "left": "mon", "right": "frère (benim erkek kardeşim)" },
+      { "left": "ma", "right": "sœur (benim kız kardeşim)" },
+      { "left": "ton", "right": "sac (senin çantan)" },
+      { "left": "ses", "right": "livres (onun kitapları)" }
+    ],
+    "explanation": "Fransızcada iyelik sıfatları sahibin değil, sahip olunan nesnenin cinsiyet ve sayısına uyar."
+  },
+  {
+    "id": "A1.1-MT-011",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Soru kelimelerini Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Qui", "right": "Kim" },
+      { "left": "Où", "right": "Nerede" },
+      { "left": "Comment", "right": "Nasıl" },
+      { "left": "Quel âge", "right": "Kaç yaşında" }
+    ],
+    "explanation": "Temel soru kelimeleri kişinin kimliğini, yeri, durumu ve yaşı sormayı sağlar."
+  },
+  {
+    "id": "A1.1-MT-012",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tanışma sorularını en uygun yanıtlarla eşleştirin.",
+    "pairs": [
+      { "left": "Comment tu t'appelles ?", "right": "Je m'appelle Ali." },
+      { "left": "Quel âge as-tu ?", "right": "J'ai vingt ans." },
+      { "left": "Tu es d'où ?", "right": "Je suis d'Ankara." },
+      { "left": "Comment allez-vous ?", "right": "Très bien, merci." }
+    ],
+    "explanation": "Günlük tanışmada isim, yaş, memleket ve hâl hatır soruları kalıp yanıtlarla karşılanır."
+  },
+  {
+    "id": "A1.1-MT-013",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Aile bireylerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "le père", "right": "baba" },
+      { "left": "la mère", "right": "anne" },
+      { "left": "le fils", "right": "oğul / erkek evlat" },
+      { "left": "la fille", "right": "kız / kız evlat" }
+    ],
+    "explanation": "Aile sözcükleri eril ve dişil artikellerle birlikte öğrenilir."
+  },
+  {
+    "id": "A1.1-MT-014",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sınıf nesnelerini Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "le cahier", "right": "defter" },
+      { "left": "le stylo", "right": "tükenmez kalem" },
+      { "left": "la chaise", "right": "sandalye" },
+      { "left": "le tableau", "right": "yazı tahtası" }
+    ],
+    "explanation": "Sınıfta sık geçen eşyaların artikelleriyle birlikte bilinmesi doğru cümle kurmayı kolaylaştırır."
+  },
+  {
+    "id": "A1.1-MT-015",
+    "subLevel": "A1.1",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Fransızca aksan ve özel işaretleri doğru örnek kelimelerle eşleştirin.",
+    "pairs": [
+      { "left": "é (accent aigu)", "right": "étudiant" },
+      { "left": "è (accent grave)", "right": "mère" },
+      { "left": "ê (accent circonflexe)", "right": "fenêtre" },
+      { "left": "ç (cédille)", "right": "français" }
+    ],
+    "explanation": "Fransızcada aksanlar ve sedil (ç) harflerin telaffuzunu ve bazen kelimenin anlamını belirler."
+  },
+  {
+    "id": "A1.1-ES-001",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Bonjour,", "je est", "étudiant", "à Paris."],
+    "errorIndex": 1,
+    "correction": "je suis",
+    "explanation": "'Je' öznesiyle 'être' fiili 'est' değil, 'suis' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.1-ES-002",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Mon frère", "a", "dix-neuf", "an."],
+    "errorIndex": 3,
+    "correction": "ans.",
+    "explanation": "Birden büyük sayılarda yaş belirtirken 'an' kelimesi çoğul olarak 'ans' yazılır."
+  },
+  {
+    "id": "A1.1-ES-003",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Il", "sont", "étudiants", "à Nice."],
+    "errorIndex": 0,
+    "correction": "Ils",
+    "explanation": "Fiil 'sont' ve isim 'étudiants' çoğul olduğu için özne de çoğul 'Ils' olmalıdır."
+  },
+  {
+    "id": "A1.1-ES-004",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Marie", "est", "français", "et sympa."],
+    "errorIndex": 2,
+    "correction": "française",
+    "explanation": "'Marie' kadın ismi olduğu için milliyet sıfatı dişil biçimde 'française' olmalıdır."
+  },
+  {
+    "id": "A1.1-ES-005",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["J'ai", "un", "gomme", "blanche."],
+    "errorIndex": 1,
+    "correction": "une",
+    "explanation": "'Gomme' dişil bir isim olduğu için belirsiz artikel olarak 'un' değil 'une' alır."
+  },
+  {
+    "id": "A1.1-ES-006",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["J'ai", "une sœur,", "une frère", "et un chat."],
+    "errorIndex": 2,
+    "correction": "un frère",
+    "explanation": "'Frère' eril bir isim olduğu için önünde 'un' artikeli kullanılmalıdır."
+  },
+  {
+    "id": "A1.1-ES-007",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Mon", "sœur", "s'appelle", "Sophie."],
+    "errorIndex": 0,
+    "correction": "Ma",
+    "explanation": "'Sœur' ünsüzle başlayan tekil dişil bir isim olduğu için 'ma' iyelik sıfatını alır."
+  },
+  {
+    "id": "A1.1-ES-008",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Quelle", "heure", "sont-il", "maintenant ?"],
+    "errorIndex": 2,
+    "correction": "est-il",
+    "explanation": "Saat sorarken tekil 'il' zamiriyle daima 'est-il' biçimi kullanılır."
+  },
+  {
+    "id": "A1.1-ES-009",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Bonjour", "madame,", "comment", "vas-vous ?"],
+    "errorIndex": 3,
+    "correction": "allez-vous ?",
+    "explanation": "Resmî 'vous' öznesiyle 'comment allez-vous ?' kalıbı kullanılır."
+  },
+  {
+    "id": "A1.1-ES-010",
+    "subLevel": "A1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Vous", "est", "mon", "professeur."],
+    "errorIndex": 1,
+    "correction": "êtes",
+    "explanation": "'Vous' öznesiyle 'être' fiili 'est' değil, 'êtes' olarak çekimlenir."
+  },
+  {
+    "id": "A1.1-DR-001",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : Bonjour, excusez-moi, comment vous appelez-vous ?",
+    "prompt": "B kişisinin bu soruya vereceği en uygun yanıt hangisidir?",
+    "options": [
+      "Je m'appelle Claire.",
+      "J'ai vingt-cinq ans.",
+      "Il est dix heures.",
+      "Oui, merci beaucoup."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Comment vous appelez-vous ?' sorusu adınızı sorar; yanıt 'Je m'appelle...' ile verilir."
+  },
+  {
+    "id": "A1.1-DR-002",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Bonjour ! Je m'appelle Lucas. J'ai dix-neuf ans et je suis étudiant à Lyon. Mon anniversaire est en octobre.",
+    "prompt": "Metne göre Lucas hakkında hangisi doğrudur?",
+    "options": [
+      "Lucas yirmi dokuz yaşındadır.",
+      "Lucas bir öğretmen olarak çalışmaktadır.",
+      "Lucas'ın doğum günü ekim ayındadır.",
+      "Lucas Marsilya'da yaşamaktadır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Metindeki 'Mon anniversaire est en octobre' cümlesi doğum gününün ekim ayında olduğunu gösterir."
+  },
+  {
+    "id": "A1.1-DR-003",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : Merci beaucoup pour votre aide !",
+    "prompt": "B kişisinin bu teşekküre vereceği en doğal yanıt hangisidir?",
+    "options": [
+      "Bonne nuit !",
+      "De rien, avec plaisir !",
+      "Quel âge avez-vous ?",
+      "À lundi prochain."
+    ],
+    "correctIndex": 1,
+    "explanation": "Bir teşekküre kibar biçimde karşılık vermek için 'De rien, avec plaisir !' (Rica ederim, memnuniyetle!) denir."
+  },
+  {
+    "id": "A1.1-DR-004",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Cours de français A1 : le mardi et le jeudi, de 18h30 à 20h00. Salle 12.",
+    "prompt": "Duyuruya göre Fransızca dersi ne zamandır?",
+    "options": [
+      "Sadece pazartesi akşamları",
+      "Salı ve çarşamba sabahları",
+      "Her gün saat 12:00'de",
+      "Salı ve perşembe saat 18:30 – 20:00 arası"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Le mardi' salı, 'le jeudi' ise perşembe gününü ifade eder."
+  },
+  {
+    "id": "A1.1-DR-005",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : Salut Paul, ça va ?",
+    "prompt": "Paul'ün bu selamlaşmaya vereceği en doğal yanıt hangisidir?",
+    "options": [
+      "Oui, ça va très bien, merci ! Et toi ?",
+      "Je suis espagnol.",
+      "Il est midi et quart.",
+      "Non, c'est un stylo."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ça va ?' sorusuna samimi biçimde 'Oui, ça va très bien, merci ! Et toi ?' yanıtı verilir."
+  },
+  {
+    "id": "A1.1-DR-006",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Voici ma famille : mon père s'appelle Karim, il a cinquante ans. Ma mère s'appelle Nadia et ma sœur a douze ans.",
+    "prompt": "Metne göre aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Karim on iki yaşındadır.",
+      "Nadia konuşmacının kız kardeşidir.",
+      "Konuşmacının babası elli yaşındadır.",
+      "Konuşmacının iki erkek kardeşi vardır."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mon père s'appelle Karim, il a cinquante ans' cümlesi babanın 50 yaşında olduğunu belirtir."
+  },
+  {
+    "id": "A1.1-DR-007",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : Pardon, comment ça s'écrit, « Chloé » ?",
+    "prompt": "B kişisi bu soruya nasıl yanıt vermelidir?",
+    "options": [
+      "J'ai trente ans.",
+      "C-H-L-O-É.",
+      "Je suis de Nantes.",
+      "Il est cinq heures."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Comment ça s'écrit ?' sorusu bir kelimenin veya ismin harf harf yazılışını ister."
+  },
+  {
+    "id": "A1.1-DR-008",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Bibliothèque municipale : ouverte du lundi au vendredi, de 9h00 à 18h00. Fermée le samedi et le dimanche.",
+    "prompt": "Bilgiye göre kütüphane hangi günler kapalıdır?",
+    "options": [
+      "Pazartesi ve salı",
+      "Çarşamba ve cuma",
+      "Sadece pazar günü",
+      "Cumartesi ve pazar"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Fermée le samedi et le dimanche' ifadesi cumartesi ve pazar günleri kapalı olduğunu bildirir."
+  },
+  {
+    "id": "A1.1-DR-009",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : Au revoir, bonne soirée !",
+    "prompt": "B kişisinin bu vedalaşmaya en uygun yanıtı hangisidir?",
+    "options": [
+      "Merci, bonne soirée à vous aussi !",
+      "Enchanté, je m'appelle Marc.",
+      "C'est mon cahier vert.",
+      "J'ai dix-sept ans."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Bonne soirée !' (İyi akşamlar!) dileğine 'bonne soirée à vous aussi !' (size de iyi akşamlar!) diye karşılık verilir."
+  },
+  {
+    "id": "A1.1-DR-010",
+    "subLevel": "A1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "A : Quelle heure est-il, s'il vous plaît ?\nB : Il est onze heures moins le quart.",
+    "prompt": "B kişisine göre saat kaçtır?",
+    "options": ["11:15", "11:45", "10:45", "10:15"],
+    "correctIndex": 2,
+    "explanation": "'Onze heures moins le quart' (11'e çeyrek var) saat 10:45 anlamındadır."
+  }
+]

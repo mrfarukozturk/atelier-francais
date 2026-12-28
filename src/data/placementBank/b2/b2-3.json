@@ -1,0 +1,1981 @@
+[
+  {
+    "id": "B2.3-MC-001",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Resmî bir yönetim kurulu raporunda (registre soutenu) hangi cümle en uygun üslubu yansıtır?",
+    "options": [
+      "Le chiffre d'affaires a fléchi sensiblement en raison d'un recul de la demande.",
+      "Les ventes ont pas mal chuté parce que les gens ont zappé l'offre.",
+      "On a pris une sacrée claque sur les ventes ce trimestre.",
+      "Y a eu une grosse baisse des ventes vu que personne n'en voulait."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Fléchir sensiblement' ve 'en raison d'un recul' resmî kurumsal raporlara özgü üst düzey (soutenu) ifadelerdir."
+  },
+  {
+    "id": "B2.3-MC-002",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Günlük konuşmadaki « J'ai enfin pigé ce mécanisme » (registre familier) cümlesindeki « piger » fiilinin resmî/kitabî (registre soutenu) karşılığı hangisidir?",
+    "options": [
+      "bâcler",
+      "appréhender",
+      "bosser",
+      "égarer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Samimi dildeki 'piger' (anlamak, kavramak) fiilinin gündelik karşılığı 'comprendre', üst düzey karşılığı ise 'appréhender' veya 'saisir'dir."
+  },
+  {
+    "id": "B2.3-MC-003",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Bir bakanlığa yazılan resmî dilekçede « Je veux vous demander une bourse » yerine hangi ifade tercih edilmelidir?",
+    "options": [
+      "Je vous réclame une bourse tout de suite.",
+      "Faut que vous me filiez une bourse.",
+      "J'ai l'honneur de solliciter l'attribution d'une bourse.",
+      "Est-ce que je pourrais avoir une bourse, merci ?"
+    ],
+    "correctIndex": 2,
+    "explanation": "Resmî yazışmalarda 'solliciter l'attribution de' ve 'avoir l'honneur de' kalıpları registre soutenu standardıdır."
+  },
+  {
+    "id": "B2.3-MC-004",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "« La direction redoute que cette gaffe n'entache notre réputation. » cümlesindeki samimi « gaffe » sözcüğünün resmî (soutenu) karşılığı hangisidir?",
+    "options": [
+      "un truc",
+      "un boulot",
+      "un bouquin",
+      "une bévue"
+    ],
+    "correctIndex": 3,
+    "explanation": "Samimi 'une gaffe' (pot, gaf) sözcüğünün standart karşılığı 'une maladresse/erreur', üst düzey karşılığı ise 'une bévue'dür."
+  },
+  {
+    "id": "B2.3-MC-005",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Aşağıdaki soru biçimlerinden hangisi « registre soutenu » (devrik yapılı resmî soru) örneğidir?",
+    "options": [
+      "Auriez-vous l'amabilité de me transmettre le procès-verbal ?",
+      "Est-ce que vous pouvez m'envoyer le compte rendu ?",
+      "Vous pourriez me passer le PV ?",
+      "Tu me balances le rapport s'il te plaît ?"
+    ],
+    "correctIndex": 0,
+    "explanation": "Özne-fiil devrikligi ('Auriez-vous...') ve kibarlık formülleri ('l'amabilité de') registre soutenu soru yapısını belirler."
+  },
+  {
+    "id": "B2.3-MC-006",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "« Son dernier bouquin m'a beaucoup plu » cümlesi samimi (familier) üsluptadır; « bouquin » kelimesinin kitabî/resmî (soutenu) karşılığı nedir?",
+    "options": [
+      "un papier",
+      "un ouvrage",
+      "un machin",
+      "un canard"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Bouquin' (familier) -> 'livre' (courant) -> 'ouvrage' (soutenu) üçlüsü kitap sözcüğünün üslup basamaklarıdır."
+  },
+  {
+    "id": "B2.3-MC-007",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« En 1945, la romancière publia son chef-d'œuvre et ___ aussitôt une notoriété internationale. » cümlesinde boşluğa 'acquérir' fiilinin passé simple çekimi nasıl gelmelidir?",
+    "options": [
+      "acquéra",
+      "acquiert",
+      "acquit",
+      "acquérit"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Acquérir' fiilinin 3. tekil şahıs passé simple çekimi düzensiz biçimde 'il/elle acquit' şeklindedir."
+  },
+  {
+    "id": "B2.3-MC-008",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "reading",
+    "weight": 1,
+    "prompt": "Bir biyografi metninde geçen « Elle naquit à Marseille, y vécut vingt ans puis sut s'imposer à Paris » cümlesindeki üç fiil (« naquit », « vécut », « sut ») hangi mastarlara aittir?",
+    "options": [
+      "nager, venir, suivre",
+      "noyer, voir, suer",
+      "nouer, vêtir, suffire",
+      "naître, vivre, savoir"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Naquit' (naître), 'vécut' (vivre) ve 'sut' (savoir) edebi ve biyografik metinlerde çok sık rastlanan passé simple biçimleridir."
+  },
+  {
+    "id": "B2.3-MC-009",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« Dès que les négociateurs ___ dans la salle, les discussions prirent une tournure décisive. » cümlesinde 'venir' fiilinin passé simple (3. çoğul) biçimi hangisidir?",
+    "options": [
+      "vinrent",
+      "venèrent",
+      "virent",
+      "viennent"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Venir' fiilinin passé simple çekimi 'il vint / ils vinrent' şeklinde kurulur ('virent' ise 'voir' fiilidir)."
+  },
+  {
+    "id": "B2.3-MC-010",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« Face à la crise, le gouvernement ___ prendre des mesures d'urgence dès le mois suivant. » (devoir — passé simple)",
+    "options": [
+      "devait",
+      "dut",
+      "dû",
+      "doit"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Devoir' fiilinin 3. tekil şahıs passé simple çekimi şapkalı olmayan 'dut'tur ('dû' geçmiş zaman ortacıdır)."
+  },
+  {
+    "id": "B2.3-MC-011",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "reading",
+    "weight": 1,
+    "prompt": "Tarihî bir makalede geçen « Les deux délégations se tinrent à l'écart et ne purent trouver d'accord » cümlesindeki 'tinrent' ve 'purent' fiilleri sırasıyla ne anlama gelir?",
+    "options": [
+      "tenter / purifier",
+      "teindre / punir",
+      "tenir / pouvoir",
+      "tirer / paraître"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Se tinrent' 'se tenir' (durmak/kalmak), 'purent' ise 'pouvoir' (yapabilmek) fiilinin passé simple 3. çoğul çekimidir."
+  },
+  {
+    "id": "B2.3-MC-012",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cette réforme fiscale ne convainc ___ les petites entreprises, qui jugent le dispositif toujours trop lourd.",
+    "options": [
+      "pas guère",
+      "aucune",
+      "point pas",
+      "guère"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Ne ... guère' (neredeyse hiç / pek değil) tek başına yeterli bir olumsuzluktur; asla 'pas' ile birleştirilmez."
+  },
+  {
+    "id": "B2.3-MC-013",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le ministère a précisé que cette directive ___ remettait aucunement en cause les acquis sociaux existants.",
+    "options": [
+      "ne",
+      "ne pas",
+      "sans",
+      "ni"
+    ],
+    "correctIndex": 0,
+    "explanation": "Güçlü yadsıma zarfı 'aucunement' (hiçbir şekilde / kesinlikle) fiilden önce yalnız 'ne' ile eşleşir: 'ne ... aucunement'."
+  },
+  {
+    "id": "B2.3-MC-014",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'alerte s'est déclenchée sans que le responsable de nuit ___ averti à temps.",
+    "options": [
+      "n'a été",
+      "n'ait été",
+      "est été",
+      "serait"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Sans que' bağlacı daima 'subjonctif' ister; burada edilgen geçmiş zaman için 'n'ait été' (veya 'ait été') kullanılır."
+  },
+  {
+    "id": "B2.3-MC-015",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Dans ce village isolé, on ne capte ___ réseau mobile ___ connexion haut débit.",
+    "options": [
+      "pas / ni",
+      "aucun / et",
+      "ni / ni",
+      "guère / ni"
+    ],
+    "correctIndex": 2,
+    "explanation": "İki unsuru birlikte dışlayan 'ne ... ni ... ni' yapısında belirsiz veya kısmi artikeller düşer."
+  },
+  {
+    "id": "B2.3-MC-016",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "En réalité, l'incident n'a duré ___ quelques minutes, mais il a perturbé tout le trafic ferroviaire.",
+    "options": [
+      "pas",
+      "guère",
+      "aucunement",
+      "que"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sınırlama bildiren 'ne ... que' (yalnızca / sadece) kalıbı olayı küçümsemek veya sınırlamak için kullanılır."
+  },
+  {
+    "id": "B2.3-MC-017",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Après ___ longuement aux enjeux éthiques du projet, Claire a choisi de refuser le mandat.",
+    "options": [
+      "avoir réfléchi",
+      "réfléchir",
+      "être réfléchie",
+      "ayant réfléchi"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Après' edatı tamamlanmış bir önceki eylemi anlatırken her zaman 'infinitif passé' (avoir/être + p.p.) gerektirir."
+  },
+  {
+    "id": "B2.3-MC-018",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Après ___ à bord du dernier ferry, les deux voyageuses ont enfin pu se reposer.",
+    "options": [
+      "avoir monté",
+      "être montées",
+      "être monté",
+      "s'être montées"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Monter' (binmek/çıkmak) burada geçişsiz olduğu için 'être' ile çekimlenir ve dişil çoğul özneyle 'être montées' olur."
+  },
+  {
+    "id": "B2.3-MC-019",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le technicien a été félicité pour ___ la panne électrique en moins d'une demi-heure.",
+    "options": [
+      "résoudre",
+      "être résolu",
+      "avoir résolu",
+      "avoir été résolu"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Pour + infinitif passé' (yaptığı için) geçmişte tamamlanmış ve övgüye konu olmuş bir nedeni bildirir."
+  },
+  {
+    "id": "B2.3-MC-020",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Hélène regrette profondément de ___ ces remarques blessantes lors de la réunion d'hier.",
+    "options": [
+      "ne pas dire",
+      "n'avoir pas dit",
+      "ne s'être pas dite",
+      "ne pas avoir formulé"
+    ],
+    "correctIndex": 3,
+    "explanation": "Olumsuz 'infinitif passé' kuruluşunda 'ne pas' öbeği yardımcı fiilin ('avoir') önüne geçer: 'ne pas avoir formulé'."
+  },
+  {
+    "id": "B2.3-MC-021",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les lettres confidentielles qu'elle affirme ___ dès lundi matin ne figurent pas dans les archives.",
+    "options": [
+      "avoir expédiées",
+      "avoir expédié",
+      "être expédiées",
+      "avoir été expédié"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Que' ilgi zamiri dişil çoğul 'les lettres' yerine geçtiği ve mastar fiilinden önce geldiği için 'expédiées' uyumlanır."
+  },
+  {
+    "id": "B2.3-MC-022",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Bir panel tartışmasında rakibin görüşünü bütünüyle reddetmeden önce kaçınılmaz bir gerçeği resmî dille vurgulamak için hangi kalıp kullanılır?",
+    "options": [
+      "C'est n'importe quoi ce que tu racontes.",
+      "Force est de constater que les chiffres contredisent cette hypothèse.",
+      "Franchement, vous avez tout faux sur ce point.",
+      "Peu importe, on verra bien plus tard."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Force est de constater que...' kalıbı tartışmada 'kabul etmek gerekir ki / gerçek şu ki' anlamında zarif ve resmî bir geçiş sağlar."
+  },
+  {
+    "id": "B2.3-MC-023",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "« Je conçois tout à fait votre impatience ; il n'en ___ pas moins que la procédure légale doit être respectée. »",
+    "options": [
+      "reste guère",
+      "tient",
+      "demeure",
+      "revient"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Il n'en demeure pas moins que...' (buna rağmen yine de şu gerçek değişmez ki) üst düzey tartışma kalıbıdır."
+  },
+  {
+    "id": "B2.3-MC-024",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Bir uzlaşma metninde « Anlaşmazlık tamamen çözülmedi, ama yine de ilk adım atıldı » anlamını veren resmî bağlaç hangisidir?",
+    "options": [
+      "Tant pis",
+      "Bref",
+      "D'ailleurs",
+      "Pour autant"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Pour autant' (buna karşın / yine de) genellikle olumsuz veya ödünleşimli yapılarda önceki yargıyı dengelemek için kullanılır."
+  },
+  {
+    "id": "B2.3-MC-025",
+    "subLevel": "B2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Resmî bir e-postayı kapatırken kullanılan en ölçülü ve profesyonel B2/C1 kapanış ifadesi hangisidir?",
+    "options": [
+      "Je vous prie d'agréer, Madame, mes salutations distinguées.",
+      "À plus tard, merci d'avance !",
+      "Bisous et bonne journée !",
+      "Salut, tiens-moi au jus."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Je vous prie d'agréer... mes salutations distinguées' resmî Fransızca yazışmaların temel kapanış formülüdür."
+  },
+  {
+    "id": "B2.3-FB-001",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Après ___ (revoir — infinitif passé) chaque clause du contrat, le juriste a donné son feu vert.",
+    "acceptedAnswers": [
+      "avoir revu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Après' edatından sonra 'revoir' fiilinin 'avoir' ile kurulan infinitif passé biçimi 'avoir revu' gelir."
+  },
+  {
+    "id": "B2.3-FB-002",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Après ___ (s'entretenir — infinitif passé, dişil tekil özne 'la directrice') avec les syndicats, la directrice a publié un communiqué.",
+    "acceptedAnswers": [
+      "s'être entretenue"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dönüşlü fiil 's'entretenir' infinitif passé'de 'être' ile kurulur ve 'se' dolaysız nesne olduğu için 'la directrice' ile 'entretenue' uyumlanır."
+  },
+  {
+    "id": "B2.3-FB-003",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Amélie a quitté la salle de conférence sans s'être ___ (rendre — 'se rendre compte' deyiminde geçmiş zaman ortacı) compte de l'oubli de son dossier.",
+    "acceptedAnswers": [
+      "rendu"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Se rendre compte' yapısında 'compte' dolaysız nesne ve 'se' dolaylı nesne olduğundan 'rendu' değişmez kalır."
+  },
+  {
+    "id": "B2.3-FB-004",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les chercheurs ont été récompensés pour ___ (découvrir — infinitif passé) ce traitement novateur.",
+    "acceptedAnswers": [
+      "avoir découvert"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Pour + infinitif passé' geçmişte tamamlanan başarının gerekçesini sunar: 'avoir découvert'."
+  },
+  {
+    "id": "B2.3-FB-005",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Après ___ (revenir — infinitif passé, eril çoğul özne 'les ingénieurs') de leur mission sur le terrain, les ingénieurs ont rédigé le rapport.",
+    "acceptedAnswers": [
+      "être revenus"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Revenir' fiili 'être' yardımcı fiiliyle çekimlendiği için eril çoğul özneyle 'être revenus' biçiminde uyumlanır."
+  },
+  {
+    "id": "B2.3-FB-006",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Dans cette région aride, il ne pleut ___ (karmaşık olumsuzluk zarfı: 'neredeyse hiç / pek değil' — 'ne ... ...') entre juin et septembre.",
+    "acceptedAnswers": [
+      "guère"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ne ... guère' kalıbı 'peu / presque pas' anlamını resmî ve edebî tonda verir."
+  },
+  {
+    "id": "B2.3-FB-007",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ces rumeurs ne sont ___ (karmaşık olumsuzluk zarfı: 'hiçbir şekilde / kesinlikle' — '-ment' ile biten, 'nullement' değil) fondées sur des faits vérifiables.",
+    "acceptedAnswers": [
+      "aucunement"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ne ... aucunement' kalıbı bir iddianın kesin olarak temelsiz olduğunu vurgular."
+  },
+  {
+    "id": "B2.3-FB-008",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le témoin a disparu ___ (iki sözcüklü bağlaç: '-meden / kimse fark etmeden' + subjonctif) personne ne s'aperçoive de son départ.",
+    "acceptedAnswers": [
+      "sans que"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Farklı özneyle olumsuz yan cümle kurarken 'sans que (+ ne explétif) + subjonctif' kullanılır."
+  },
+  {
+    "id": "B2.3-FB-009",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Malgré l'attente, le comité n'a pris ___ (olumsuzluk sıfatı: 'hiçbir' — dişil tekil 'décision' önünde) décision définitive ce soir-là.",
+    "acceptedAnswers": [
+      "aucune"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ne ... aucun(e)' yapısında belirsiz artikel kullanılmaz ve sıfat dişil 'décision' ile 'aucune' olarak uyumlanır."
+  },
+  {
+    "id": "B2.3-FB-010",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le rapport ne comporte ni erreur de calcul ___ (çifte olumsuzluk bağlacı) omission majeure.",
+    "acceptedAnswers": [
+      "ni"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ne ... ni ... ni' çifte olumsuzluğu paralel iki unsuru artikelsiz bağlar."
+  },
+  {
+    "id": "B2.3-FB-011",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "En 1889, l'exposition universelle ___ (être — passé simple, 3e pers. sg.) inaugurée à Paris avec la tour Eiffel.",
+    "acceptedAnswers": [
+      "fut"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Tarihî ve gazetecilik metinlerinde 'être' fiilinin 3. tekil passé simple biçimi 'fut'tur (şapka konmaz)."
+  },
+  {
+    "id": "B2.3-FB-012",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Après de longues délibérations, les membres du jury ___ (faire — passé simple, 3e pers. pl.) connaître leur verdict.",
+    "acceptedAnswers": [
+      "firent"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Faire' fiilinin 3. çoğul passé simple çekimi 'firent' şeklindedir."
+  },
+  {
+    "id": "B2.3-FB-013",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Cet écrivain engagé ___ (écrire — passé simple, 3e pers. sg.) trois essais majeurs entre 1954 et 1960.",
+    "acceptedAnswers": [
+      "écrivit"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Écrire' fiilinin 3. tekil passé simple biçimi 'écrivit'tir."
+  },
+  {
+    "id": "B2.3-FB-014",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "L'exploratrice ___ (prendre — passé simple, 3e pers. sg.) la route du col dès les premières lueurs de l'aube.",
+    "acceptedAnswers": [
+      "prit"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Prendre' fiilinin 3. tekil passé simple çekimi 'prit' şeklindedir."
+  },
+  {
+    "id": "B2.3-FB-015",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les témoins oculaires ___ (voir — passé simple, 3e pers. pl.) le navire disparaître dans le brouillard.",
+    "acceptedAnswers": [
+      "virent"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Voir' fiilinin 3. çoğul passé simple çekimi 'virent'tir."
+  },
+  {
+    "id": "B2.3-FB-016",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Samimi dildeki « bosser dur » ifadesinin resmî/kitabî (registre soutenu) karşılığı « ___ sans relâche » (mastar: 'çaba göstermek / çalışmak', « œ » harfiyle başlayan fiil).",
+    "acceptedAnswers": [
+      "œuvrer"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Bosser' (familier) -> 'travailler' (courant) -> 'œuvrer' (soutenu) bir amaç uğrunda çalışmayı üslupça yükseltir."
+  },
+  {
+    "id": "B2.3-FB-017",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "« Je reconnais la pertinence de votre remarque ; il n'en ___ (kalıp: 'yine de değişmez ki' — 'demeurer' veya 'rester', 3. tekil şimdiki zaman; 'demeurer' kullanın) pas moins que la loi nous y oblige. »",
+    "acceptedAnswers": [
+      "demeure"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Tartışmada 'buna rağmen yine de geçerlidir ki' anlamında 'il n'en demeure pas moins que' kullanılır."
+  },
+  {
+    "id": "B2.3-FB-018",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Resmî mektup başlangıcı: « ___ (emir kipi, 2. çoğul: 'lütfen ...' — 'vouloir' fiilinin kibar istek formu) trouver ci-joint les pièces demandées. »",
+    "acceptedAnswers": [
+      "Veuillez"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Resmî yazışmalarda 'lütfen' anlamını kibar bir emirle vermek için 'Veuillez + mastar' kalıbı kullanılır."
+  },
+  {
+    "id": "B2.3-FB-019",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Samimi/gündelik dildeki « avoir peur / flipper » yerine resmî dilde « korkmak / endişeyle beklemek » anlamında kullanılan fiil: « Nous ___ (redouter — şimdiki zaman, 1. çoğul) une hausse des tensions. »",
+    "acceptedAnswers": [
+      "redoutons"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Flipper' (familier) -> 'avoir peur' (courant) -> 'redouter' (soutenu) korku ve endişe üslubunu yansıtır."
+  },
+  {
+    "id": "B2.3-FB-020",
+    "subLevel": "B2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tartışmada 'gerçeği kabul etmek gerekir ki' anlamındaki resmî kalıp: « ___ (tek sözcük: 'zorunluluk / kaçınılmaz gerçek') est de constater que ce modèle a atteint ses limites. »",
+    "acceptedAnswers": [
+      "Force"
+    ],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Force est de constater que...' resmî söylemde kaçınılmaz bir saptamayı dile getirmek için kullanılır."
+  },
+  {
+    "id": "B2.3-WO-001",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak 'infinitif passé' cümlesini oluşturun. (Anlam: Bütün belgeleri inceledikten sonra komite kararını açıkladı.)",
+    "tokens": [
+      "les dossiers,",
+      "Après",
+      "le comité",
+      "examiné",
+      "a rendu",
+      "avoir",
+      "sa décision",
+      "."
+    ],
+    "correctOrder": [
+      "Après",
+      "avoir",
+      "examiné",
+      "les dossiers,",
+      "le comité",
+      "a rendu",
+      "sa décision",
+      "."
+    ],
+    "explanation": "'Après + avoir + participe passé' öncelikli eylemi kurar, ardından ana cümlenin özne ve yüklemi gelir."
+  },
+  {
+    "id": "B2.3-WO-002",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak karmaşık olumsuzluk cümlesini oluşturun. (Anlam: Bu önlemler yerel ekonomiyi neredeyse hiç etkilemeyecektir.)",
+    "tokens": [
+      "n'affecteront",
+      "Ces mesures",
+      "guère",
+      "locale",
+      "l'économie",
+      "."
+    ],
+    "correctOrder": [
+      "Ces mesures",
+      "n'affecteront",
+      "guère",
+      "l'économie",
+      "locale",
+      "."
+    ],
+    "explanation": "'Ne ... guère' olumsuzluğu çekimli fiili çevreler ('n'affecteront guère') ve ardından doğrudan nesne gelir."
+  },
+  {
+    "id": "B2.3-WO-003",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Bu gecikme ekibin motivasyonunu hiçbir şekilde azaltmadı.)",
+    "tokens": [
+      "l'élan",
+      "Ce retard",
+      "aucunement",
+      "de l'équipe",
+      "freiné",
+      "n'a",
+      "."
+    ],
+    "correctOrder": [
+      "Ce retard",
+      "n'a",
+      "aucunement",
+      "freiné",
+      "l'élan",
+      "de l'équipe",
+      "."
+    ],
+    "explanation": "Bileşik zamanlı olumsuzlukta 'aucunement' yardımcı fiil ile geçmiş zaman ortacı arasında yer alır: 'n'a aucunement freiné'."
+  },
+  {
+    "id": "B2.3-WO-004",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Hiç kimse fark etmeden dosyayı arşive yerleştirdi.)",
+    "tokens": [
+      "le dossier",
+      "sans que",
+      "Il a rangé",
+      "s'en aperçoive",
+      "personne",
+      "."
+    ],
+    "correctOrder": [
+      "Il a rangé",
+      "le dossier",
+      "sans que",
+      "personne",
+      "s'en aperçoive",
+      "."
+    ],
+    "explanation": "'Sans que + personne' yapısında olumsuz anlam zaten mevcut olduğundan 'pas' kullanılmaz ve fiil subjonctif olur."
+  },
+  {
+    "id": "B2.3-WO-005",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak dönüşlü fiilli 'infinitif passé' cümlesini oluşturun. (Anlam: Hata yaptığını fark edince müşteriden özür diledi.)",
+    "tokens": [
+      "s'être",
+      "de son erreur,",
+      "Après",
+      "elle a présenté",
+      "aperçue",
+      "ses excuses",
+      "."
+    ],
+    "correctOrder": [
+      "Après",
+      "s'être",
+      "aperçue",
+      "de son erreur,",
+      "elle a présenté",
+      "ses excuses",
+      "."
+    ],
+    "explanation": "'S'apercevoir de' fiilinin infinitif passé biçiminde ortaç dişil özne ('elle') ile 'aperçue' olarak uyumlanır."
+  },
+  {
+    "id": "B2.3-WO-006",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak resmî soru cümlesini oluşturun. (Anlam: Ek belgeleri Cuma gününden önce iletebilir misiniz?)",
+    "tokens": [
+      "pièces",
+      "les",
+      "Pourriez-vous",
+      "avant vendredi",
+      "transmettre",
+      "complémentaires",
+      "?"
+    ],
+    "correctOrder": [
+      "Pourriez-vous",
+      "transmettre",
+      "les",
+      "pièces",
+      "complémentaires",
+      "avant vendredi",
+      "?"
+    ],
+    "explanation": "Resmî devrik soru 'Pourriez-vous + mastar' sırasıyla kurulur ve sıfat adın ardından gelir."
+  },
+  {
+    "id": "B2.3-WO-007",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak çifte olumsuzluk cümlesini oluşturun. (Anlam: Adayın ne diploması ne de deneyimi vardı.)",
+    "tokens": [
+      "expérience",
+      "Le candidat",
+      "ni",
+      "diplôme",
+      "n'avait",
+      "ni",
+      "."
+    ],
+    "correctOrder": [
+      "Le candidat",
+      "n'avait",
+      "ni",
+      "diplôme",
+      "ni",
+      "expérience",
+      "."
+    ],
+    "explanation": "'Ne ... ni ... ni' çifte olumsuzluğu doğrudan nesnelerin önündeki belirsiz ve kısmi artikelleri düşürür."
+  },
+  {
+    "id": "B2.3-WO-008",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak edebî 'passé simple' cümlesini oluşturun. (Anlam: Şair yirmi yaşında Paris'e geldi ve ilk kitabını yayımladı.)",
+    "tokens": [
+      "vint",
+      "à vingt ans",
+      "Le poète",
+      "et publia",
+      "à Paris",
+      "son premier recueil",
+      "."
+    ],
+    "correctOrder": [
+      "Le poète",
+      "vint",
+      "à Paris",
+      "à vingt ans",
+      "et publia",
+      "son premier recueil",
+      "."
+    ],
+    "explanation": "Tarihî/edebî anlatıda peş peşe olaylar passé simple ('vint ... et publia') ile aktarılır."
+  },
+  {
+    "id": "B2.3-WO-009",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak resmî tartışma kalıbını oluşturun. (Anlam: Kabul etmek gerekir ki bu yöntem meyvelerini verdi.)",
+    "tokens": [
+      "de constater",
+      "ses fruits",
+      "Force",
+      "que",
+      "a porté",
+      "est",
+      "cette méthode",
+      "."
+    ],
+    "correctOrder": [
+      "Force",
+      "est",
+      "de constater",
+      "que",
+      "cette méthode",
+      "a porté",
+      "ses fruits",
+      "."
+    ],
+    "explanation": "'Force est de constater que' kalıbı cümle başında değişmez bir giriş ifadesi oluşturur."
+  },
+  {
+    "id": "B2.3-WO-010",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak olumsuz 'infinitif passé' cümlesini oluşturun. (Anlam: Toplantıya katılmadığı için pişmanlık duyuyor.)",
+    "tokens": [
+      "à la séance",
+      "de",
+      "Il regrette",
+      "assisté",
+      "avoir",
+      "ne pas",
+      "."
+    ],
+    "correctOrder": [
+      "Il regrette",
+      "de",
+      "ne pas",
+      "avoir",
+      "assisté",
+      "à la séance",
+      "."
+    ],
+    "explanation": "'Regretter de + infinitif passé' olumsuz kurulduğunda 'ne pas' yardımcı fiilin önünde kalır."
+  },
+  {
+    "id": "B2.3-WO-011",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak resmî yazışma cümlesini oluşturun. (Anlam: Lütfen ekte güncel başvuru dosyasını bulunuz.)",
+    "tokens": [
+      "ci-joint",
+      "Veuillez",
+      "de candidature",
+      "actualisé",
+      "trouver",
+      "le dossier",
+      "."
+    ],
+    "correctOrder": [
+      "Veuillez",
+      "trouver",
+      "ci-joint",
+      "le dossier",
+      "de candidature",
+      "actualisé",
+      "."
+    ],
+    "explanation": "Resmî e-posta kalıbı 'Veuillez trouver ci-joint + nesne' sırasını izler."
+  },
+  {
+    "id": "B2.3-WO-012",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak gazetecilik metni cümlesini oluşturun. (Anlam: İki ülke antlaşmayı imzaladı ve yeni bir dönem başladı.)",
+    "tokens": [
+      "Les deux pays",
+      "une nouvelle ère",
+      "le traité",
+      "signèrent",
+      "s'ouvrit",
+      "et",
+      "."
+    ],
+    "correctOrder": [
+      "Les deux pays",
+      "signèrent",
+      "le traité",
+      "et",
+      "une nouvelle ère",
+      "s'ouvrit",
+      "."
+    ],
+    "explanation": "Basın ve tarih yazımında ardışık iki geçmiş olay 'signèrent ... et ... s'ouvrit' ile anlatılır."
+  },
+  {
+    "id": "B2.3-WO-013",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak sınırlama cümlesini oluşturun. (Anlam: Bu önlemler yalnızca en acil sorunları çözüyor.)",
+    "tokens": [
+      "ne règlent",
+      "Ces dispositifs",
+      "que",
+      "les plus",
+      "les difficultés",
+      "urgentes",
+      "."
+    ],
+    "correctOrder": [
+      "Ces dispositifs",
+      "ne règlent",
+      "que",
+      "les difficultés",
+      "les plus",
+      "urgentes",
+      "."
+    ],
+    "explanation": "'Ne ... que' yapısı fiilin hemen ardından sınırlandırılan ad öbeğini getirir."
+  },
+  {
+    "id": "B2.3-WO-014",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Yanıt verdiğiniz için size teşekkür ederim — kibar geçmiş teşekkür kalıbı).",
+    "tokens": [
+      "d'avoir",
+      "Je vous",
+      "avec autant",
+      "remercie",
+      "répondu",
+      "de célérité",
+      "."
+    ],
+    "correctOrder": [
+      "Je vous",
+      "remercie",
+      "d'avoir",
+      "répondu",
+      "avec autant",
+      "de célérité",
+      "."
+    ],
+    "explanation": "'Remercier quelqu'un de + infinitif passé' resmî ve kibar teşekkür kalıbıdır ('célérité' = sürat, soutenu)."
+  },
+  {
+    "id": "B2.3-WO-015",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Bununla birlikte bu sonuç tüm endişeleri ortadan kaldırmıyor.)",
+    "tokens": [
+      "ne lève pas",
+      "ce résultat",
+      "Pour autant,",
+      "les réserves",
+      "toutes",
+      "."
+    ],
+    "correctOrder": [
+      "Pour autant,",
+      "ce résultat",
+      "ne lève pas",
+      "toutes",
+      "les réserves",
+      "."
+    ],
+    "explanation": "'Pour autant' cümle başında önceki yargıyı dengeleyici bir karşıtlık kurar."
+  },
+  {
+    "id": "B2.3-WO-016",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: İlk seçkin eserler bu müzede sergilendi.)",
+    "tokens": [
+      "furent",
+      "Les premières",
+      "dans ce musée",
+      "exposées",
+      "toiles",
+      "."
+    ],
+    "correctOrder": [
+      "Les premières",
+      "toiles",
+      "furent",
+      "exposées",
+      "dans ce musée",
+      "."
+    ],
+    "explanation": "Edilgen passé simple yapısı 'furent + participe passé' olarak dişil çoğul özneyle uyumlanır."
+  },
+  {
+    "id": "B2.3-WO-017",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Artık bu eski yazılımdan pek yararlanılmıyor.)",
+    "tokens": [
+      "On",
+      "de cet",
+      "n'a plus",
+      "guère",
+      "l'usage",
+      "ancien outil",
+      "."
+    ],
+    "correctOrder": [
+      "On",
+      "n'a plus",
+      "guère",
+      "l'usage",
+      "de cet",
+      "ancien outil",
+      "."
+    ],
+    "explanation": "'Ne plus guère' (artık neredeyse hiç) ifadesinde 'plus' ve 'guère' ardışık gelir."
+  },
+  {
+    "id": "B2.3-WO-018",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Yine de bu yasal çerçevenin güncellenmesi gerektiği gerçeği değişmez.)",
+    "tokens": [
+      "Il",
+      "pas moins",
+      "doit être",
+      "n'en demeure",
+      "que ce cadre",
+      "révisé",
+      "."
+    ],
+    "correctOrder": [
+      "Il",
+      "n'en demeure",
+      "pas moins",
+      "que ce cadre",
+      "doit être",
+      "révisé",
+      "."
+    ],
+    "explanation": "'Il n'en demeure pas moins que...' resmî söylemde değişmez kalıp olarak tek öbek oluşturur."
+  },
+  {
+    "id": "B2.3-WO-019",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak cümleyi oluşturun. (Anlam: Çaba harcamadığı için yarışmadan elendi.)",
+    "tokens": [
+      "avoir",
+      "Pour",
+      "persévéré,",
+      "ne pas",
+      "il a été",
+      "éliminé",
+      "."
+    ],
+    "correctOrder": [
+      "Pour",
+      "ne pas",
+      "avoir",
+      "persévéré,",
+      "il a été",
+      "éliminé",
+      "."
+    ],
+    "explanation": "'Pour ne pas avoir + p.p.' geçmişteki bir eksikliğin yol açtığı sonucu bildirir."
+  },
+  {
+    "id": "B2.3-WO-020",
+    "subLevel": "B2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak resmî kapanış cümlesini oluşturun. (Anlam: Saygılarımın kabulünü rica ederim.)",
+    "tokens": [
+      "mes salutations",
+      "Je",
+      "d'agréer",
+      "vous prie",
+      "distinguées",
+      "."
+    ],
+    "correctOrder": [
+      "Je",
+      "vous prie",
+      "d'agréer",
+      "mes salutations",
+      "distinguées",
+      "."
+    ],
+    "explanation": "Resmî yazışmaların klasik bitiriş cümlesi 'Je vous prie d'agréer + mes salutations distinguées.' şeklindedir."
+  },
+  {
+    "id": "B2.3-MT-001",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Günlük/samimi (familier) sözcükleri resmî/kitabî (soutenu) karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "bosser (familier)",
+        "right": "œuvrer (soutenu)"
+      },
+      {
+        "left": "piger (familier)",
+        "right": "appréhender (soutenu)"
+      },
+      {
+        "left": "une gaffe (familier)",
+        "right": "une bévue (soutenu)"
+      },
+      {
+        "left": "un bouquin (familier)",
+        "right": "un ouvrage (soutenu)"
+      }
+    ],
+    "explanation": "Aynı kavramların samimi ve resmî düzeydeki karşılıklarını ayırt etmek B2-C1 geçişinin temel becerilerindendir."
+  },
+  {
+    "id": "B2.3-MT-002",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Edebî ve tarihî metinlerde geçen passé simple biçimlerini mastarlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "il fut / ils furent",
+        "right": "être"
+      },
+      {
+        "left": "il eut / ils eurent",
+        "right": "avoir"
+      },
+      {
+        "left": "il sut / ils surent",
+        "right": "savoir"
+      },
+      {
+        "left": "il vécut / ils vécurent",
+        "right": "vivre"
+      }
+    ],
+    "explanation": "Düzensiz fiillerin passé simple çekimlerini tanımak edebî ve gazetecilik metinlerini okuma hızını artırır."
+  },
+  {
+    "id": "B2.3-MT-003",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Diğer düzensiz passé simple biçimlerini doğru mastarlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "il naquit",
+        "right": "naître"
+      },
+      {
+        "left": "ils tinrent",
+        "right": "tenir"
+      },
+      {
+        "left": "il acquit",
+        "right": "acquérir"
+      },
+      {
+        "left": "ils mirent",
+        "right": "mettre"
+      }
+    ],
+    "explanation": "Bu dört fiil tarihî olayların ve biyografilerin anlatımında temel passé simple çekimleridir."
+  },
+  {
+    "id": "B2.3-MT-004",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Karmaşık olumsuzluk yapılarını anlamlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "ne ... guère",
+        "right": "Neredeyse hiç / çok az"
+      },
+      {
+        "left": "ne ... aucunement",
+        "right": "Hiçbir şekilde / kesinlikle değil"
+      },
+      {
+        "left": "ne ... que",
+        "right": "Yalnızca / sadece"
+      },
+      {
+        "left": "ne ... ni ... ni",
+        "right": "Ne ... ne de ..."
+      }
+    ],
+    "explanation": "Her bir olumsuzluk yapısı cümleye farklı derecede kısıtlama, yokluk veya kesin reddiye katar."
+  },
+  {
+    "id": "B2.3-MT-005",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İnfinitif passé yapılarını taşıdıkları mantıksal işlevle eşleştirin.",
+    "pairs": [
+      {
+        "left": "Après avoir vérifié les comptes,",
+        "right": "Önceki tamamlanmış eylemden sonra"
+      },
+      {
+        "left": "Pour avoir négligé l'alerte,",
+        "right": "Geçmişte yapılan bir hatanın sonucu/nedeni"
+      },
+      {
+        "left": "Sans s'en être rendu compte,",
+        "right": "Farkına varmamış olma durumu"
+      },
+      {
+        "left": "Je vous remercie d'avoir répondu.",
+        "right": "Geçmiş bir iyilik veya eylem için teşekkür"
+      }
+    ],
+    "explanation": "'Infinitif passé' aynı özneye sahip öncelikli geçmiş eylemleri yalın ve ekonomik biçimde ifade eder."
+  },
+  {
+    "id": "B2.3-MT-006",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Aynı talebi bildiren ifadeleri üslup düzeyleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "Tu peux me filer un coup de main ?",
+        "right": "Registre familier (samimi)"
+      },
+      {
+        "left": "Est-ce que vous pouvez m'aider un instant ?",
+        "right": "Registre courant (gündelik standart)"
+      },
+      {
+        "left": "Auriez-vous l'obligeance de me prêter main-forte ?",
+        "right": "Registre soutenu (resmî/üst)"
+      },
+      {
+        "left": "Prière de patienter à l'accueil.",
+        "right": "Resmî tabela / duyuru dili"
+      }
+    ],
+    "explanation": "Aynı talep günlük, standart, resmî ve tabela/duyuru üsluplarına göre farklı biçimler alır."
+  },
+  {
+    "id": "B2.3-MT-007",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Münazara ve iş toplantısı ifadelerini söylemsel amaçlarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Force est de constater que...",
+        "right": "Kaçınılmaz bir gerçeği vurgulamak"
+      },
+      {
+        "left": "Il n'en demeure pas moins que...",
+        "right": "Karşıt argümana rağmen asıl noktayı korumak"
+      },
+      {
+        "left": "À tout prendre,",
+        "right": "Artıları ve eksileri tartıp genel sonuç çıkarmak"
+      },
+      {
+        "left": "Sous réserve d'approbation,",
+        "right": "Bir öneriyi üst onay koşuluna bağlamak"
+      }
+    ],
+    "explanation": "B2.3 düzeyinde bu kalıplar tartışmalarda keskinlik yerine diplomatik kesinlik kazandırır."
+  },
+  {
+    "id": "B2.3-MT-008",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Üslup basamakları arasındaki eşdeğer deyimleri eşleştirin.",
+    "pairs": [
+      {
+        "left": "un truc / un machin (familier)",
+        "right": "un dispositif / un élément (soutenu)"
+      },
+      {
+        "left": "une bagnole (familier)",
+        "right": "un véhicule (soutenu)"
+      },
+      {
+        "left": "du fric (familier)",
+        "right": "des fonds / des capitaux (soutenu)"
+      },
+      {
+        "left": "des fringues (familier)",
+        "right": "des vêtements / une tenue (soutenu)"
+      }
+    ],
+    "explanation": "Samimi sözvarlığını resmî yazışma diline uyarlayabilmek mesleki yeterlilik göstergesidir."
+  },
+  {
+    "id": "B2.3-MT-009",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İnfinitif passé yapılarında yardımcı fiil ve uyum kurallarını örneklerle eşleştirin.",
+    "pairs": [
+      {
+        "left": "Après être tombée",
+        "right": "'Être' fiili — dişil özneyle uyumlu"
+      },
+      {
+        "left": "Après avoir lu les rapports",
+        "right": "'Avoir' fiili — nesne fiilden sonra, uyumsuz"
+      },
+      {
+        "left": "Les lettres qu'elle regrette d'avoir écrites",
+        "right": "Önce gelen COD zamiriyle ('que') uyumlu"
+      },
+      {
+        "left": "Après s'être lavé les mains",
+        "right": "'Se' dolaylı nesne olduğu için uyumsuz"
+      }
+    ],
+    "explanation": "Infinitif passé'de geçmiş zaman ortacının uyumu, bileşik zamanlardaki temel uyum kurallarını aynen izler."
+  },
+  {
+    "id": "B2.3-MT-010",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Edebî ve resmî bağlaçları günlük (courant) karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "néanmoins (soutenu)",
+        "right": "pourtant / quand même (courant)"
+      },
+      {
+        "left": "dès lors (soutenu)",
+        "right": "à partir de ce moment / donc (courant)"
+      },
+      {
+        "left": "à l'instar de (soutenu)",
+        "right": "comme (courant)"
+      },
+      {
+        "left": "en dépit de (soutenu)",
+        "right": "malgré (courant)"
+      }
+    ],
+    "explanation": "Okuma parçalarındaki üst düzey bağlaçları gündelik anlamlarıyla eşleştirmek metin çözümlemeyi kolaylaştırır."
+  },
+  {
+    "id": "B2.3-MT-011",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Benzer görünümlü passé simple biçimlerini doğru mastarlarıyla ayırın.",
+    "pairs": [
+      {
+        "left": "ils virent",
+        "right": "voir"
+      },
+      {
+        "left": "ils vinrent",
+        "right": "venir"
+      },
+      {
+        "left": "ils vécurent",
+        "right": "vivre"
+      },
+      {
+        "left": "ils voulurent",
+        "right": "vouloir"
+      }
+    ],
+    "explanation": "'Virent' (voir) ile 'vinrent' (venir) arasındaki tek harf farkı sık karıştırılan bir okuma noktasıdır."
+  },
+  {
+    "id": "B2.3-MT-012",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Resmî yazışma cümlelerini mektuptaki işlevleriyle eşleştirin.",
+    "pairs": [
+      {
+        "left": "J'ai l'honneur de porter à votre connaissance...",
+        "right": "Resmî bildirim girişi"
+      },
+      {
+        "left": "Je reste à votre entière disposition pour tout renseignement.",
+        "right": "Ek bilgi için açık olma bildirimi"
+      },
+      {
+        "left": "Dans l'attente d'une réponse favorable,",
+        "right": "Olumlu yanıt beklentisi geçişi"
+      },
+      {
+        "left": "Veuillez agréer l'expression de ma considération distinguée.",
+        "right": "Resmî saygı kapanışı"
+      }
+    ],
+    "explanation": "Fransızca resmî yazışma gelenekleri belirli giriş, gelişme ve kapanış kalıplarını gerektirir."
+  },
+  {
+    "id": "B2.3-MT-013",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Olumsuz cümle dönüşümlerini doğru karşılıklarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "Il n'intervient presque jamais.",
+        "right": "Il n'intervient guère."
+      },
+      {
+        "left": "Il ne partage pas du tout cet avis.",
+        "right": "Il ne partage aucunement cet avis."
+      },
+      {
+        "left": "Il possède seulement deux manuscrits.",
+        "right": "Il ne possède que deux manuscrits."
+      },
+      {
+        "left": "Il n'accepte ni critique ni retard.",
+        "right": "Il rejette à la fois la critique et le retard."
+      }
+    ],
+    "explanation": "Bu dönüşümler günlük ifadelerin üst düzey karmaşık olumsuzluklarla nasıl yeniden kurulduğunu gösterir."
+  },
+  {
+    "id": "B2.3-MT-014",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Eylem ve tutum fiillerini resmî (soutenu) eşanlamlılarıyla eşleştirin.",
+    "pairs": [
+      {
+        "left": "quitter son poste",
+        "right": "se démettre de ses fonctions"
+      },
+      {
+        "left": "parler avec quelqu'un",
+        "right": "s'entretenir avec un interlocuteur"
+      },
+      {
+        "left": "montrer clairement",
+        "right": "mettre en évidence"
+      },
+      {
+        "left": "demander officiellement",
+        "right": "solliciter une audience"
+      }
+    ],
+    "explanation": "Edebî ve kurumsal Fransızcada günlük fiil öbeklerinin yerini daha seçkin eşanlamlılar alır."
+  },
+  {
+    "id": "B2.3-MT-015",
+    "subLevel": "B2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tartışmada kaçınma ve yumuşatma (hedging) stratejilerini örneklerle eşleştirin.",
+    "pairs": [
+      {
+        "left": "Il semblerait que cette mesure présente des limites.",
+        "right": "Conditionnel ile temkinli iddia sunma"
+      },
+      {
+        "left": "Tout porte à croire que le délai sera tenu.",
+        "right": "Güçlü ama kesinlik iddiasız çıkarım yapma"
+      },
+      {
+        "left": "À ma connaissance, aucune plainte n'a été déposée.",
+        "right": "Bilgi sınırını belirterek sorumluluğu daraltma"
+      },
+      {
+        "left": "Sans vouloir vous contredire, les faits diffèrent.",
+        "right": "Doğrudan çatışmayı yumuşatarak düzeltme yapma"
+      }
+    ],
+    "explanation": "Yumuşatma (hedging) yapıları C1 eşiğindeki profesyonel ve akademik tartışmalarda nezaketi korur."
+  },
+  {
+    "id": "B2.3-ES-001",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Après avoir parti",
+      "plus tôt que prévu,",
+      "le conférencier a laissé",
+      "ses notes sur le pupitre."
+    ],
+    "errorIndex": 0,
+    "correction": "Après être parti",
+    "explanation": "'Partir' fiili daima 'être' yardımcı fiiliyle çekimlendiği için infinitif passé biçimi 'après être parti' olmalıdır."
+  },
+  {
+    "id": "B2.3-ES-002",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "La ministre a affirmé",
+      "que cette loi",
+      "ne remettait aucunement pas",
+      "en question les droits acquis."
+    ],
+    "errorIndex": 2,
+    "correction": "ne remettait aucunement",
+    "explanation": "'Ne ... aucunement' zaten tam bir olumsuzluktur; sonuna ayrıca 'pas' eklemek çift olumsuzluk hatasıdır."
+  },
+  {
+    "id": "B2.3-ES-003",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "L'inspecteur a inspecté",
+      "tout le bâtiment",
+      "sans que le directeur",
+      "le sait à l'avance."
+    ],
+    "errorIndex": 3,
+    "correction": "le sache à l'avance.",
+    "explanation": "'Sans que' bağlacı daima 'subjonctif' ister; 'savoir' fiilinin 3. tekil subjonctif biçimi 'le sache' olmalıdır."
+  },
+  {
+    "id": "B2.3-ES-004",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "À la suite de ce vote,",
+      "les opposants ne disposaient",
+      "pas guère de marge",
+      "pour bloquer la réforme."
+    ],
+    "errorIndex": 2,
+    "correction": "guère de marge",
+    "explanation": "'Ne ... guère' yapısında 'pas' bulunmaz; 'ne disposaient guère de marge' doğrudur."
+  },
+  {
+    "id": "B2.3-ES-005",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Après finir son discours",
+      "devant l'assemblée générale,",
+      "le président a répondu",
+      "aux questions des journalistes."
+    ],
+    "errorIndex": 0,
+    "correction": "Après avoir fini son discours",
+    "explanation": "'Après' edatından sonra şimdiki mastar ('finir') değil, tamamlanmış eylem bildiren 'infinitif passé' ('avoir fini') gelir."
+  },
+  {
+    "id": "B2.3-ES-006",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Élodie s'est excusée",
+      "de s'être rendue compte",
+      "de l'erreur comptable",
+      "seulement après l'audit."
+    ],
+    "errorIndex": 1,
+    "correction": "de s'être rendu compte",
+    "explanation": "'Se rendre compte' deyiminde 'rendu' geçmiş zaman ortacı asla dişil veya çoğul uyum almaz."
+  },
+  {
+    "id": "B2.3-ES-007",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Resmî bir mektupta üslup uyuşmazlığı (register hatası) içeren bölümü seçin.",
+    "segments": [
+      "Madame la Directrice,",
+      "j'ai l'honneur de",
+      "vous balancer mon dossier",
+      "pour le poste vacant."
+    ],
+    "errorIndex": 2,
+    "correction": "vous soumettre mon dossier",
+    "explanation": "'J'ai l'honneur de' gibi yüksek resmî bir girişle 'balancer' (fırlatmak/atmak - familier) fiili üslupça çatışır; 'soumettre' veya 'transmettre' gerekir."
+  },
+  {
+    "id": "B2.3-ES-008",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ce nouveau bâtiment",
+      "ne reçoit pas ni courrier",
+      "ni colis recommandé",
+      "pendant les travaux."
+    ],
+    "errorIndex": 1,
+    "correction": "ne reçoit ni courrier",
+    "explanation": "'Ne ... ni ... ni' çifte olumsuzluğu tek başına yeterlidir; fiilden sonra ayrıca 'pas' eklenmez."
+  },
+  {
+    "id": "B2.3-ES-009",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "En 1924, la romancière",
+      "naissa dans un village alpin",
+      "où elle vécut jusqu'à",
+      "la fin de sa vie."
+    ],
+    "errorIndex": 1,
+    "correction": "naquit dans un village alpin",
+    "explanation": "'Naître' fiilinin 3. tekil şahıs passé simple çekimi düzensizdir ve 'naquit' olarak yazılır ('naissa' hatalıdır)."
+  },
+  {
+    "id": "B2.3-ES-010",
+    "subLevel": "B2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les deux sœurs",
+      "sont parties de la réunion",
+      "sans s'être aperçu",
+      "de la présence du maire."
+    ],
+    "errorIndex": 2,
+    "correction": "sans s'être aperçues",
+    "explanation": "'S'apercevoir de' fiilinde 'se' doğrudan nesne olduğu için geçmiş zaman ortacı 'les deux sœurs' ile dişil çoğul uyumlanır: 'aperçues'."
+  },
+  {
+    "id": "B2.3-DR-001",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Dans sa lettre de démission, le directeur salue la cohésion de son équipe tout en évoquant à demi-mot des divergences persistantes avec les actionnaires. »",
+    "prompt": "Yazar müdürün istifa mektubu hakkında ne sezdirmektedir?",
+    "options": [
+      "Müdür ekibinden memnun kalmadığı için görevi bırakmıştır.",
+      "İstifasını açıkça dile getirmese de hissedarlarla yaşanan süregelen görüş ayrılıkları tetiklemiştir.",
+      "Hissedarlar müdürü zorla emekliye ayırmıştır.",
+      "Müdür mektubunda hissedarlara övgüler yağdırmıştır."
+    ],
+    "correctIndex": 1,
+    "explanation": "'À demi-mot' (üstü kapalı/satır arası) ifadesi müdürün asıl ayrılma sebebinin hissedarlarla anlaşmazlık olduğunu gösterir."
+  },
+  {
+    "id": "B2.3-DR-002",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« En 1962, l'architecte conçut un ensemble d'immeubles modulaires qui suscita d'abord la méfiance ; il fallut attendre dix ans pour que la critique en reconnût la modernité. »",
+    "prompt": "Metne göre mimarın 1962 tarihli eseri hakkında hangisi doğrudur?",
+    "options": [
+      "İlk günden itibaren tüm eleştirmenler tarafından büyük övgü almıştır.",
+      "Yapılar on yıl sonra tamamen yıkılmıştır.",
+      "Başlangıçta kuşkuyla karşılansa da çağdaş niteliği on yıl sonra takdir edilmiştir.",
+      "Mimar projeyi hiç hayata geçirememiştir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Passé simple fiilleri ('conçut', 'suscita', 'fallut') başlangıçtaki kuşkuyu ve on yıl sonraki takdiri kronolojik olarak anlatır."
+  },
+  {
+    "id": "B2.3-DR-003",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Interlocuteur A : « Ce logiciel règle-t-il vraiment tous nos problèmes de facturation ? »\nInterlocuteur B : « Il facilite indéniablement l'archivage ; pour autant, il ne résout guère les retards de paiement des clients. »",
+    "prompt": "B konuşmacısının yazılım hakkındaki dengeli değerlendirmesi nedir?",
+    "options": [
+      "Yazılımın arşivleme dahil hiçbir işe yaramadığını savunmaktadır.",
+      "Tüm faturalama sorunlarını tek başına çözdüğünü söylemektedir.",
+      "Arşivleme özelliğinin bozuk olduğunu belirtmektedir.",
+      "Arşivlemeyi kesinlikle kolaylaştırsa da müşterilerin geç ödeme sorununa pek çare olmadığını ifade etmektedir."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Pour autant, il ne résout guère' arşivleme faydasını kabul ederken ödeme gecikmesi üzerindeki etkisizliğini dengeli biçimde bildirir."
+  },
+  {
+    "id": "B2.3-DR-004",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Client : « Vos honoraires dépassent sensiblement l'enveloppe que nous avions prévue. »\nConseillère : « Je comprends votre surprise. Il n'en demeure pas moins que ce tarif englobe l'audit juridique complet ; nous pouvons toutefois échelonner le règlement. »",
+    "prompt": "Danışmanın yaklaşımı nasıl tanımlanabilir?",
+    "options": [
+      "Fiyat gerekçesini koruyan, ancak müşteriye esnek ödeme takvimi öneren diplomatik bir tutum",
+      "Müşterinin itirazını sertçe reddeden katı bir tavır",
+      "Hukuki denetimi çıkararak fiyatı yarıya indiren yaklaşım",
+      "Hizmet vermekten tamamen vazgeçen tutum"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Il n'en demeure pas moins que...' hizmet kapsamını savunurken 'toutefois échelonner' uzlaşmacı bir çözüm sunar."
+  },
+  {
+    "id": "B2.3-DR-005",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Après avoir longtemps hésité à ouvrir ses archives, la fondation décida finalement d'en numériser l'intégralité, sans que ses mécènes historiques y voient la moindre objection. »",
+    "prompt": "Vakfın arşiv kararıyla ilgili hangisi doğrudur?",
+    "options": [
+      "Destekçiler dijitalleştirmeye şiddetle karşı çıkmıştır.",
+      "Uzun tereddütlerin ardından vakıf tüm arşivleri dijitalleştirme kararı almış ve eski destekçilerden itiraz görmemiştir.",
+      "Arşivlerin yalnızca küçük bir bölümü açılmıştır.",
+      "Vakıf arşivleri dijitalleştirmekten vazgeçmiştir."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Après avoir longtemps hésité' önceki tereddüdü, 'sans que... y voient la moindre objection' ise itirazsız kabulü anlatır."
+  },
+  {
+    "id": "B2.3-DR-006",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Collègue A : « On m'a dit que tu avais refusé la direction régionale. »\nCollègue B : « Disons que, tout bien pesé, je ne tenais guère à sacrifier mon équilibre familial pour un poste purement administratif. »",
+    "prompt": "B konuşmacısı görevi neden reddettiğini belirtmektedir?",
+    "options": [
+      "Maaşı yetersiz bulduğu için",
+      "Yönetim kurulunun kendisini yeterince tanımadığını düşündüğü için",
+      "Salt idari bir pozisyon uğruna aile düzeninden pek ödün vermek istemediği için",
+      "Başka bir şirketten teklif aldığı için"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Tout bien pesé' (her şeyi tartınca) ve 'ne tenais guère à' (pek istemiyordum) zarif bir gerekçe sunar."
+  },
+  {
+    "id": "B2.3-DR-007",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les nouvelles fouilles ne remettent aucunement en question l'âge du temple ; elles prouvent seulement que le site fut habité bien avant l'érection du sanctuaire. »",
+    "prompt": "Yeni kazıların ortaya koyduğu sonuç nedir?",
+    "options": [
+      "Tapınağın beklenenden çok daha yeni olduğu",
+      "Tapınağın hiç inşa edilmediği",
+      "Alanda tapınaktan önce hiçbir yerleşim bulunmadığı",
+      "Tapınağın yaşına dair bilgi değişmese de bölgenin tapınak yapılmadan çok önce yerleşim gördüğü"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Ne remettent aucunement en question' yaş bilgisinin korunduğunu, 'fut habité bien avant' önceki yerleşimi kanıtladığını bildirir."
+  },
+  {
+    "id": "B2.3-DR-008",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Chroniqueuse : « Votre programme promet une baisse immédiate des taxes, mais votre propre ministère admet un déficit structurel. »\nDéputé : « Force est de constater que la marge est étroite ; c'est pourquoi nous étalerons la réforme sur trois exercices. »",
+    "prompt": "Milletvekilinin yanıtındaki temel strateji nedir?",
+    "options": [
+      "Bütçe alanının darlığını kabul edip reformu üç mali yıla yayarak savunma yapmak",
+      "Kendi bakanlığının açıklamasını tamamen inkâr etmek",
+      "Vergi indirimi vaadini hemen geri çekmek",
+      "Gazetecinin sorusunu cevapsız bırakmak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Milletvekili 'Force est de constater' ile kısıtı kabul edip ardından aşamalı takvimle tepkiyi yumuşatır."
+  },
+  {
+    "id": "B2.3-DR-009",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Pour s'être fiée à une source non recoupée, la rédaction dut publier un rectificatif dès le lendemain, regrettant de ne pas avoir sollicité le droit de réponse au préalable. »",
+    "prompt": "Yazı işlerinin düzeltme yayımlamasının nedeni nedir?",
+    "options": [
+      "Makalenin okurlar tarafından beğenilmemesi",
+      "Doğrulanmamış tek bir kaynağa güvenilmesi ve öncesinde karşı tarafın yanıt hakkına başvurulmaması",
+      "Gazetenin o gün basılamaması",
+      "Kaynağın açıklamayı gizlice silmesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pour s'être fiée à...' geçmişteki hatayı ('infinitif passé'), 'regrettant de ne pas avoir sollicité...' ise eksik bırakılan adımı açıklar."
+  },
+  {
+    "id": "B2.3-DR-010",
+    "subLevel": "B2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Message A : « Salut Marc, tu pourrais me renvoyer le topo de la réunion d'hier ? J'ai rien pigé à la fin. »\nMessage B : « Cher Monsieur, auriez-vous l'amabilité de me faire parvenir le compte rendu de la séance d'hier ? »",
+    "prompt": "Bu iki mesaj arasındaki temel fark nedir?",
+    "options": [
+      "İki mesaj da farklı toplantı tarihlerini sormaktadır.",
+      "B mesajı daha samimi ve günlük bir üslupla yazılmıştır.",
+      "İkisi de dünkü toplantı tutanağını istemektedir; ancak A samimi (familier), B ise resmî/üst düzey (soutenu) üslup kullanır.",
+      "A mesajı toplantıyı iptal etmek için gönderilmiştir."
+    ],
+    "correctIndex": 2,
+    "explanation": "A'da 'salut, topo, j'ai rien pigé' (familier), B'de ise 'auriez-vous l'amabilité, faire parvenir, compte rendu' (soutenu) görülür."
+  }
+]

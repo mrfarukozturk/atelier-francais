@@ -1,6 +1,6 @@
-import { BookOpen, History, Layers, Sparkles } from 'lucide-react';
+import { Award, BookOpen, History, Layers, Sparkles } from 'lucide-react';
 
-export type AppView = 'workspace' | 'question-types' | 'history';
+export type AppView = 'workspace' | 'placement' | 'question-types' | 'history';
 
 interface HeaderProps {
   activeView: AppView;
@@ -27,7 +27,7 @@ export function Header({
           </div>
           <div>
             <h1 className="brand-title">Atelier Français</h1>
-            <p className="brand-subtitle">Entraînement et quiz thématiques de français</p>
+            <p className="brand-subtitle">Entraînement, prépositions et test de niveau CECRL</p>
           </div>
         </div>
 
@@ -35,10 +35,26 @@ export function Header({
           <button
             type="button"
             className={`nav-tab ${activeView === 'workspace' ? 'active' : ''}`}
+            disabled={isTestActive && activeView !== 'workspace'}
             onClick={() => onSelectView('workspace')}
           >
             <BookOpen size={16} />
             <span>Espace d’étude</span>
+          </button>
+
+          <button
+            type="button"
+            className={`nav-tab ${activeView === 'placement' ? 'active' : ''}`}
+            disabled={isTestActive && activeView !== 'placement'}
+            onClick={() => onSelectView('placement')}
+            title={
+              isTestActive && activeView !== 'placement'
+                ? 'Indisponible pendant un test en cours'
+                : 'Passer le test de niveau adaptatif A1–C2'
+            }
+          >
+            <Award size={16} />
+            <span>Test de niveau (A1–C2)</span>
           </button>
 
           <button

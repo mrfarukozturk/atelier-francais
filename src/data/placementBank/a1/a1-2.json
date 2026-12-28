@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "A1.2-MC-001",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Nous ___ français à l'école.",
+    "options": ["parle", "parlons", "parlez", "parlent"],
+    "correctIndex": 1,
+    "explanation": "Düzenli '-er' fiilleri şimdiki zamanda 'nous' öznesiyle '-ons' eki alır."
+  },
+  {
+    "id": "A1.2-MC-002",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Les enfants ___ beaucoup de fruits.",
+    "options": ["mange", "mangeons", "mangent", "mangez"],
+    "correctIndex": 2,
+    "explanation": "Çoğul üçüncü şahısta (ils/elles) '-er' fiilleri '-ent' ekiyle çekimlenir."
+  },
+  {
+    "id": "A1.2-MC-003",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu ___ ton travail à quelle heure aujourd'hui ?",
+    "options": ["finis", "finit", "finissons", "finissent"],
+    "correctIndex": 0,
+    "explanation": "Düzenli '-ir' fiili 'finir', 'tu' öznesiyle şimdiki zamanda 'finis' olur."
+  },
+  {
+    "id": "A1.2-MC-004",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Nous ___ nos devoirs avant le dîner.",
+    "options": ["finis", "finit", "finissez", "finissons"],
+    "correctIndex": 3,
+    "explanation": "'Finir' fiili 'nous' öznesiyle '-iss-' eki alarak 'finissons' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.2-MC-005",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le dimanche, vous ___ au marché.",
+    "options": ["vas", "allez", "vont", "allons"],
+    "correctIndex": 1,
+    "explanation": "'Aller' fiili 'vous' öznesiyle şimdiki zamanda 'allez' olarak çekimlenir."
+  },
+  {
+    "id": "A1.2-MC-006",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mes amis ___ chez moi ce soir.",
+    "options": ["viens", "vient", "viennent", "venons"],
+    "correctIndex": 2,
+    "explanation": "'Venir' fiili 'ils/elles' öznesiyle kökte 'nn' alarak 'viennent' olur."
+  },
+  {
+    "id": "A1.2-MC-007",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Qu'est-ce que tu ___ le samedi matin ?",
+    "options": ["fais", "fait", "faites", "font"],
+    "correctIndex": 0,
+    "explanation": "'Faire' fiili 'tu' öznesiyle şimdiki zamanda 'fais' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.2-MC-008",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Au petit déjeuner, nous ___ du thé et des croissants.",
+    "options": ["prends", "prend", "prennent", "prenons"],
+    "correctIndex": 3,
+    "explanation": "'Prendre' fiili 'nous' öznesiyle 'd' harfini düşürerek 'prenons' olur."
+  },
+  {
+    "id": "A1.2-MC-009",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il ___ acheter une nouvelle veste.",
+    "options": ["veux", "veut", "voulez", "voulons"],
+    "correctIndex": 1,
+    "explanation": "'Vouloir' fiili 'il/elle' öznesiyle şimdiki zamanda 'veut' biçimini alır."
+  },
+  {
+    "id": "A1.2-MC-010",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Excusez-moi, je ne ___ pas ouvrir cette porte.",
+    "options": ["peut", "pouvons", "peux", "peuvent"],
+    "correctIndex": 2,
+    "explanation": "'Pouvoir' fiili 'je' öznesiyle şimdiki zamanda 'peux' olarak çekimlenir."
+  },
+  {
+    "id": "A1.2-MC-011",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Dans ma rue, il n'y a ___ boulangerie.",
+    "options": ["pas de", "pas une", "pas la", "du"],
+    "correctIndex": 0,
+    "explanation": "'Il n'y a pas de' olumsuz kalıbında belirsiz artikel 'une' yerine 'de' kullanılır."
+  },
+  {
+    "id": "A1.2-MC-012",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le matin, Paul boit ___ jus d'orange.",
+    "options": ["de la", "de l'", "des", "du"],
+    "correctIndex": 3,
+    "explanation": "'Jus' eril ve tekil bir isim olduğu için partitif artikel olarak 'du' alır."
+  },
+  {
+    "id": "A1.2-MC-013",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu veux ___ eau fraîche ?",
+    "options": ["du", "de l'", "de la", "des"],
+    "correctIndex": 1,
+    "explanation": "'Eau' sesli harfle başladığı için partitif artikel 'de l'' şeklinde kullanılır."
+  },
+  {
+    "id": "A1.2-MC-014",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il n'y a pas ___ lait dans le frigo.",
+    "options": ["du", "le", "de", "des"],
+    "correctIndex": 2,
+    "explanation": "Olumsuz cümlelerde miktar bildiren partitif artikeller 'de' (veya 'd'') biçimine dönüşür."
+  },
+  {
+    "id": "A1.2-MC-015",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le samedi soir, nous allons ___ cinéma.",
+    "options": ["au", "à le", "à la", "aux"],
+    "correctIndex": 0,
+    "explanation": "'À' edatı ile eril tekil artikel 'le' birleşerek 'au' kaynaşmasını oluşturur."
+  },
+  {
+    "id": "A1.2-MC-016",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le professeur parle ___ étudiants avant le cours.",
+    "options": ["à les", "au", "à la", "aux"],
+    "correctIndex": 3,
+    "explanation": "'À' edatı ile çoğul artikel 'les' birleştiğinde 'aux' şeklini alır."
+  },
+  {
+    "id": "A1.2-MC-017",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La pharmacie est près ___ supermarché.",
+    "options": ["de le", "du", "des", "de la"],
+    "correctIndex": 1,
+    "explanation": "'De' edatı ile eril tekil 'le' artikeli kaynaşarak 'du' olur."
+  },
+  {
+    "id": "A1.2-MC-018",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "« ___ tu fais du sport ? » — « Oui, je joue au tennis. »",
+    "options": ["Qu'est-ce que", "Où", "Est-ce que", "Comment"],
+    "correctIndex": 2,
+    "explanation": "Evet-hayır yanıtı beklenen sorularda cümle başına 'Est-ce que' getirilir."
+  },
+  {
+    "id": "A1.2-MC-019",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "« ___ vous achetez au marché ? » — « Des tomates et du fromage. »",
+    "options": ["Qu'est-ce que", "Est-ce que", "Où", "Quand"],
+    "correctIndex": 0,
+    "explanation": "'Ne?' sorusunu nesne için kurarken 'Qu'est-ce que' kalıbı kullanılır."
+  },
+  {
+    "id": "A1.2-MC-020",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Marc est végétarien : il ne mange ___ de viande.",
+    "options": ["toujours", "souvent", "parfois", "jamais"],
+    "correctIndex": 3,
+    "explanation": "'Ne ... jamais' yapısı bir eylemin asla/hiç yapılmadığını ifade eder."
+  },
+  {
+    "id": "A1.2-MC-021",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Je prends le bus tous les matins sans exception : je prends ___ le bus.",
+    "options": ["jamais", "toujours", "parfois", "plus"],
+    "correctIndex": 1,
+    "explanation": "İstisnasız her zaman yapılan eylemler için 'toujours' sıklık zarfı kullanılır."
+  },
+  {
+    "id": "A1.2-MC-022",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Anahtarlarım sırt çantamın içinde: Mes clés sont ___ mon sac à dos.",
+    "options": ["chez", "entre", "dans", "sous"],
+    "correctIndex": 2,
+    "explanation": "Bir şeyin kapalı bir alanın veya çantanın içinde olduğunu belirtmek için 'dans' kullanılır."
+  },
+  {
+    "id": "A1.2-MC-023",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Demain après-midi, je vais ___ le dentiste.",
+    "options": ["chez", "dans", "en", "sur"],
+    "correctIndex": 0,
+    "explanation": "Bir kişinin evine veya meslek sahibinin (doktor, dişçi, kuaför) muayenehanesine giderken 'chez' kullanılır."
+  },
+  {
+    "id": "A1.2-MC-024",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mon oncle travaille ___ Japon cette année.",
+    "options": ["en", "à", "chez", "au"],
+    "correctIndex": 3,
+    "explanation": "Ünsüzle başlayan eril ülke adlarından (le Japon) önce 'au' edatı kullanılır."
+  },
+  {
+    "id": "A1.2-MC-025",
+    "subLevel": "A1.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Bir mağazada ürünün fiyatını sormak için hangi cümleyi kullanırsınız?",
+    "options": [
+      "Où est la caisse ?",
+      "Combien coûte ce pull ?",
+      "Quelle heure est-il ?",
+      "Vous prenez du thé ?"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bir ürünün fiyatını sormak için 'Combien coûte... ?' (Ne kadar tutuyor?) kalıbı kullanılır."
+  },
+  {
+    "id": "A1.2-FB-001",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous ___ (habiter - şimdiki zaman) dans un petit appartement.",
+    "acceptedAnswers": ["habitons"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Habiter' fiili 'nous' öznesiyle '-ons' eki alarak 'habitons' olur."
+  },
+  {
+    "id": "A1.2-FB-002",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Vous ___ (travailler - şimdiki zaman) le samedi ?",
+    "acceptedAnswers": ["travaillez"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Düzenli '-er' fiilleri 'vous' öznesiyle '-ez' eki alarak 'travaillez' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.2-FB-003",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous ___ (manger - şimdiki zaman) souvent des légumes.",
+    "acceptedAnswers": ["mangeons"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'-ger' ile biten fiillerde 'g' sesini yumuşak tutmak için 'nous' çekiminde '-eons' yazılır: 'mangeons'."
+  },
+  {
+    "id": "A1.2-FB-004",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ils ___ (finir - şimdiki zaman) les cours à seize heures.",
+    "acceptedAnswers": ["finissent"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Finir' fiili 'ils/elles' öznesiyle '-issent' eki alarak 'finissent' olur."
+  },
+  {
+    "id": "A1.2-FB-005",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je ___ (aller - şimdiki zaman) au supermarché avec ma mère.",
+    "acceptedAnswers": ["vais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Aller' fiilinin 'je' öznesiyle şimdiki zaman çekimi 'vais'tir."
+  },
+  {
+    "id": "A1.2-FB-006",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu ___ (venir - şimdiki zaman) à la fête ce soir ?",
+    "acceptedAnswers": ["viens"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Venir' fiili 'tu' öznesiyle şimdiki zamanda 'viens' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.2-FB-007",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous ___ (faire - şimdiki zaman) une promenade dans le parc.",
+    "acceptedAnswers": ["faisons"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Faire' fiili 'nous' öznesiyle 'faisons' olarak çekimlenir."
+  },
+  {
+    "id": "A1.2-FB-008",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ils ___ (prendre - şimdiki zaman) le métro tous les matins.",
+    "acceptedAnswers": ["prennent"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Prendre' fiili 'ils/elles' öznesiyle çift 'n' alarak 'prennent' olur."
+  },
+  {
+    "id": "A1.2-FB-009",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Vous ___ (pouvoir - şimdiki zaman) répéter, s'il vous plaît ?",
+    "acceptedAnswers": ["pouvez"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Pouvoir' fiili 'vous' öznesiyle şimdiki zamanda 'pouvez' olur."
+  },
+  {
+    "id": "A1.2-FB-010",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je ___ (vouloir - şimdiki zaman) acheter deux croissants.",
+    "acceptedAnswers": ["veux"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Vouloir' fiilinin 'je' öznesiyle şimdiki zaman çekimi 'veux'tür."
+  },
+  {
+    "id": "A1.2-FB-011",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je ne bois ___ (artık ... değil anlamında olumsuzluk eki) de soda.",
+    "acceptedAnswers": ["plus"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ne ... plus' yapısı bir alışkanlığın artık sürdürülmediğini bildirir."
+  },
+  {
+    "id": "A1.2-FB-012",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Dans cette ville, ___ (var / bulunmaktadır anlamında kalıp) un grand musée.",
+    "acceptedAnswers": ["il y a"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Bir yerde bir şeyin varlığını ifade etmek için 'il y a' kalıbı kullanılır."
+  },
+  {
+    "id": "A1.2-FB-013",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il n'y a pas ___ (olumsuz cümlede partitif yerine gelen edat) fromage dans le frigo.",
+    "acceptedAnswers": ["de"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Il n'y a pas de' olumsuz yapısında partitif artikeller 'de'ye dönüşür."
+  },
+  {
+    "id": "A1.2-FB-014",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Pour le déjeuner, j'achète ___ (partitif artikel: 'fromage' için) fromage et du pain.",
+    "acceptedAnswers": ["du"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Fromage' eril ve tekil bir isim olduğundan partitif artikel 'du' alır."
+  },
+  {
+    "id": "A1.2-FB-015",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Elle prépare ___ (partitif artikel: 'salade' için) salade fraîche.",
+    "acceptedAnswers": ["de la"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Salade' dişil bir isim olduğu için partitif artikel 'de la' ile kullanılır."
+  },
+  {
+    "id": "A1.2-FB-016",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le dimanche, nous allons ___ (à + les kaynaşması) jardins du château.",
+    "acceptedAnswers": ["aux"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Çoğul 'les' artikelinin önünde 'à' edatı kaynaşarak 'aux' olur."
+  },
+  {
+    "id": "A1.2-FB-017",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "La banque est juste en face ___ (de + le kaynaşması) cinéma.",
+    "acceptedAnswers": ["du"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'De' edatı ile eril tekil 'le' artikeli birleşerek 'du' kaynaşmasını oluşturur."
+  },
+  {
+    "id": "A1.2-FB-018",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (Ne anlamında soru kalıbı: Qu'est-ce que / Est-ce que) vous faites ce soir ?",
+    "acceptedAnswers": ["qu'est-ce que"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Ne yapıyorsunuz?' sorusu devrik olmayan düz dizilimde 'Qu'est-ce que vous faites ?' biçiminde kurulur."
+  },
+  {
+    "id": "A1.2-FB-019",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Elle habite ___ (ülke edatı: Fransa'da) France depuis deux ans.",
+    "acceptedAnswers": ["en"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'La France' dişil bir ülke adı olduğu için 'de/da' anlamında 'en' edatı alır."
+  },
+  {
+    "id": "A1.2-FB-020",
+    "subLevel": "A1.2",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le chat dort ___ (altında edatı) la table.",
+    "acceptedAnswers": ["sous"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "'Altında' anlamındaki mekân edatı Fransızcada 'sous'tur."
+  },
+  {
+    "id": "A1.2-WO-001",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Sık sık kütüphanede çalışıyorum.)",
+    "tokens": ["travaille", "à", "Je", "bibliothèque", "souvent", "la", "."],
+    "correctOrder": ["Je", "travaille", "souvent", "à", "la", "bibliothèque", "."],
+    "explanation": "Sıklık zarfı 'souvent' şimdiki zamanda çekimli fiilden hemen sonra yer alır."
+  },
+  {
+    "id": "A1.2-WO-002",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (O, asla kahve içmez.)",
+    "tokens": ["jamais", "Il", "café", "boit", "ne", "de", "."],
+    "correctOrder": ["Il", "ne", "boit", "jamais", "de", "café", "."],
+    "explanation": "'Ne ... jamais' olumsuzluğu çekimli fiili çevreler ve ardından miktar için 'de' gelir."
+  },
+  {
+    "id": "A1.2-WO-003",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Saat on yedide işi bitiriyoruz.)",
+    "tokens": ["finissons", "dix-sept", "Nous", "travail", "à", "le", "heures", "."],
+    "correctOrder": ["Nous", "finissons", "le", "travail", "à", "dix-sept", "heures", "."],
+    "explanation": "Saat bildiren zaman ifadesi 'à + saat' cümle sonunda yer alır."
+  },
+  {
+    "id": "A1.2-WO-004",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Ben artık şeker yemiyorum.)",
+    "tokens": ["mange", "sucre", "Je", "plus", "ne", "de", "."],
+    "correctOrder": ["Je", "ne", "mange", "plus", "de", "sucre", "."],
+    "explanation": "'Ne ... plus' kalıbında 'ne' ve 'plus' çekimli fiilin iki yanına konur."
+  },
+  {
+    "id": "A1.2-WO-005",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Bu akşam restorana gidiyoruz.)",
+    "tokens": ["soir,", "allons", "Ce", "au", "nous", "restaurant", "."],
+    "correctOrder": ["Ce", "soir,", "nous", "allons", "au", "restaurant", "."],
+    "explanation": "Virgüllü zaman zarfı cümle başında yer alabilir; ardından 'özne + fiil + yer' gelir."
+  },
+  {
+    "id": "A1.2-WO-006",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Pazara gidiyor musun?)",
+    "tokens": ["vas", "Est-ce", "au", "tu", "que", "marché", "?"],
+    "correctOrder": ["Est-ce", "que", "tu", "vas", "au", "marché", "?"],
+    "explanation": "'Est-ce que' yapısından sonra cümle düz özne-fiil sırasıyla devam eder."
+  },
+  {
+    "id": "A1.2-WO-007",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Hafta sonu ne yapıyorsun?)",
+    "tokens": ["fais", "Qu'est-ce", "le", "tu", "que", "week-end", "?"],
+    "correctOrder": ["Qu'est-ce", "que", "tu", "fais", "le", "week-end", "?"],
+    "explanation": "'Qu'est-ce que' soru kalıbının ardından özne ve fiil sıralanır."
+  },
+  {
+    "id": "A1.2-WO-008",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Çantamın içinde iki kitap var.)",
+    "tokens": ["a", "dans", "Il", "livres", "y", "mon", "deux", "sac", "."],
+    "correctOrder": ["Il", "y", "a", "deux", "livres", "dans", "mon", "sac", "."],
+    "explanation": "'Il y a + nesne + yer' sırası bir nesnenin nerede bulunduğunu bildirir."
+  },
+  {
+    "id": "A1.2-WO-009",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Masanın üstünde hiç su yok.)",
+    "tokens": ["pas", "Il", "table", "n'y", "d'eau", "a", "sur", "la", "."],
+    "correctOrder": ["Il", "n'y", "a", "pas", "d'eau", "sur", "la", "table", "."],
+    "explanation": "Olumsuz varlık cümlesi 'Il n'y a pas de/d' + isim + yer' biçiminde kurulur."
+  },
+  {
+    "id": "A1.2-WO-010",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Çay ve bir dilim kızarmış ekmek alıyorum.)",
+    "tokens": ["thé", "prends", "Je", "tartine", "du", "et", "une", "."],
+    "correctOrder": ["Je", "prends", "du", "thé", "et", "une", "tartine", "."],
+    "explanation": "Sayılamayan içecekler 'du' partitif artikeliyle, sayılabilen tekil yiyecekler 'un/une' ile kullanılır."
+  },
+  {
+    "id": "A1.2-WO-011",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Taze ekmek satın almak istiyorum.)",
+    "tokens": ["acheter", "veux", "Je", "pain", "du", "frais", "."],
+    "correctOrder": ["Je", "veux", "acheter", "du", "pain", "frais", "."],
+    "explanation": "'Vouloir' çekimli fiilinin hemen ardından ikinci fiil mastar (infinitif) hâlde gelir."
+  },
+  {
+    "id": "A1.2-WO-012",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak soru oluşturun: (Yavaş konuşabilir misiniz?)",
+    "tokens": ["pouvez", "Est-ce", "parler", "vous", "que", "lentement", "?"],
+    "correctOrder": ["Est-ce", "que", "vous", "pouvez", "parler", "lentement", "?"],
+    "explanation": "'Pouvoir' fiili mastar fiille birlikte 'Est-ce que + özne + pouvez + mastar ?' sırasıyla sorulur."
+  },
+  {
+    "id": "A1.2-WO-013",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Bazen müzik dinliyoruz.)",
+    "tokens": ["parfois", "écoutons", "Nous", "musique", "de", "la", "."],
+    "correctOrder": ["Nous", "écoutons", "parfois", "de", "la", "musique", "."],
+    "explanation": "'Écouter de la musique' kalıbında sıklık zarfı 'parfois' fiilden sonra gelir."
+  },
+  {
+    "id": "A1.2-WO-014",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Kız kardeşim doktordan geliyor.)",
+    "tokens": ["vient", "chez", "Ma", "médecin", "sœur", "de", "le", "."],
+    "correctOrder": ["Ma", "sœur", "vient", "de", "chez", "le", "médecin", "."],
+    "explanation": "Birinin yanından/muayenehanesinden gelmek anlamında 'venir de chez + kişi' kullanılır."
+  },
+  {
+    "id": "A1.2-WO-015",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Kedim her zaman masanın altında uyur.)",
+    "tokens": ["dort", "sous", "Mon", "table", "chat", "toujours", "la", "."],
+    "correctOrder": ["Mon", "chat", "dort", "toujours", "sous", "la", "table", "."],
+    "explanation": "Zarf 'toujours' fiilden sonra, yer öbeği 'sous la table' ise cümlenin sonunda bulunur."
+  },
+  {
+    "id": "A1.2-WO-016",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Öğrenciler lisenin yanında yemek yiyor.)",
+    "tokens": ["mangent", "côté", "Les", "lycée", "étudiants", "à", "du", "."],
+    "correctOrder": ["Les", "étudiants", "mangent", "à", "côté", "du", "lycée", "."],
+    "explanation": "'Yanında' anlamındaki 'à côté de' edatı 'le lycée' önünde 'à côté du lycée' olur."
+  },
+  {
+    "id": "A1.2-WO-017",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Fırından ekmek satın alıyoruz.)",
+    "tokens": ["achetons", "boulangerie", "Nous", "pain", "du", "à", "la", "."],
+    "correctOrder": ["Nous", "achetons", "du", "pain", "à", "la", "boulangerie", "."],
+    "explanation": "'À la boulangerie' yer öbeği nesne 'du pain'den sonra gelir."
+  },
+  {
+    "id": "A1.2-WO-018",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyarak fiyat sorusu oluşturun: (Mavi ceket ne kadar?)",
+    "tokens": ["coûte", "veste", "Combien", "bleue", "la", "?"],
+    "correctOrder": ["Combien", "coûte", "la", "veste", "bleue", "?"],
+    "explanation": "Fiyat sorusu 'Combien coûte + isim öbeği ?' dizilimiyle kurulur."
+  },
+  {
+    "id": "A1.2-WO-019",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Babam Kanada'da yaşıyor.)",
+    "tokens": ["habite", "Canada", "Mon", "au", "père", "."],
+    "correctOrder": ["Mon", "père", "habite", "au", "Canada", "."],
+    "explanation": "Eril ülke adı 'le Canada' önünde bulunma edatı 'au' kullanılır."
+  },
+  {
+    "id": "A1.2-WO-020",
+    "subLevel": "A1.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kelimeleri doğru sıraya koyun: (Saat sekizde kahvaltı yapıyorum.)",
+    "tokens": ["prends", "déjeuner", "Je", "huit", "le", "petit", "à", "heures", "."],
+    "correctOrder": ["Je", "prends", "le", "petit", "déjeuner", "à", "huit", "heures", "."],
+    "explanation": "'Prendre le petit déjeuner' kalıbının ardından 'à + saat' zaman ifadesi gelir."
+  },
+  {
+    "id": "A1.2-MT-001",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Düzenli '-er' fiil çekimlerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Je parle", "right": "konuşuyorum" },
+      { "left": "Nous mangeons", "right": "yiyoruz" },
+      { "left": "Vous écoutez", "right": "dinliyorsunuz" },
+      { "left": "Ils habitent", "right": "oturuyorlar" }
+    ],
+    "explanation": "Birinci grup '-er' fiilleri özneye göre -e, -es, -e, -ons, -ez, -ent ekleri alır."
+  },
+  {
+    "id": "A1.2-MT-002",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Özneleri 'aller' fiilinin şimdiki zaman çekimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Je", "right": "vais" },
+      { "left": "Il", "right": "va" },
+      { "left": "Nous", "right": "allons" },
+      { "left": "Ils", "right": "vont" }
+    ],
+    "explanation": "'Aller' düzensiz bir fiildir: je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+    "id": "A1.2-MT-003",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "'Faire' ve 'prendre' fiil çekimlerini Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Je fais", "right": "yapıyorum" },
+      { "left": "Vous faites", "right": "yapıyorsunuz" },
+      { "left": "Tu prends", "right": "alıyorsun" },
+      { "left": "Ils prennent", "right": "alıyorlar" }
+    ],
+    "explanation": "'Faire' (vous faites) ve 'prendre' (ils prennent) sık kullanılan düzensiz fiillerdir."
+  },
+  {
+    "id": "A1.2-MT-004",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "'Vouloir' ve 'pouvoir' çekimlerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Je veux", "right": "istiyorum" },
+      { "left": "Ils veulent", "right": "istiyorlar" },
+      { "left": "Nous pouvons", "right": "yapabiliriz" },
+      { "left": "Vous pouvez", "right": "yapabilirsiniz" }
+    ],
+    "explanation": "'Vouloir' istemek, 'pouvoir' ise ebilmek/yapabilmek anlamını taşır."
+  },
+  {
+    "id": "A1.2-MT-005",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Partitif artikelleri uygun isimlerle eşleştirin.",
+    "pairs": [
+      { "left": "du", "right": "fromage (tekil eril)" },
+      { "left": "de la", "right": "confiture (tekil dişil)" },
+      { "left": "de l'", "right": "eau (sesli harfle başlayan tekil)" },
+      { "left": "des", "right": "fruits (çoğul)" }
+    ],
+    "explanation": "Partitif artikeller ismin cinsiyetine, sayısına ve ilk harfine göre du, de la, de l' veya des olur."
+  },
+  {
+    "id": "A1.2-MT-006",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Edat ve artikel kaynaşmalarını (articles contractés) eşleştirin.",
+    "pairs": [
+      { "left": "à + le", "right": "au" },
+      { "left": "à + les", "right": "aux" },
+      { "left": "de + le", "right": "du" },
+      { "left": "de + les", "right": "des" }
+    ],
+    "explanation": "Fransızcada 'à le/les' ve 'de le/les' yan yana gelmez; zorunlu olarak kaynaşır."
+  },
+  {
+    "id": "A1.2-MT-007",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sıklık zarflarını Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "toujours", "right": "her zaman" },
+      { "left": "souvent", "right": "sık sık" },
+      { "left": "parfois", "right": "bazen" },
+      { "left": "ne ... jamais", "right": "asla" }
+    ],
+    "explanation": "Sıklık zarfları bir eylemin ne kadar düzenli yapıldığını ifade eder."
+  },
+  {
+    "id": "A1.2-MT-008",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Olumsuzluk yapılarını anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "ne ... pas", "right": "... değil / -mıyor" },
+      { "left": "ne ... plus", "right": "artık ... değil" },
+      { "left": "ne ... jamais", "right": "hiçbir zaman ... değil" },
+      { "left": "il n'y a pas de", "right": "hiç ... yok" }
+    ],
+    "explanation": "Fransızcada olumsuzluk 'ne' ve ikinci parçanın (pas/plus/jamais) fiili sarmasıyla kurulur."
+  },
+  {
+    "id": "A1.2-MT-009",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Mekân edatlı ifadeleri Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "dans le sac", "right": "çantanın içinde" },
+      { "left": "sur la table", "right": "masanın üstünde" },
+      { "left": "sous la chaise", "right": "sandalyenin altında" },
+      { "left": "chez Paul", "right": "Paul'ün evinde" }
+    ],
+    "explanation": "'Dans', 'sur', 'sous' ve 'chez' günlük konum bildirmede kullanılan temel edatlardır."
+  },
+  {
+    "id": "A1.2-MT-010",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Şehir ve ülke ifadelerini Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "en France", "right": "Fransa'da" },
+      { "left": "au Japon", "right": "Japonya'da" },
+      { "left": "aux États-Unis", "right": "ABD'de" },
+      { "left": "à Paris", "right": "Paris'te" }
+    ],
+    "explanation": "Şehirlerde 'à', dişil ülkelerde 'en', eril ülkelerde 'au', çoğul ülkelerde 'aux' kullanılır."
+  },
+  {
+    "id": "A1.2-MT-011",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Yiyecek ve içecek kelimelerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "le pain", "right": "ekmek" },
+      { "left": "le beurre", "right": "tereyağı" },
+      { "left": "le lait", "right": "süt" },
+      { "left": "la pomme", "right": "elma" }
+    ],
+    "explanation": "Günlük kahvaltı ve alışveriş sözcükleri cinsiyet artikelleriyle öğrenilir."
+  },
+  {
+    "id": "A1.2-MT-012",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Alışveriş yerlerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "la boulangerie", "right": "fırın" },
+      { "left": "la pharmacie", "right": "eczane" },
+      { "left": "le supermarché", "right": "süpermarket" },
+      { "left": "la librairie", "right": "kitabevi" }
+    ],
+    "explanation": "Dükkan adlarının doğru bilinmesi şehir içinde yön ve alışveriş diyaloğu kurmayı sağlar."
+  },
+  {
+    "id": "A1.2-MT-013",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Günlük rutin ifadelerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "prendre le petit déjeuner", "right": "kahvaltı yapmak" },
+      { "left": "aller au travail", "right": "işe gitmek" },
+      { "left": "rentrer à la maison", "right": "eve dönmek" },
+      { "left": "finir les cours", "right": "dersleri bitirmek" }
+    ],
+    "explanation": "Günlük rutin anlatımlarında 'prendre', 'aller', 'rentrer' ve 'finir' fiilleri temel rol oynar."
+  },
+  {
+    "id": "A1.2-MT-014",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Soru kalıplarını işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Est-ce que... ?", "right": "Evet / hayır sorusu kurar" },
+      { "left": "Qu'est-ce que... ?", "right": "'Ne?' sorusunu kurar" },
+      { "left": "Combien coûte... ?", "right": "Fiyat sorar" },
+      { "left": "À quelle heure... ?", "right": "Etkinliğin saatini sorar" }
+    ],
+    "explanation": "Her soru kalıbı cümlenin başında istediği bilgi türüne göre farklı bir işlev görür."
+  },
+  {
+    "id": "A1.2-MT-015",
+    "subLevel": "A1.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Özneleri 'finir' fiilinin şimdiki zaman çekimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Je", "right": "finis" },
+      { "left": "Elle", "right": "finit" },
+      { "left": "Nous", "right": "finissons" },
+      { "left": "Elles", "right": "finissent" }
+    ],
+    "explanation": "İkinci grup '-ir' fiilleri çoğul öznelerde '-iss-' eki alarak çekimlenir."
+  },
+  {
+    "id": "A1.2-ES-001",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Nous", "mange", "du pain", "le matin."],
+    "errorIndex": 1,
+    "correction": "mangeons",
+    "explanation": "'Nous' öznesiyle 'manger' fiili 'mange' değil, '-eons' ekiyle 'mangeons' olur."
+  },
+  {
+    "id": "A1.2-ES-002",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Je", "ne bois pas", "du", "café."],
+    "errorIndex": 2,
+    "correction": "de",
+    "explanation": "Olumsuz cümlede partitif artikel 'du' yerine 'de' kullanılır: 'Je ne bois pas de café.'"
+  },
+  {
+    "id": "A1.2-ES-003",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Il", "viennent", "chez moi", "à huit heures."],
+    "errorIndex": 0,
+    "correction": "Ils",
+    "explanation": "'Viennent' çoğul üçüncü şahıs çekimi olduğu için özne de çoğul 'Ils' olmalıdır."
+  },
+  {
+    "id": "A1.2-ES-004",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Le dimanche,", "mes amis", "vont", "à le cinéma."],
+    "errorIndex": 3,
+    "correction": "au cinéma.",
+    "explanation": "'À + le' birleşemez; zorunlu olarak kaynaşıp 'au cinéma' şeklini alır."
+  },
+  {
+    "id": "A1.2-ES-005",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Dans la rue,", "il n'a pas", "de", "pharmacie."],
+    "errorIndex": 1,
+    "correction": "il n'y a pas",
+    "explanation": "'Yok' anlamındaki kalıp 'il n'a pas' değil, 'y' zamiriyle 'il n'y a pas'tır."
+  },
+  {
+    "id": "A1.2-ES-006",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Ma mère", "travaille", "en", "Canada."],
+    "errorIndex": 2,
+    "correction": "au",
+    "explanation": "'Le Canada' eril bir ülke adı olduğu için 'en' değil, 'au' edatı kullanılır."
+  },
+  {
+    "id": "A1.2-ES-007",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Qu'est-ce que", "tu", "habites", "à Lyon ?"],
+    "errorIndex": 0,
+    "correction": "Est-ce que",
+    "explanation": "Evet-hayır yanıtı beklenen bu soruda 'Ne?' anlamındaki 'Qu'est-ce que' yerine 'Est-ce que' kullanılır."
+  },
+  {
+    "id": "A1.2-ES-008",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["La gare", "est près", "de le", "musée."],
+    "errorIndex": 2,
+    "correction": "du",
+    "explanation": "'De + le' yan yana kullanılmaz; kaynaşarak 'du' olur."
+  },
+  {
+    "id": "A1.2-ES-009",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Le matin,", "mon père", "prend", "de la thé."],
+    "errorIndex": 3,
+    "correction": "du thé.",
+    "explanation": "'Thé' eril bir isim olduğu için 'de la' yerine 'du' partitif artikeliyle kullanılır."
+  },
+  {
+    "id": "A1.2-ES-010",
+    "subLevel": "A1.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": ["Nous", "prendons", "le train", "tous les jours."],
+    "errorIndex": 1,
+    "correction": "prenons",
+    "explanation": "'Prendre' fiili 'nous' öznesiyle kökte 'd' olmadan 'prenons' şeklinde çekimlenir."
+  },
+  {
+    "id": "A1.2-DR-001",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Dans un café :\nServeur : Bonjour, vous désirez ?",
+    "prompt": "Müşterinin sipariş verirken vereceği en doğal yanıt hangisidir?",
+    "options": [
+      "Il est neuf heures.",
+      "Je voudrais un café et un croissant, s'il vous plaît.",
+      "J'habite à côté du parc.",
+      "Non, je suis étudiant."
+    ],
+    "correctIndex": 1,
+    "explanation": "Garson 'Vous désirez ?' (Ne arzu edersiniz?) diye sorduğunda kibar istek kalıbı 'Je voudrais...' ile sipariş verilir."
+  },
+  {
+    "id": "A1.2-DR-002",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Tous les jours, Claire prend le bus à 8h00. Elle travaille dans une librairie. Elle rentre chez elle à 18h30 et elle écoute souvent de la musique.",
+    "prompt": "Metne göre Claire hakkında hangisi doğrudur?",
+    "options": [
+      "Bir kitabevinde çalışmaktadır.",
+      "İşe her gün yürüyerek gitmektedir.",
+      "Sabah saat sekiz buçukta eve dönmektedir.",
+      "Hiç müzik dinlememektedir."
+    ],
+    "correctIndex": 0,
+    "explanation": "Metindeki 'Elle travaille dans une librairie' cümlesi Claire'in bir kitabevinde çalıştığını belirtir."
+  },
+  {
+    "id": "A1.2-DR-003",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Au marché :\nClient : Combien coûtent les pommes, s'il vous plaît ?",
+    "prompt": "Satıcının bu soruya vereceği en uygun yanıt hangisidir?",
+    "options": [
+      "Oui, j'aime les pommes.",
+      "Elles sont sur la chaise.",
+      "Trois euros le kilo.",
+      "Je finis à dix-sept heures."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Combien coûtent...' fiyat sorusuna kilo/adet fiyatıyla ('Trois euros le kilo.') yanıt verilir."
+  },
+  {
+    "id": "A1.2-DR-004",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Chère Léa, je vais au supermarché. Il n'y a plus de lait ni de pain à la maison. Est-ce que tu veux des fruits aussi ? Bisous, Marc.",
+    "prompt": "Mesaja göre evde hangi yiyecek ve içecekler kalmamıştır?",
+    "options": [
+      "Sadece meyveler",
+      "Peynir ve kahve",
+      "Çay ve su",
+      "Süt ve ekmek"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Il n'y a plus de lait ni de pain' ifadesi evde artık süt ve ekmek kalmadığını bildirir."
+  },
+  {
+    "id": "A1.2-DR-005",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : Qu'est-ce que tu fais le samedi matin ?",
+    "prompt": "B kişisinin bu soruya vereceği en uygun yanıt hangisidir?",
+    "options": [
+      "Je fais du sport et je vais au marché.",
+      "Oui, je suis français.",
+      "Il y a une banque là-bas.",
+      "Je m'appelle Thomas."
+    ],
+    "correctIndex": 0,
+    "explanation": "Cumartesi sabahları ne yapıldığını soran soruya yapılan etkinliklerle yanıt verilir."
+  },
+  {
+    "id": "A1.2-DR-006",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Dans mon quartier, il y a une boulangerie, une pharmacie et un petit parc. Il n'y a pas de cinéma, mais il y a un métro près de la place.",
+    "prompt": "Metne göre konuşmacının mahallesinde ne yoktur?",
+    "options": [
+      "Eczane",
+      "Fırın",
+      "Sinema",
+      "Metro istasyonu"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Il n'y a pas de cinéma' cümlesi mahallede sinema bulunmadığını açıkça söyler."
+  },
+  {
+    "id": "A1.2-DR-007",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : Est-ce que tu peux venir chez moi dimanche ?",
+    "prompt": "B kişisinin olumlu yanıtı hangisi olabilir?",
+    "options": [
+      "Je ne bois jamais de thé.",
+      "Oui, avec plaisir ! À quelle heure ?",
+      "Non, je n'ai pas de frère.",
+      "Le livre est sous la table."
+    ],
+    "correctIndex": 1,
+    "explanation": "Pazar günü davetini kabul ederken 'Oui, avec plaisir ! À quelle heure ?' (Evet, memnuniyetle! Saat kaçta?) denir."
+  },
+  {
+    "id": "A1.2-DR-008",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Paul ne mange jamais de viande. Le midi, il prend souvent une salade verte, du riz et de l'eau minérale.",
+    "prompt": "Metne göre Paul öğle yemeklerinde ne tercih eder?",
+    "options": [
+      "Her zaman et yer.",
+      "Sadece kahve içer.",
+      "Hiç sebze yemez.",
+      "Sık sık salata, pilav ve maden suyu alır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Metinde Paul'ün öğlenleri sık sık yeşil salata, pilav ve maden suyu aldığı belirtilmiştir."
+  },
+  {
+    "id": "A1.2-DR-009",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Dans un magasin de vêtements :\nClient : Est-ce que vous avez un pull bleu en taille M ?",
+    "prompt": "Satıcının olumlu yanıtı hangisi olmalıdır?",
+    "options": [
+      "Oui, bien sûr, voici la taille M.",
+      "Il pleut beaucoup aujourd'hui.",
+      "Je suis né en avril.",
+      "Il n'y a pas de sucre."
+    ],
+    "correctIndex": 0,
+    "explanation": "İstenen renk ve bedendeki ürünü sunarken satıcı 'Oui, bien sûr, voici la taille M.' der."
+  },
+  {
+    "id": "A1.2-DR-010",
+    "subLevel": "A1.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "Mon frère habite à Tokyo, au Japon. Il vient en France parfois en juillet pour voir notre famille.",
+    "prompt": "Metne göre erkek kardeş hakkında hangisi doğrudur?",
+    "options": [
+      "Fransa'da yaşamaktadır.",
+      "Her hafta Fransa'ya gelir.",
+      "Japonya'da yaşamaktadır ve bazen temmuzda Fransa'ya gelir.",
+      "Temmuzda Tokyo'ya taşınacaktır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Kardeş Tokyo'da (Japonya'da) yaşamaktadır ve ailesini görmek için bazen temmuz ayında Fransa'ya gelmektedir."
+  }
+]

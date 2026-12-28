@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "A2.2-MC-001",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le train à grande vitesse est beaucoup ___ rapide que l'autocar.",
+    "options": ["aussi", "plus", "meilleur", "mieux"],
+    "correctIndex": 1,
+    "explanation": "Sıfatlarla üstünlük karşılaştırması yapmak için «plus + sıfat + que» yapısı kullanılır."
+  },
+  {
+    "id": "A2.2-MC-002",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Selon moi, ce restaurant italien est ___ que celui du centre-ville.",
+    "options": ["mieux", "plus bon", "meilleur", "le mieux"],
+    "correctIndex": 2,
+    "explanation": "«Bon» sıfatının karşılaştırma hâli «plus bon» değil, düzensiz «meilleur» biçimidir."
+  },
+  {
+    "id": "A2.2-MC-003",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Depuis qu'elle pratique tous les jours, Léa parle français beaucoup ___ qu'avant.",
+    "options": ["mieux", "meilleure", "plus bien", "meilleur"],
+    "correctIndex": 0,
+    "explanation": "«Parler» fiilini niteleyen «bien» zarfının karşılaştırma biçimi «mieux»dur."
+  },
+  {
+    "id": "A2.2-MC-004",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "C'est le musée ___ intéressant que j'aie visité cette année.",
+    "options": ["plus", "mieux", "le meilleur", "le plus"],
+    "correctIndex": 3,
+    "explanation": "Eril tekil isimden sonra sıfatla en üstünlük derecesi (superlatif) «le plus + sıfat» ile kurulur."
+  },
+  {
+    "id": "A2.2-MC-005",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cet appartement a ___ lumière que l'ancien ; il est aussi clair.",
+    "options": ["autant de", "aussi", "plus", "autant"],
+    "correctIndex": 0,
+    "explanation": "İsimlerle eşitlik karşılaştırması «autant de + isim + que» yapısıyla yapılır."
+  },
+  {
+    "id": "A2.2-MC-006",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mes grands-parents attendent de mes nouvelles ; je vais ___ téléphoner ce soir.",
+    "options": ["les", "leur", "lui", "eux"],
+    "correctIndex": 1,
+    "explanation": "«Téléphoner à quelqu'un» dolaylı tümleç alır ve çoğul kişiler için «leur» zamiri kullanılır."
+  },
+  {
+    "id": "A2.2-MC-007",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Paul a oublié son livre chez moi ; je ___ rendrai son manuel demain matin.",
+    "options": ["le", "la", "lui", "y"],
+    "correctIndex": 2,
+    "explanation": "«Rendre quelque chose à quelqu'un» yapısında tekil kişiyi (à Paul) karşılamak için «lui» zamiri kullanılır."
+  },
+  {
+    "id": "A2.2-MC-008",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu vas souvent à la piscine municipale ? — Oui, j'___ vais deux fois par semaine.",
+    "options": ["en", "lui", "la", "y"],
+    "correctIndex": 3,
+    "explanation": "«À + yer» tümlecinin (à la piscine) yerine «y» yer zamiri kullanılır."
+  },
+  {
+    "id": "A2.2-MC-009",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu veux encore des cerises ? — Oui, j'___ prends volontiers une poignée.",
+    "options": ["en", "les", "y", "leur"],
+    "correctIndex": 0,
+    "explanation": "Partitif veya miktar belirten «des cerises» tümlecinin yerine «en» zamiri gelir."
+  },
+  {
+    "id": "A2.2-MC-010",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le métro est déjà là ! Dépêchons-nous et ___ !",
+    "options": ["montons-le", "montons-y", "y montons", "montons-en"],
+    "correctIndex": 1,
+    "explanation": "Olumlu emir kipinde «y» zamiri fiilin arkasına tireyle bağlanır (montons-y)."
+  },
+  {
+    "id": "A2.2-MC-011",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ces bonbons ne sont pas bons pour les dents : ___ pas trop !",
+    "options": ["mangez-en", "ne mangez-en", "n'en mangez", "n'y mangez"],
+    "correctIndex": 2,
+    "explanation": "Olumsuz emir kipinde zamir fiilin önüne geçer; «en» zamiriyle «ne» kaynaşır (n'en mangez pas)."
+  },
+  {
+    "id": "A2.2-MC-012",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ton ami attend ta réponse : ___ rapidement, s'il te plaît !",
+    "options": ["réponds-le", "lui réponds", "ne lui réponds", "réponds-lui"],
+    "correctIndex": 3,
+    "explanation": "«Répondre à quelqu'un» dolaylı tümleç aldığından olumlu emirde «réponds-lui» kullanılır."
+  },
+  {
+    "id": "A2.2-MC-013",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "S'il ___ beau dimanche prochain, nous ferons une randonnée en forêt.",
+    "options": ["fait", "fera", "faisait", "a fait"],
+    "correctIndex": 0,
+    "explanation": "Birinci koşul cümlesinde (si + présent -> futur simple) «si» bağlacından hemen sonra futur değil présent (fait) kullanılır."
+  },
+  {
+    "id": "A2.2-MC-014",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Si tu as mal à la tête, ___ un verre d'eau et repose-toi un peu.",
+    "options": ["boiras", "bois", "buvais", "as bu"],
+    "correctIndex": 1,
+    "explanation": "«Si + présent» koşulundan sonra tavsiye veya yönlendirme verirken emir kipi (bois) kullanılabilir."
+  },
+  {
+    "id": "A2.2-MC-015",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il fait déjà nuit et je ne vois ___ dans cette rue sans lampadaires.",
+    "options": ["jamais", "plus", "personne", "rien de"],
+    "correctIndex": 2,
+    "explanation": "«Kimseyi görmüyorum» anlamını vermek için «ne ... personne» olumsuzluk yapısı kullanılır."
+  },
+  {
+    "id": "A2.2-MC-016",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mon oncle a arrêté de fumer l'an dernier ; il ne fume ___ du tout.",
+    "options": ["jamais", "rien", "personne", "plus"],
+    "correctIndex": 3,
+    "explanation": "Geçmişte yapılan bir eylemin sona erdiğini (artık yapmadığını) belirtmek için «ne ... plus» kullanılır."
+  },
+  {
+    "id": "A2.2-MC-017",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "As-tu compris quelque chose ? — Non, le professeur parlait trop vite, je n'ai ___ compris.",
+    "options": ["rien", "personne", "jamais", "plus"],
+    "correctIndex": 0,
+    "explanation": "«Quelque chose» (bir şey) sorusunun olumsuz karşılığı «ne ... rien» (hiçbir şey) kalıbıdır."
+  },
+  {
+    "id": "A2.2-MC-018",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Voici le collègue ___ m'a aidé à préparer la présentation.",
+    "options": ["que", "qui", "où", "qu'"],
+    "correctIndex": 1,
+    "explanation": "İlgi zamirinden hemen sonra çekimli fiil (m'a aidé) geldiğinde ve özne görevi üstlendiğinde «qui» kullanılır."
+  },
+  {
+    "id": "A2.2-MC-019",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La tarte aux fraises ___ maman a préparée pour le goûter est délicieuse.",
+    "options": ["qui", "où", "que", "quoi"],
+    "correctIndex": 2,
+    "explanation": "Arkasından yeni bir özne (maman) ve fiil geldiğinde dolaysız nesne ilgi zamiri «que» kullanılır."
+  },
+  {
+    "id": "A2.2-MC-020",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bordeaux est la ville ___ j'ai passé toutes mes études universitaires.",
+    "options": ["qui", "que", "qu'", "où"],
+    "correctIndex": 3,
+    "explanation": "Yer veya zaman bildiren bir ismi (la ville) açıklamak için «où» ilgi zamiri kullanılır."
+  },
+  {
+    "id": "A2.2-MC-021",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu as l'air épuisé ; à ta place, il ___ te reposer un peu ce week-end.",
+    "options": ["faudrait", "dois", "peux", "faut pas"],
+    "correctIndex": 0,
+    "explanation": "Tavsiye ve yumuşak gereklilik bildiren kişisiz kalıp «il faudrait + mastar»dır."
+  },
+  {
+    "id": "A2.2-MC-022",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il est interdit d'utiliser son téléphone au cinéma : vous ne ___ pas filmer l'écran.",
+    "options": ["êtes obligés", "devez", "pouvez pas", "faut"],
+    "correctIndex": 1,
+    "explanation": "Yasak ifade ederken «vous ne devez pas + mastar» (...mamalısınız) kalıbı kullanılır."
+  },
+  {
+    "id": "A2.2-MC-023",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Ce quartier est très ___ : il y a des cafés animés, des théâtres et des marchés.",
+    "options": ["ennuyeux", "isolé", "vivant", "vide"],
+    "correctIndex": 2,
+    "explanation": "Hareketli, canlı bir mahalleyi tanımlamak için «vivant» (veya animé) sıfatı kullanılır."
+  },
+  {
+    "id": "A2.2-MC-024",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Pour garder la forme, le médecin lui a conseillé de ___ du sport deux fois par semaine.",
+    "options": ["donner", "prendre", "mettre", "faire"],
+    "correctIndex": 3,
+    "explanation": "Fransızcada spor yapmak fiili «faire du sport» eşdizimiyle kullanılır."
+  },
+  {
+    "id": "A2.2-MC-025",
+    "subLevel": "A2.2",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Un ami hésite à sortir sans manteau alors qu'il fait froid dehors.",
+    "prompt": "Arkadaşınıza nazikçe tavsiye vermek için en doğal ifade hangisidir?",
+    "options": [
+      "Tu devrais prendre un manteau, il fait frais ce soir.",
+      "Tu ne dois jamais avoir un manteau.",
+      "Prends-en pas ce soir !",
+      "Si tu as froid, tu as pris un pull hier."
+    ],
+    "correctIndex": 0,
+    "explanation": "Tavsiye verirken «Tu devrais + mastar» (...yapmalısın / ...yapsan iyi olur) kibar ve doğal bir kalıptır."
+  },
+  {
+    "id": "A2.2-FB-001",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Cette valise est ___ (daha az) lourde que celle de mon frère.",
+    "acceptedAnswers": ["moins"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Daha az ...» anlamında sıfat karşılaştırması «moins + sıfat + que» ile yapılır."
+  },
+  {
+    "id": "A2.2-FB-002",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Mon quartier est ___ (kadar — eşitlik karşılaştırması) calme que le tien.",
+    "acceptedAnswers": ["aussi"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Sıfatlarla eşitlik karşılaştırması «aussi + sıfat + que» yapısıyla kurulur."
+  },
+  {
+    "id": "A2.2-FB-003",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Cette recette de gâteau est ___ (en iyi — dişil tekil üstünlük, meilleur) de tout le livre !",
+    "acceptedAnswers": ["la meilleure"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Une recette» dişil tekil olduğu için en üstünlük biçimi «la meilleure» şeklinde uyum sağlar."
+  },
+  {
+    "id": "A2.2-FB-004",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "C'est l'anniversaire de Nadia : je ___ (ona — dolaylı nesne zamiri + offrir, şimdiki zaman) un beau bouquet de fleurs.",
+    "acceptedAnswers": ["lui offre"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Offrir à quelqu'un» tekil kişi için dolaylı nesne zamiri «lui» alır (je lui offre)."
+  },
+  {
+    "id": "A2.2-FB-005",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Les enfants posent une question ; la maîtresse ___ (onlara — dolaylı nesne zamiri + répondre, şimdiki zaman) patiemment.",
+    "acceptedAnswers": ["leur répond"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Çoğul kişiye yönelik «répondre à» yapısında «leur» zamiri kullanılır (leur répond)."
+  },
+  {
+    "id": "A2.2-FB-006",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu vas souvent à la bibliothèque ? — Oui, j'___ (oraya + travailler, şimdiki zaman) presque tous les après-midi.",
+    "acceptedAnswers": ["y travaille"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Önceden geçen yer (à la bibliothèque) «y» zamiriyle karşılanır ve çekimli fiilin önüne gelir."
+  },
+  {
+    "id": "A2.2-FB-007",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Combien de pommes voulez-vous ? — J'___ (ondan + vouloir, şimdiki zaman) quatre, s'il vous plaît.",
+    "acceptedAnswers": ["en veux"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Sayı veya miktar içeren «de + isim» yapısının yerine «en» zamiri fiilin önüne gelir (j'en veux quatre)."
+  },
+  {
+    "id": "A2.2-FB-008",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "N'hésite pas à entrer dans le salon, ___ (oraya git — aller, «tu» olumlu emir + «y» zamiri) !",
+    "acceptedAnswers": ["vas-y"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Aller» fiilinin «tu» emir biçimi olan «va» ardından «y» zamiri geldiğinde ses uyumu için -s geri gelir: «vas-y»."
+  },
+  {
+    "id": "A2.2-FB-009",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ce secret est important ; ne ___ (onu söyleme — dire, «tu» olumsuz emir + «le» zamiri) à personne !",
+    "acceptedAnswers": ["le dis"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumsuz emirde «le» zamiri fiilin önüne geçer ve «ne le dis à personne» yapısını oluşturur."
+  },
+  {
+    "id": "A2.2-FB-010",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Si nous ___ (partir — şimdiki zaman) avant sept heures, nous éviterons les embouteillages.",
+    "acceptedAnswers": ["partons"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Temel cümlesi futur simple olan «si» koşul cümlesinde yan cümle fiili présent (partons) ile çekilir."
+  },
+  {
+    "id": "A2.2-FB-011",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Si tu ne comprends pas l'exercice, ___ (demander — «tu» emir kipi) de l'aide au professeur.",
+    "acceptedAnswers": ["demande"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "-er ile biten fiillerin «tu» emir kipinde sondaki -s düşer (demande)."
+  },
+  {
+    "id": "A2.2-FB-012",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu connais un bon dentiste ici ? — Non, je ne connais ___ (hiç kimseyi) dans ce quartier.",
+    "acceptedAnswers": ["personne"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Hiç kimse» anlamı «ne ... personne» olumsuzluk kalıbıyla ifade edilir."
+  },
+  {
+    "id": "A2.2-FB-013",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (Hiçbir şey — cümle başında) n'est plus important que la santé.",
+    "acceptedAnswers": ["rien"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Rien» cümle başında özne olduğunda «Rien ne...» şeklinde olumsuz fiille kullanılır."
+  },
+  {
+    "id": "A2.2-FB-014",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous ne voyageons ___ (asla / hiç) en hiver parce que nous n'aimons pas le froid.",
+    "acceptedAnswers": ["jamais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Asla» veya «hiçbir zaman» anlamını veren olumsuzluk sözcüğü «ne ... jamais»tir."
+  },
+  {
+    "id": "A2.2-FB-015",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "L'actrice ___ (ilgi zamiri: özne görevinde) joue le rôle principal parle trois langues.",
+    "acceptedAnswers": ["qui"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Ardından gelen fiilin (joue) öznesi konumunda olduğundan «qui» ilgi zamiri gerekir."
+  },
+  {
+    "id": "A2.2-FB-016",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le gâteau ___ (ilgi zamiri: nesne görevinde) tu as apporté est vraiment délicieux.",
+    "acceptedAnswers": ["que"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Tu» öznesi ünsüzle başladığı ve öncesindeki «le gâteau» nesne konumunda olduğu için «que» kullanılır."
+  },
+  {
+    "id": "A2.2-FB-017",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Je me souviens très bien du jour ___ (ilgi zamiri: zaman/yer belirten) nous avons signé le contrat.",
+    "acceptedAnswers": ["où"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Zaman bildiren «le jour» veya yer bildiren isimlerden sonra «où» ilgi zamiri kullanılır."
+  },
+  {
+    "id": "A2.2-FB-018",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Pour prendre l'avion, vous ___ (devoir — şimdiki zaman: zorundasınız) montrer votre passeport.",
+    "acceptedAnswers": ["devez"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Vous» öznesiyle «devoir» fiilinin şimdiki zaman çekimi «devez»dir."
+  },
+  {
+    "id": "A2.2-FB-019",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il est déjà minuit, il ___ (falloir — şimdiki zaman: gerekiyor) rentrer maintenant.",
+    "acceptedAnswers": ["faut"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Kişisiz gereklilik yapısı «il faut + mastar» şeklinde çekilir."
+  },
+  {
+    "id": "A2.2-FB-020",
+    "subLevel": "A2.2",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "J'adore cette veste, regarde-___ (onu — dişil tekil olumlu emir zamiri) dans la vitrine !",
+    "acceptedAnswers": ["la"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dişil tekil «cette veste» için olumlu emirde fiilin ardına tireyle «la» zamiri eklenir (regarde-la)."
+  },
+  {
+    "id": "A2.2-WO-001",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bu araba eskisinden daha az gürültülü.» anlamındaki cümleyi kurun.",
+    "tokens": ["bruyante", "Cette", "est", "voiture", "moins", "que", "l'ancienne", "."],
+    "correctOrder": ["Cette", "voiture", "est", "moins", "bruyante", "que", "l'ancienne", "."],
+    "explanation": "Sıfat karşılaştırması «être + moins + sıfat + que» sırasıyla kurulur."
+  },
+  {
+    "id": "A2.2-WO-002",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«O, sınıftaki en iyi öğrenci.» anlamındaki cümleyi oluşturun.",
+    "tokens": ["classe", "C'est", "meilleur", "le", "élève", "de", "la", "."],
+    "correctOrder": ["C'est", "le", "meilleur", "élève", "de", "la", "classe", "."],
+    "explanation": "«Meilleur» sıfatı genellikle isimden önce gelir ve en üstünlük grubu «de la classe» ile tamamlanır."
+  },
+  {
+    "id": "A2.2-WO-003",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Ona yarın akşam telefon edeceğim.» anlamındaki cümleyi kurun.",
+    "tokens": ["téléphonerai", "Je", "demain", "lui", "soir", "."],
+    "correctOrder": ["Je", "lui", "téléphonerai", "demain", "soir", "."],
+    "explanation": "Dolaylı nesne zamiri «lui» futur simple fiil «téléphonerai»nin hemen önüne gelir."
+  },
+  {
+    "id": "A2.2-WO-004",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bu akşam onlara bir mesaj yazacağız.» anlamındaki cümleyi oluşturun.",
+    "tokens": ["écrirons", "Nous", "un", "leur", "message", "ce", "soir", "."],
+    "correctOrder": ["Nous", "leur", "écrirons", "un", "message", "ce", "soir", "."],
+    "explanation": "«Leur» dolaylı zamiri fiilin önüne gelir; dolaysız nesne «un message» ve zaman zarfı «ce soir» fiili izler."
+  },
+  {
+    "id": "A2.2-WO-005",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Oraya metroyla gitmeyi tercih ediyorum.» anlamındaki cümleyi kurun.",
+    "tokens": ["aller", "Je", "préfère", "en", "y", "métro", "."],
+    "correctOrder": ["Je", "préfère", "y", "aller", "en", "métro", "."],
+    "explanation": "Mastar yapı içeren cümlelerde «y» zamiri mastar fiil «aller»in hemen önüne yerleşir."
+  },
+  {
+    "id": "A2.2-WO-006",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bu pastadan çok fazla yeme!» anlamındaki olumsuz emir cümlesini kurun.",
+    "tokens": ["mange", "N'en", "pas", "trop", "!"],
+    "correctOrder": ["N'en", "mange", "pas", "trop", "!"],
+    "explanation": "Olumsuz emirde «ne + en» kaynaşarak «N'en» olur ve çekimli fiil «mange»yı «pas trop» izler."
+  },
+  {
+    "id": "A2.2-WO-007",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bana gerçeği söyle, lütfen!» anlamındaki olumlu emir cümlesini kurun.",
+    "tokens": ["vérité,", "Dis-moi", "la", "s'il", "te", "plaît", "!"],
+    "correctOrder": ["Dis-moi", "la", "vérité,", "s'il", "te", "plaît", "!"],
+    "explanation": "Olumlu emirde «moi» zamiri fiile tireyle bağlanır (Dis-moi) ve ardından nesne gelir."
+  },
+  {
+    "id": "A2.2-WO-008",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Ona geç kalacağını söyleme!» anlamındaki olumsuz emir cümlesini kurun.",
+    "tokens": ["pas", "Ne", "dis", "lui", "que", "tu", "es", "en", "retard", "!"],
+    "correctOrder": ["Ne", "lui", "dis", "pas", "que", "tu", "es", "en", "retard", "!"],
+    "explanation": "Olumsuz emir kipinde «lui» zamiri «Ne» ile fiil arasında kalır (Ne lui dis pas)."
+  },
+  {
+    "id": "A2.2-WO-009",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Yarın yağmur yağarsa evde kalacağız.» anlamındaki koşul cümlesini kurun.",
+    "tokens": ["pleut", "S'il", "demain,", "nous", "resterons", "à", "la", "maison", "."],
+    "correctOrder": ["S'il", "pleut", "demain,", "nous", "resterons", "à", "la", "maison", "."],
+    "explanation": "«S'il pleut demain,» yan cümlesi şimdiki zamanda, sonuç cümlesi ise futur simple'da (resterons) kurulur."
+  },
+  {
+    "id": "A2.2-WO-010",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Eğer zamanın varsa bize katıl!» anlamındaki cümleyi oluşturun.",
+    "tokens": ["as", "Si", "tu", "le", "temps,", "rejoins-nous", "!"],
+    "correctOrder": ["Si", "tu", "as", "le", "temps,", "rejoins-nous", "!"],
+    "explanation": "«Si + présent» koşul cümlesini olumlu emir kipi «rejoins-nous» takip edebilir."
+  },
+  {
+    "id": "A2.2-WO-011",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Odada hiç kimse yoktu.» anlamındaki olumsuz cümleyi kurun.",
+    "tokens": ["n'y", "Il", "avait", "personne", "dans", "la", "salle", "."],
+    "correctOrder": ["Il", "n'y", "avait", "personne", "dans", "la", "salle", "."],
+    "explanation": "«Il y avait» kalıbının «ne ... personne» ile olumsuz hâli «Il n'y avait personne» şeklindedir."
+  },
+  {
+    "id": "A2.2-WO-012",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Ben hiçbir zaman kahve içmem.» anlamındaki cümleyi kurun.",
+    "tokens": ["bois", "Je", "ne", "jamais", "de", "café", "."],
+    "correctOrder": ["Je", "ne", "bois", "jamais", "de", "café", "."],
+    "explanation": "Olumsuz «ne ... jamais» çekimli fiili çevreler ve partitif yerine «de» kullanılır."
+  },
+  {
+    "id": "A2.2-WO-013",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Artık burada oturmuyor.» anlamındaki cümleyi kurun.",
+    "tokens": ["n'habite", "Elle", "plus", "ici", "."],
+    "correctOrder": ["Elle", "n'habite", "plus", "ici", "."],
+    "explanation": "«Artık ...miyor» anlamındaki «ne ... plus» fiili sarar ve «ici» cümle sonunda yer alır."
+  },
+  {
+    "id": "A2.2-WO-014",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«İşte müzeye giden otobüs.» anlamındaki cümleyi kurun.",
+    "tokens": ["le", "Voici", "bus", "qui", "va", "au", "musée", "."],
+    "correctOrder": ["Voici", "le", "bus", "qui", "va", "au", "musée", "."],
+    "explanation": "«Le bus» nitelediği fiilin öznesi olduğu için «qui» ilgi zamiriyle bağlanır."
+  },
+  {
+    "id": "A2.2-WO-015",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Satın aldığım sözlük çok faydalı.» anlamındaki cümleyi kurun.",
+    "tokens": ["que", "Le", "dictionnaire", "j'ai", "acheté", "est", "très", "utile", "."],
+    "correctOrder": ["Le", "dictionnaire", "que", "j'ai", "acheté", "est", "très", "utile", "."],
+    "explanation": "«Le dictionnaire que j'ai acheté» özne öbeğinden sonra ana fiil «est très utile» gelir."
+  },
+  {
+    "id": "A2.2-WO-016",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Doğduğum köy denize yakın.» anlamındaki cümleyi kurun.",
+    "tokens": ["où", "Le", "village", "je", "suis", "né", "est", "près", "de", "la", "mer", "."],
+    "correctOrder": ["Le", "village", "où", "je", "suis", "né", "est", "près", "de", "la", "mer", "."],
+    "explanation": "Yer belirten «Le village» ismi «où» ilgi zamiriyle nitelenir ve ana fiil «est» ile tamamlanır."
+  },
+  {
+    "id": "A2.2-WO-017",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Çok erken kalkmak zorundayız.» anlamındaki cümleyi kurun.",
+    "tokens": ["tôt", "Nous", "devons", "nous", "lever", "très", "."],
+    "correctOrder": ["Nous", "devons", "nous", "lever", "très", "tôt", "."],
+    "explanation": "«Devoir + dönüşlü mastar» yapısında dönüşlü zamir «nous» mastar «lever»in önünde kalır."
+  },
+  {
+    "id": "A2.2-WO-018",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Doktora gitmeden önce randevu almak gerekir.» anlamındaki cümleyi kurun.",
+    "tokens": ["rendez-vous", "Il", "faut", "prendre", "avant", "d'aller", "chez", "le", "médecin", "."],
+    "correctOrder": ["Il", "faut", "prendre", "rendez-vous", "avant", "d'aller", "chez", "le", "médecin", "."],
+    "explanation": "«Il faut prendre rendez-vous» kalıbını zaman bildiren «avant d'aller chez le médecin» izler."
+  },
+  {
+    "id": "A2.2-WO-019",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Kardeşim benim kadar hızlı koşuyor.» anlamındaki cümleyi kurun.",
+    "tokens": ["vite", "Mon", "frère", "court", "aussi", "que", "moi", "."],
+    "correctOrder": ["Mon", "frère", "court", "aussi", "vite", "que", "moi", "."],
+    "explanation": "Zarf karşılaştırması «aussi vite que moi» fiilin hemen ardına yerleşir."
+  },
+  {
+    "id": "A2.2-WO-020",
+    "subLevel": "A2.2",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Müşterilerle konuşmak için daha fazla sabırlı olmalısın.» anlamında «Il faudrait» ile cümle kurun.",
+    "tokens": ["patient", "Il", "faudrait", "être", "plus", "avec", "les", "clients", "."],
+    "correctOrder": ["Il", "faudrait", "être", "plus", "patient", "avec", "les", "clients", "."],
+    "explanation": "Tavsiye veren «Il faudrait être» yapısından sonra karşılaştırmalı sıfat «plus patient» gelir."
+  },
+  {
+    "id": "A2.2-MT-001",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Olumlu ifadeleri doğru olumsuz karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "quelqu'un", "right": "ne ... personne" },
+      { "left": "quelque chose", "right": "ne ... rien" },
+      { "left": "toujours / souvent", "right": "ne ... jamais" },
+      { "left": "encore", "right": "ne ... plus" }
+    ],
+    "explanation": "Fransızcada belgisiz zamir ve sıklık zarflarının olumsuzları özel çiftlerle kurulur."
+  },
+  {
+    "id": "A2.2-MT-002",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Soruları uygun zamirli yanıtlarla eşleştirin.",
+    "pairs": [
+      { "left": "Tu parles à Marc ?", "right": "Oui, je lui parle souvent." },
+      { "left": "Vous écrivez à vos parents ?", "right": "Oui, je leur écris chaque dimanche." },
+      { "left": "Elle va au bureau en vélo ?", "right": "Oui, elle y va tous les matins." },
+      { "left": "Il boit du thé le soir ?", "right": "Oui, il en boit une grande tasse." }
+    ],
+    "explanation": "Tekil kişi «lui», çoğul kişi «leur», yer «y» ve miktar/partitif «en» zamirleriyle karşılanır."
+  },
+  {
+    "id": "A2.2-MT-003",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Olumlu emir ifadelerini olumsuz emir karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Écoute-le !", "right": "Ne l'écoute pas !" },
+      { "left": "Parle-lui !", "right": "Ne lui parle pas !" },
+      { "left": "Vas-y !", "right": "N'y va pas !" },
+      { "left": "Prends-en !", "right": "N'en prends pas !" }
+    ],
+    "explanation": "Emir kipi olumsuz olduğunda fiilin arkasındaki zamir fiilin önüne geçer ve tire kalkar."
+  },
+  {
+    "id": "A2.2-MT-004",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "«Si + présent» koşul cümlelerini en mantıklı sonuçlarla eşleştirin.",
+    "pairs": [
+      { "left": "S'il neige cette nuit,", "right": "les routes seront glissantes demain." },
+      { "left": "Si tu as soif,", "right": "bois ce jus d'orange frais." },
+      { "left": "Si vous avez besoin d'aide,", "right": "appelez la réception tout de suite." },
+      { "left": "S'il réussit son examen,", "right": "il fêtera ça avec ses amis." }
+    ],
+    "explanation": "«Si + şimdiki zaman» yapısını geleceğe dair öngörü (futur) veya öneri (impératif) takip eder."
+  },
+  {
+    "id": "A2.2-MT-005",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İlgi zamiri içeren cümle başlangıçlarını anlamlı şekilde tamamlayın.",
+    "pairs": [
+      { "left": "C'est un collègue", "right": "qui travaille avec moi depuis mai." },
+      { "left": "C'est le manteau", "right": "que j'ai acheté pendant les soldes." },
+      { "left": "C'est la région", "right": "où mes grands-parents habitent." },
+      { "left": "C'est une recette", "right": "qui demande peu d'ingrédients." }
+    ],
+    "explanation": "Özne görevindeki isimler «qui», nesne görevindekiler «que», yer bildirenler ise «où» ile bağlanır."
+  },
+  {
+    "id": "A2.2-MT-006",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Sıfat ve zarfları karşılaştırma (comparatif) biçimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "bon (eril tekil)", "right": "meilleur" },
+      { "left": "bonne (dişil tekil)", "right": "meilleure" },
+      { "left": "bien (zarf)", "right": "mieux" },
+      { "left": "mauvais (sıfat)", "right": "pire / plus mauvais" }
+    ],
+    "explanation": "«Bon» sıfatı cinsiyet uyumuyla «meilleur(e)», «bien» zarfı değişmeden «mieux» biçimine dönüşür."
+  },
+  {
+    "id": "A2.2-MT-007",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Yasak, zorunluluk ve tavsiye bildiren cümleleri işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Il est interdit de fumer ici.", "right": "Kesin yasak" },
+      { "left": "Vous n'êtes pas obligé de venir.", "right": "Zorunluluk olmaması" },
+      { "left": "Tu devrais dormir plus tôt.", "right": "Dostça tavsiye" },
+      { "left": "Il faut présenter une pièce d'identité.", "right": "Gereklilik / kural" }
+    ],
+    "explanation": "Fransızcada yasak (interdit/ne pas devoir), zorunsuzluk (pas obligé), tavsiye (devrais) ve kural (il faut) ayrı kalıplarla verilir."
+  },
+  {
+    "id": "A2.2-MT-008",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sağlık ve doktor şikâyetlerini uygun önerilerle eşleştirin.",
+    "pairs": [
+      { "left": "J'ai mal à la gorge.", "right": "Prends une tisane au miel." },
+      { "left": "J'ai de la fièvre.", "right": "Reste au lit et mesure ta température." },
+      { "left": "Je me suis tordu la cheville.", "right": "Mets de la glace et ne marche pas." },
+      { "left": "J'ai mal aux dents.", "right": "Prends rendez-vous chez le dentiste." }
+    ],
+    "explanation": "Günlük sağlık sorunlarında «avoir mal à + organ» ve duruma uygun emir kipiyle öneri kalıpları kullanılır."
+  },
+  {
+    "id": "A2.2-MT-009",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Şehir ve konut terimlerini Türkçe açıklamalarıyla eşleştirin.",
+    "pairs": [
+      { "left": "le loyer", "right": "aylık kira bedeli" },
+      { "left": "le rez-de-chaussée", "right": "zemin kat" },
+      { "left": "la banlieue", "right": "şehir çeperi / banliyö" },
+      { "left": "l'ascenseur", "right": "asansör" }
+    ],
+    "explanation": "Konut ve kent yaşamıyla ilgili temel sözcükler günlük diyaloglarda sıkça geçer."
+  },
+  {
+    "id": "A2.2-MT-010",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Yol tarifi ifadelerini anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Allez tout droit.", "right": "Dümdüz ilerleyin." },
+      { "left": "Tournez à gauche au feu.", "right": "Trafik ışığından sola dönün." },
+      { "left": "Traversez le pont.", "right": "Köprüyü karşıya geçin." },
+      { "left": "C'est au bout de la rue.", "right": "Sokağın sonundadır." }
+    ],
+    "explanation": "Yön tariflerinde «vous» emir kipi (allez, tournez, traversez) standart iletişim biçimidir."
+  },
+  {
+    "id": "A2.2-MT-011",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "İsim ve miktar karşılaştırmalarını doğru Türkçe anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "plus de temps que", "right": "...-den daha fazla zaman" },
+      { "left": "moins de temps que", "right": "...-den daha az zaman" },
+      { "left": "autant de temps que", "right": "... kadar zaman" },
+      { "left": "le moins de temps", "right": "en az zaman" }
+    ],
+    "explanation": "İsim karşılaştırmasında miktar zarfı ile isim arasına daima artikelsiz «de» girer."
+  },
+  {
+    "id": "A2.2-MT-012",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İş ve ofis yaşamı fiillerini uygun nesnelerle eşleştirin.",
+    "pairs": [
+      { "left": "envoyer", "right": "un courriel urgent" },
+      { "left": "organiser", "right": "une réunion d'équipe" },
+      { "left": "signer", "right": "un contrat de travail" },
+      { "left": "poser", "right": "un jour de congé" }
+    ],
+    "explanation": "İş hayatında «envoyer un courriel», «organiser une réunion», «signer un contrat» ve «poser un congé» yaygın kalıplardır."
+  },
+  {
+    "id": "A2.2-MT-013",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Günlük sorunlara verilen en mantıklı önerileri eşleştirin.",
+    "pairs": [
+      { "left": "Mon ordinateur est très lent.", "right": "Tu devrais redémarrer le système." },
+      { "left": "J'ai perdu ma carte bancaire.", "right": "Il faut appeler ta banque immédiatement." },
+      { "left": "Je dors mal ces jours-ci.", "right": "Ne bois pas de café le soir !" },
+      { "left": "Nous avons raté le dernier bus.", "right": "Prenons un taxi pour rentrer." }
+    ],
+    "explanation": "Duruma göre tavsiye (devrais), acil zorunluluk (il faut) ve emir kipi kullanımı iletişimi netleştirir."
+  },
+  {
+    "id": "A2.2-MT-014",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Duygu ve karakter sıfatlarını eş anlamlıya yakın veya açıklayıcı karşılıklarla eşleştirin.",
+    "pairs": [
+      { "left": "généreux", "right": "qui aime partager et donner" },
+      { "left": "timide", "right": "qui n'ose pas parler devant les autres" },
+      { "left": "têtu", "right": "qui ne change pas facilement d'avis" },
+      { "left": "ponctuel", "right": "qui arrive toujours à l'heure" }
+    ],
+    "explanation": "Kişilik sıfatları (cömert, utangaç, inatçı, dakik) A2 düzeyinde kişileri betimlemede temel sözvarlığıdır."
+  },
+  {
+    "id": "A2.2-MT-015",
+    "subLevel": "A2.2",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Fiil + edat öbeklerini doğru soru veya zamir kullanımıyla eşleştirin.",
+    "pairs": [
+      { "left": "penser à ses vacances", "right": "y penser" },
+      { "left": "parler de son projet", "right": "en parler" },
+      { "left": "écrire à sa sœur", "right": "lui écrire" },
+      { "left": "inviter ses cousins", "right": "les inviter" }
+    ],
+    "explanation": "«À + nesne/yer» için «y», «de + nesne» için «en», «à + kişi» için «lui», edatsız nesne için «les» kullanılır."
+  },
+  {
+    "id": "A2.2-ES-001",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ce film",
+      "est plus bon",
+      "que le livre",
+      "que j'ai lu."
+    ],
+    "errorIndex": 1,
+    "correction": "est meilleur",
+    "explanation": "«Bon» sıfatının karşılaştırma biçimi «plus bon» değil, daima «meilleur» şeklindedir."
+  },
+  {
+    "id": "A2.2-ES-002",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Si il fera",
+      "beau demain,",
+      "nous irons",
+      "à la campagne."
+    ],
+    "errorIndex": 0,
+    "correction": "S'il fait",
+    "explanation": "«Si» koşul bağlacından sonra «il» ile kaynaşma yapılır (S'il) ve gelecek zaman değil présent (fait) kullanılır."
+  },
+  {
+    "id": "A2.2-ES-003",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Mes parents",
+      "habitent à Nice,",
+      "et je leur",
+      "téléphone leur souvent."
+    ],
+    "errorIndex": 3,
+    "correction": "téléphone souvent.",
+    "explanation": "Zamir «leur» fiilin önüne geldiği için fiilden sonra tekrar edilemez."
+  },
+  {
+    "id": "A2.2-ES-004",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "C'est le garçon",
+      "que joue",
+      "de la guitare",
+      "dans notre groupe."
+    ],
+    "errorIndex": 1,
+    "correction": "qui joue",
+    "explanation": "Ardından gelen «joue» fiilinin öznesi olduğu için «que» yerine «qui» ilgi zamiri kullanılmalıdır."
+  },
+  {
+    "id": "A2.2-ES-005",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ce matin,",
+      "devant l'école,",
+      "je n'ai vu",
+      "pas personne."
+    ],
+    "errorIndex": 3,
+    "correction": "personne.",
+    "explanation": "«Ne ... personne» kalıbında ayrıca «pas» kullanılmaz (je n'ai vu personne)."
+  },
+  {
+    "id": "A2.2-ES-006",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ce café est",
+      "trop chaud ;",
+      "ne bois-le",
+      "pas encore !"
+    ],
+    "errorIndex": 2,
+    "correction": "ne le bois",
+    "explanation": "Olumsuz emir kipinde zamir fiilin arkasına değil önüne geçer (ne le bois pas)."
+  },
+  {
+    "id": "A2.2-ES-007",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Julie joue",
+      "du violon",
+      "plus meilleure",
+      "que son frère."
+    ],
+    "errorIndex": 2,
+    "correction": "mieux",
+    "explanation": "Fiili niteleyen «bien» zarfının karşılaştırması «plus meilleure» değil, düzensiz «mieux» biçimindedir."
+  },
+  {
+    "id": "A2.2-ES-008",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Tu veux",
+      "aller au marché ?",
+      "— Oui, je vais y",
+      "dans dix minutes."
+    ],
+    "errorIndex": 2,
+    "correction": "— Oui, j'y vais",
+    "explanation": "«Y» zamiri çekimli fiilin arkasına değil önüne yerleşir (j'y vais)."
+  },
+  {
+    "id": "A2.2-ES-009",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Tu dois de",
+      "réviser tes leçons",
+      "chaque jour",
+      "pour réussir."
+    ],
+    "errorIndex": 0,
+    "correction": "Tu dois",
+    "explanation": "«Devoir» fiili ardından gelen mastar fiili «de» edatı olmadan doğrudan bağlar (tu dois réviser)."
+  },
+  {
+    "id": "A2.2-ES-010",
+    "subLevel": "A2.2",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Voici le quartier",
+      "qui j'ai grandi",
+      "quand j'avais",
+      "dix ans."
+    ],
+    "errorIndex": 1,
+    "correction": "où j'ai grandi",
+    "explanation": "Bir yerde büyümek (grandir dans un quartier) yer belirttiği için «qui» yerine «où» ilgi zamiri kullanılır."
+  },
+  {
+    "id": "A2.2-DR-001",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « J'ai un entretien d'embauche demain matin et je suis très stressé. »",
+    "prompt": "B kişisinin en destekleyici ve doğal yanıtı hangisidir?",
+    "options": [
+      "Ne t'inquiète pas ! Prépare tes réponses et couche-toi tôt ce soir.",
+      "Tu ne dois jamais aller au travail demain.",
+      "C'est le plus pire entretien du mois.",
+      "N'y pense pas, personne ne va te répondre."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sakinleştirici olumsuz emir (Ne t'inquiète pas) ve yapıcı öneri (couche-toi tôt) bağlama en uygun yanıttır."
+  },
+  {
+    "id": "A2.2-DR-002",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Règlement de la bibliothèque : Les visiteurs doivent parler à voix basse. Il ne faut pas apporter de nourriture dans la salle de lecture, mais vous n'êtes pas obligé d'avoir une carte pour lire sur place. »",
+    "prompt": "Kütüphane kurallarına göre aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Okuma salonuna yiyecek getirmek serbesttir.",
+      "Yerinde okumak için kütüphane kartına sahip olmak zorunlu değildir.",
+      "Ziyaretçiler yüksek sesle konuşabilir.",
+      "Kartsız içeri girmek kesinlikle yasaktır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Metinde «vous n'êtes pas obligé d'avoir une carte pour lire sur place» ifadesiyle yerinde okumak için kart zorunluluğu olmadığı belirtilir."
+  },
+  {
+    "id": "A2.2-DR-003",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Est-ce que je dois imprimer mon billet de train avant de monter ? »\nB : « Non, ce n'est pas nécessaire ; tu peux le montrer sur ton téléphone. »",
+    "prompt": "B kişisi bilet hakkında ne söylemektedir?",
+    "options": [
+      "Biletin mutlaka kâğıda basılması gerekir.",
+      "Telefondaki bilet geçerli değildir.",
+      "Bileti yazdırmak zorunlu değildir, telefondan gösterilebilir.",
+      "Tren bileti olmadan binilebilir."
+    ],
+    "correctIndex": 2,
+    "explanation": "B kişisi kâğıda yazdırmanın gerekli olmadığını (ce n'est pas nécessaire) ve telefondan gösterilebileceğini (le montrer) ifade eder."
+  },
+  {
+    "id": "A2.2-DR-004",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Le Café du Port est plus calme et moins cher que le Grand Café, et ses pâtisseries sont meilleures. En revanche, le Grand Café est plus proche de la gare. »",
+    "prompt": "Metne göre Grand Café'nin üstün yanı nedir?",
+    "options": [
+      "Daha sakin olmasıdır.",
+      "Fiyatlarının daha ucuz olmasıdır.",
+      "Pastalarının daha lezzetli olmasıdır.",
+      "Tren istasyonuna daha yakın olmasıdır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Metnin sonunda Grand Café'nin tren istasyonuna daha yakın olduğu (plus proche de la gare) vurgulanmaktadır."
+  },
+  {
+    "id": "A2.2-DR-005",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu prends encore du café le soir ? »\nB : « Non, je n'en bois plus après dix-sept heures, sinon je dors mal. »",
+    "prompt": "B kişisi hakkında hangisi doğrudur?",
+    "options": [
+      "Eskiden içerdi ama artık saat 17.00'den sonra kahve içmemektedir.",
+      "Akşamları her zamankinden daha çok kahve içmektedir.",
+      "Hiçbir zaman kahve içmemiştir.",
+      "Sadece gece yarısından sonra kahve içer."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Je n'en bois plus» yapısı daha önce yapılan bir alışkanlığın artık bırakıldığını ifade eder."
+  },
+  {
+    "id": "A2.2-DR-006",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Conseils du médecin : Madame Bernard a une petite grippe. Elle ne doit pas sortir au froid pendant trois jours, et il faudrait qu'elle boive beaucoup d'eau et de tisanes. »",
+    "prompt": "Doktor Madame Bernard'a ne önermiştir?",
+    "options": [
+      "Her gün dışarıda spor yapmasını.",
+      "Üç gün boyunca soğuğa çıkmamasını ve bol sıvı içmesini.",
+      "Hiçbir içecek tüketmemesini.",
+      "Hemen işe geri dönmesini."
+    ],
+    "correctIndex": 1,
+    "explanation": "Doktor üç gün soğuğa çıkmamasını (ne doit pas sortir au froid) ve bol su ile bitki çayı içmesini önermiştir."
+  },
+  {
+    "id": "A2.2-DR-007",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Quel appartement as-tu choisi finalement ? »",
+    "prompt": "B kişisinin karşılaştırma yapan en doğal yanıtı hangisidir?",
+    "options": [
+      "Tu n'as jamais visité aucun studio.",
+      "Il faut ne pas louer de chambre.",
+      "Le deuxième ; il est plus lumineux et mieux situé que le premier.",
+      "Si tu viens, j'ai choisi hier."
+    ],
+    "correctIndex": 2,
+    "explanation": "İki daire arasındaki tercihi «plus lumineux et mieux situé que le premier» karşılaştırmasıyla açıklamak en doğal yanıttır."
+  },
+  {
+    "id": "A2.2-DR-008",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Salut Hugo, j'ai trouvé les clés que tu cherchais ce matin ! Elles étaient sur le meuble de l'entrée. Ne les cherche plus ! » — Manon",
+    "prompt": "Manon'un mesajından ne anlaşılmaktadır?",
+    "options": [
+      "Manon anahtarları kaybetmiştir.",
+      "Hugo anahtarları girişteki dolapta bulmuştur.",
+      "Anahtarlar hâlâ bulunamamıştır.",
+      "Manon, Hugo'nun aradığı anahtarları bulmuştur ve artık aramasına gerek yoktur."
+    ],
+    "correctIndex": 3,
+    "explanation": "Manon anahtarları bulduğunu söyleyip «Ne les cherche plus !» (Artık onları arama!) diyerek Hugo'ya haber vermektedir."
+  },
+  {
+    "id": "A2.2-DR-009",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu as déjà parlé au nouveau voisin ? »\nB : « Oui, je lui ai dit bonjour ce matin dans l'ascenseur ; il a l'air très sympathique. »",
+    "prompt": "Bu konuşmadan hangisi çıkarılır?",
+    "options": [
+      "B kişisi yeni komşuyla sabah asansörde selamlaşmıştır.",
+      "B kişisi yeni komşuyu hiç görmemiştir.",
+      "Yeni komşu binadan taşınmıştır.",
+      "A kişisi yeni komşuya kızgındır."
+    ],
+    "correctIndex": 0,
+    "explanation": "B kişisi «je lui ai dit bonjour ce matin dans l'ascenseur» diyerek sabah asansörde komşusuna günaydın dediğini anlatır."
+  },
+  {
+    "id": "A2.2-DR-010",
+    "subLevel": "A2.2",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Si nous réservons nos billets de TGV aujourd'hui, nous payerons moitié moins cher que la semaine prochaine. Dépêchons-nous d'acheter nos places ! »",
+    "prompt": "Metindeki kişi neden acele edilmesini istemektedir?",
+    "options": [
+      "Gelecek hafta tren seferleri tamamen iptal olacağı için.",
+      "Biletler bugün alınırsa gelecek haftaya göre yarı yarıya daha ucuz olacağı için.",
+      "İstasyonda hiç kimse kalmadığı için.",
+      "Biletlerin sadece gişeden alınabilmesi nedeniyle."
+    ],
+    "correctIndex": 1,
+    "explanation": "«Si nous réservons... aujourd'hui, nous payerons moitié moins cher» cümlesi bugün bilet almanın yarı fiyatına geleceğini açıklar."
+  }
+]

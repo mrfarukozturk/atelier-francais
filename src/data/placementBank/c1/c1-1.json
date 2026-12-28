@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "C1.1-MC-001",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Peut-être ___ reconsidérer les clauses du contrat avant la signature définitive.",
+    "prompt": "Boşluğu resmi üsluba uygun devrik özne yapısıyla tamamlayın.",
+    "options": [
+      "le comité devra-t-il",
+      "devra le comité",
+      "le comité devra",
+      "le comité il devra"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cümle başında « peut-être » (virgülsüz ve « que » olmadan) kullanıldığında isim öznelerle karmaşık devriklik (isim + fiil-t-zamir) yapılır."
+  },
+  {
+    "id": "C1.1-MC-002",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "À peine ___ son discours que des murmures sceptiques parcoururent l'assemblée.",
+    "prompt": "Edebi ve resmi Fransızcaya uygun zaman ve devrik özne yapısını seçin.",
+    "options": [
+      "l'orateur eut-il terminé",
+      "l'orateur a terminé",
+      "eut terminé l'orateur",
+      "l'orateur il eut terminé"
+    ],
+    "correctIndex": 0,
+    "explanation": "« À peine ... que » kalıbı cümle başında isim özneyle karmaşık devriklik gerektirir; ana cümle passé simple olduğunda yan cümlede passé antérieur kullanılır."
+  },
+  {
+    "id": "C1.1-MC-003",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Les crédits ont été votés ; encore ___ que les municipalités présentent des dossiers conformes.",
+    "prompt": "« Yine de ... gerekir » anlamındaki kalıbı doğru biçimde tamamlayın.",
+    "options": [
+      "il faut",
+      "faut-il",
+      "il faudra-t-il",
+      "faut-t-il"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Encore faut-il que... » kalıbında « encore » cümle başında zorunlu devriklik doğurur ve « faut » t ile bittiği için araya -t- girmez."
+  },
+  {
+    "id": "C1.1-MC-004",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Les délais de livraison se sont allongés ; aussi ___ de revoir notre calendrier de lancement.",
+    "prompt": "« Bu nedenle karar verdik » anlamında doğru devrik yapıyı seçin.",
+    "options": [
+      "nous avons décidé",
+      "décidons-nous été",
+      "avons-nous décidé",
+      "avons décidé nous"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cümle başında « bu yüzden » anlamına gelen « aussi » zarfından sonra özne-yüklem devrikliği yapılır."
+  },
+  {
+    "id": "C1.1-MC-005",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Sans doute ___ sous-estimé l'ampleur de la mobilisation syndicale.",
+    "prompt": "Cümleyi standart ve resmi C1 söz dizimine uygun biçimde tamamlayın.",
+    "options": [
+      "la direction a-t-elle",
+      "a la direction",
+      "la direction elle a",
+      "la direction a-elle"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Sans doute » cümle başında olduğunda isim özne yinelenir ve sesliyle biten « a » ile « elle » arasına -t- kaynaştırma harfi konur."
+  },
+  {
+    "id": "C1.1-MC-006",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "En vain ___ d'obtenir des éclaircissements auprès du secrétariat général.",
+    "prompt": "« Boşuna çabaladılar » anlamında en doğru devrik yapıyı seçin.",
+    "options": [
+      "ils ont tenté",
+      "ont-ils tenté",
+      "ont tenté ils",
+      "ils tentèrent-ils"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cümle başındaki « en vain » zarf öbeği zamir özneyle basit devriklik (ont-ils) oluşturur."
+  },
+  {
+    "id": "C1.1-MC-007",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Ainsi ___ l'ensemble des réformes promises dès le début de la législature.",
+    "prompt": "« Böylece sonuçlandı » anlamında isim özneli resmi devrikliği seçin.",
+    "options": [
+      "se sont achevées",
+      "achevèrent-elles se",
+      "s'achevèrent",
+      "se achevèrent-elles"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Ainsi » zarfı başta olduğunda isim özneyle basit devriklik (fiil + isim özne) kurulabilir; burada tek doğru dilbilgisel seçenek « s'achevèrent »tir."
+  },
+  {
+    "id": "C1.1-MC-008",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "C'est sans conteste l'analyse la plus rigoureuse qui ___ jamais été publiée sur ce phénomène.",
+    "prompt": "Üstünlük sıfatı içeren bu cümlede boşluğa hangi kip gelmelidir?",
+    "options": [
+      "a",
+      "avait",
+      "aura",
+      "ait"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Le/la plus ... qui » gibi üstünlük (superlatif) ifadelerinden sonraki ilgi tümcelerinde değerlendirme bildirmek için subjonctif (« ait été publiée ») kullanılır."
+  },
+  {
+    "id": "C1.1-MC-009",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Vous êtes le seul juriste au sein de l'équipe qui ___ démêler ce litige transfrontalier.",
+    "prompt": "Sınırlayıcı ifade sonrasında doğru fiil çekimini işaretleyin.",
+    "options": [
+      "peut",
+      "pourra",
+      "pouvait",
+      "puisse"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Le seul ... qui » yapısının ardından gelen ilgi yan cümlesinde öznel sınırlama vurgulandığı için subjonctif présent (« puisse ») tercih edilir."
+  },
+  {
+    "id": "C1.1-MC-010",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Il n'y a guère de chercheur qui ___ contester la solidité de ces archives.",
+    "prompt": "Olumsuz/kısıtlayıcı ana cümleye bağlı ilgi tümcesini doğru kiple tamamlayın.",
+    "options": [
+      "ose",
+      "osera",
+      "oserait",
+      "osât"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Il n'y a guère de ... qui » gibi kısıtlayıcı yapılardan sonra subjonctif présent (« ose ») gerekir."
+  },
+  {
+    "id": "C1.1-MC-011",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "C'est le premier protocole d'accord qui ___ des garanties aussi contraignantes.",
+    "prompt": "C1 düzeyinde sınırlayıcı yapı sonrası uygun çekimi seçin.",
+    "options": [
+      "fournit",
+      "fournira",
+      "fournisse",
+      "fournissait"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Le premier / le dernier / l'unique ... qui » ifadelerinden sonra değerlendirici bir vurgu yapıldığında fiil subjonctif (« fournisse ») kipinde çekilir."
+  },
+  {
+    "id": "C1.1-MC-012",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "C'est bien la moindre des concessions qu'un médiateur ___ espérer obtenir.",
+    "prompt": "Boşluğu doğru kip ve çekimle tamamlayın.",
+    "options": [
+      "sait",
+      "saura",
+      "savait",
+      "sache"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Le moindre ... que » üstünlük bildirir; ardından gelen fiil subjonctif (« sache ») ile çekilir."
+  },
+  {
+    "id": "C1.1-MC-013",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Il faut boucler l'audit avant que l'inspection générale ___ les registres.",
+    "prompt": "Resmi üslupta pekiştirici « ne explétif » kullanımını doğru seçin.",
+    "options": [
+      "ne réclame",
+      "réclame pas",
+      "ne réclame pas",
+      "réclamera"
+    ],
+    "correctIndex": 0,
+    "explanation": "« Avant que » bağlacından sonra olumsuz anlam taşımayan, üslubu incelten « ne explétif » ve subjonctif (« ne réclame ») kullanılır."
+  },
+  {
+    "id": "C1.1-MC-014",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Elle a vérifié chaque chiffre à deux reprises de crainte qu'une incohérence ___ dans le bilan.",
+    "prompt": "« De crainte que » sonrasında olumlu korku anlamı için doğru seçeneği işaretleyin.",
+    "options": [
+      "ne se glisse",
+      "se glisse pas",
+      "ne se glisse pas",
+      "se glissera"
+    ],
+    "correctIndex": 0,
+    "explanation": "« De crainte que / de peur que » kalıpları subjonctif ister ve korkulan olayın gerçekleşmemesi için olumsuz olmayan « ne explétif » alır."
+  },
+  {
+    "id": "C1.1-MC-015",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "La décision a été ratifiée sans que les délégués ___ préalablement consultés.",
+    "prompt": "« Sans que » bağlacının ardından « ne explétif » kullanılıp kullanılmayacağını belirleyin.",
+    "options": [
+      "n'aient été",
+      "aient été",
+      "ne soient été",
+      "avaient été"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Sans que » zaten olumsuzluk içerdiği için standart Fransızcada « ne explétif » almaz; yalnızca subjonctif (« aient été ») kullanılır."
+  },
+  {
+    "id": "C1.1-MC-016",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Je ne crains nullement que ce témoignage ___ notre plaidoirie.",
+    "prompt": "Ana cümledeki korku fiili olumsuz olduğunda yan cümle nasıl kurulmalıdır?",
+    "options": [
+      "n'affaiblisse",
+      "affaiblit",
+      "affaiblisse",
+      "affaiblira"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Craindre » fiili olumsuz (ne ... nullement) kullanıldığında yan cümledeki « ne explétif » düşer, yalnızca subjonctif (« affaiblisse ») kalır."
+  },
+  {
+    "id": "C1.1-MC-017",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Ces pièces justificatives sont indispensables au notaire : pensez à ___ transmettre dès demain.",
+    "prompt": "« Ces pièces justificatives » ve « au notaire » ögelerini çift zamirle değiştirin.",
+    "options": [
+      "lui les",
+      "les lui",
+      "les leur",
+      "y les"
+    ],
+    "correctIndex": 1,
+    "explanation": "Üçüncü şahıs çift zamir diziliminde dolaysız nesne zamiri (le/la/les) her zaman dolaylı nesne zamirinden (lui/leur) önce gelir: « les lui »."
+  },
+  {
+    "id": "C1.1-MC-018",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Vos collègues attendent des précisions sur ce barème : ___ sans tarder !",
+    "prompt": "Olumlu emir kipinde « leur » ve « en » zamirlerinin doğru birleşimini seçin.",
+    "options": [
+      "donnez-en-leur",
+      "leur en donnez",
+      "donnez-leur-en",
+      "en donnez-leur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Olumlu emir kipinde « en » zamiri her zaman en sonda yer alır: « donnez-leur-en »."
+  },
+  {
+    "id": "C1.1-MC-019",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Ne me cachez rien de cet incident : au contraire, ___ immédiatement !",
+    "prompt": "Olumlu emir kipinde « me » ve « en » zamirlerinin doğru yazımını seçin.",
+    "options": [
+      "parlez-moi-en",
+      "parlez-en-moi",
+      "m'en parlez",
+      "parlez-m'en"
+    ],
+    "correctIndex": 3,
+    "explanation": "Olumlu emir kipinde « moi » ve « toi » zamirleri « en » veya « y » önünde « m' » ve « t' » biçimine kısalır: « parlez-m'en »."
+  },
+  {
+    "id": "C1.1-MC-020",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "syntax",
+    "weight": 1,
+    "context": "Quant aux manuscrits anciens, la conservatrice ___ a déposés dans la chambre forte dès leur arrivée.",
+    "prompt": "« Les manuscrits anciens » ve « dans la chambre forte » ögelerini çift zamirle karşılayın.",
+    "options": [
+      "y les",
+      "les y",
+      "les en",
+      "leur y"
+    ],
+    "correctIndex": 1,
+    "explanation": "Çift zamir sıralamasında « le/la/les » daima « y » zamirinden önce gelir: « les y »."
+  },
+  {
+    "id": "C1.1-MC-021",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Voici les longues lettres que les deux chercheuses se sont ___ durant leur exil.",
+    "prompt": "Dönüşlü fiilde geçmiş zaman ortacının (participe passé) doğru uyumunu seçin.",
+    "options": [
+      "écrit",
+      "écrite",
+      "écrits",
+      "écrites"
+    ],
+    "correctIndex": 3,
+    "explanation": "« S'écrire quelque chose » yapısında dolaysız nesne « que » (« les longues lettres », dişil çoğul) fiilden önce geldiği için ortaç onunla uyumludur: « écrites »."
+  },
+  {
+    "id": "C1.1-MC-022",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Des objections techniques, les auditeurs en ont ___ tout au long de la séance.",
+    "prompt": "« En » zamiriyle geçmiş zaman ortacının doğru biçimini seçin.",
+    "options": [
+      "soulevées",
+      "soulevée",
+      "soulevé",
+      "soulevés"
+    ],
+    "correctIndex": 2,
+    "explanation": "« En » zamiri doğrudan nesne (COD) konumunda olduğunda geçmiş zaman ortacı çekimsiz (değişmez) kalır: « soulevé »."
+  },
+  {
+    "id": "C1.1-MC-023",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "La salle de conférence qu'ils ont ___ rénover l'an dernier accueillera le colloque.",
+    "prompt": "« Faire + mastar » yapısında geçmiş zaman ortacının doğru biçimini işaretleyin.",
+    "options": [
+      "faite",
+      "fait",
+      "faites",
+      "faits"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Faire » fiili ardından bir mastar geldiğinde geçmiş zaman ortacı « fait » her zaman değişmez (invariable) kalır."
+  },
+  {
+    "id": "C1.1-MC-024",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Les cinq directrices qui se sont ___ à la tête de l'institut ont modernisé les archives.",
+    "prompt": "« Se succéder » fiilinde geçmiş zaman ortacının doğru biçimini seçin.",
+    "options": [
+      "succédées",
+      "succédé",
+      "succédés",
+      "succédée"
+    ],
+    "correctIndex": 1,
+    "explanation": "« Succéder à quelqu'un » dolaylı nesne (COI) aldığı için « se succéder » dönüşlü fiilinin ortacı hiçbir zaman özneyle uyumlanmaz: « succédé »."
+  },
+  {
+    "id": "C1.1-MC-025",
+    "subLevel": "C1.1",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "context": "Cette symphonie, je l'ai ___ interpréter par l'orchestre national lors de la soirée d'ouverture.",
+    "prompt": "« Entendre + mastar » yapısında doğru ortaç uyumunu belirleyin.",
+    "options": [
+      "entendue",
+      "entendus",
+      "entendues",
+      "entendu"
+    ],
+    "correctIndex": 3,
+    "explanation": "« Cette symphonie » çalan değil, icra edilen nesne (mastarın nesnesi) olduğu için « entendu » ortacı uyumlanmaz ve değişmez kalır."
+  },
+  {
+    "id": "C1.1-FB-001",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu devrik özneyle doldurun: « Peut-être ___ (pouvoir — futur simple, 'il' zamiriyle devrik) convaincre le jury grâce à ces données inédites. »",
+    "acceptedAnswers": ["pourra-t-il"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Peut-être » cümle başında devriklik yapar; « pourra » sesliyle bittiği için « il » zamiriyle arasına -t- konur: « pourra-t-il »."
+  },
+  {
+    "id": "C1.1-FB-002",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu devrik özneyle doldurun: « À peine ___ (avoir — passé simple, 'elle' zamiriyle devrik) franchi le seuil que les journalistes l'assaillirent de questions. »",
+    "acceptedAnswers": ["eut-elle"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« À peine ... que » kalıbında passé antérieur devrikliği « eut-elle » biçimindedir; fiil t ile bittiğinden ekstra -t- eklenmez."
+  },
+  {
+    "id": "C1.1-FB-003",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « Le budget semble suffisant ; encore ___ (falloir — présent, 'il' zamiriyle devrik) vérifier les coûts cachés. »",
+    "acceptedAnswers": ["faut-il"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Encore faut-il » kalıbı resmi söylemde sıkça kullanılan bir kısıtlama/uyarı devrikliğidir."
+  },
+  {
+    "id": "C1.1-FB-004",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu devrik yardımcı fiil ve zamirle doldurun: « La clause était ambiguë ; aussi ___ (avoir — présent, 'nous' öznesi ile devrik) exigé une note explicative. »",
+    "acceptedAnswers": ["avons-nous"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Bu sebeple » anlamındaki « aussi » başta olduğunda « avons-nous » şeklinde devrik özne kurulur."
+  },
+  {
+    "id": "C1.1-FB-005",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu devrik özneyle doldurun: « Rarement ___ (avoir — présent, 'on' zamiri ile devrik) observé une telle unanimité au sein du sénat. »",
+    "acceptedAnswers": ["a-t-on"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Cümle başındaki « rarement » zarfı devriklik yapar ve « a » ile « on » arasına -t- kaynaştırma harfi girer: « a-t-on »."
+  },
+  {
+    "id": "C1.1-FB-006",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « C'est le plus brillant plaidoyer qu'il ___ (avoir — subjonctif présent) prononcé au cours de sa carrière. »",
+    "acceptedAnswers": ["ait"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Le plus brillant ... que » üstünlük yapısından sonra « avoir » yardımcı fiili subjonctif présent kipinde « ait » olur."
+  },
+  {
+    "id": "C1.1-FB-007",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « Elle demeure l'unique spécialiste qui ___ (savoir — subjonctif présent) déchiffrer ces manuscrits médiévaux. »",
+    "acceptedAnswers": ["sache"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« L'unique ... qui » sınırlayıcı ifadesinin ardından « savoir » fiili subjonctif présent (« sache ») biçiminde çekilir."
+  },
+  {
+    "id": "C1.1-FB-008",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « C'est la dernière révision que ce règlement ___ (être — subjonctif présent) susceptible de subir cette année. »",
+    "acceptedAnswers": ["soit"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« La dernière ... que » yapısından sonra « être » fiili subjonctif présent kipinde « soit » olarak çekilir."
+  },
+  {
+    "id": "C1.1-FB-009",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu doldurun: « Il n'existe aucune preuve qui ___ (pouvoir — subjonctif présent) corroborer cette allégation. »",
+    "acceptedAnswers": ["puisse"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Aucune ... qui » olumsuz varlık bildiren ilgi yapısından sonra « pouvoir » fiili subjonctif (« puisse ») olur."
+  },
+  {
+    "id": "C1.1-FB-010",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğa yalnızca pekiştirici « ne explétif » ögesini yazın: « Agissons avec discernement avant qu'il ___ soit trop tard pour redresser la barre. »",
+    "acceptedAnswers": ["ne"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Avant que » bağlacından sonra gelen özne sessizle başlıyorsa « ne explétif » biçimi « ne » olarak yazılır."
+  },
+  {
+    "id": "C1.1-FB-011",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu pekiştirici « ne explétif » + doğru fiil çekimiyle doldurun: « Le conseil ajourna le vote de peur que le conflit ___ (s'envenimer — subjonctif présent). »",
+    "acceptedAnswers": ["ne s'envenime"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« De peur que » ardından korkulan durum için olumsuz olmayan « ne explétif » ve subjonctif (« ne s'envenime ») gelir."
+  },
+  {
+    "id": "C1.1-FB-012",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu pekiştirici « ne explétif » + doğru fiil çekimiyle doldurun: « L'accord entrera en vigueur lundi, à moins qu'un État membre ___ (opposer — subjonctif présent) son veto. »",
+    "acceptedAnswers": ["n'oppose"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« À moins que » kalıbı resmi dilde « ne explétif » alır ve sesliyle başlayan « oppose » önünde « n'oppose » biçimine girer."
+  },
+  {
+    "id": "C1.1-FB-013",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu çift zamirle doldurun (« onu [la synthèse] ona [au rapporteur] »): « La synthèse est prête ; je ___ ai envoyée ce matin. »",
+    "acceptedAnswers": ["la lui"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dolaysız nesne « la » (la synthèse), dolaylı nesne « lui » (au rapporteur) zamirinden önce gelir: « la lui »."
+  },
+  {
+    "id": "C1.1-FB-014",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu çift zamirle doldurun (« onları [les dossiers] oraya [aux archives] »): « Ne cherchez plus les dossiers ; le greffier ___ a déjà classés. »",
+    "acceptedAnswers": ["les y"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Çift zamir sırasına göre « les » (les dossiers) yer zamiri « y » (aux archives) önünde yer alır: « les y »."
+  },
+  {
+    "id": "C1.1-FB-015",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "syntax",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Boşluğu olumlu emir kipinde çift zamirle doldurun (« bana ondan [de cette négociation] »): « Cette négociation m'intrigue : ___ (parler — 2. çoğul emir kipi) en détail ! »",
+    "acceptedAnswers": ["parlez-m'en"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumlu emir kipinde « moi » zamiri « en » önünde « m' » olur ve fiile tire ile bağlanır: « parlez-m'en »."
+  },
+  {
+    "id": "C1.1-FB-016",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Geçmiş zaman ortacını doğru biçimde yazın: « Voici les lettres personnelles qu'elle s'est ___ (écrire) au fil des mois. »",
+    "acceptedAnswers": ["écrites"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Les lettres personnelles » dişil çoğul COD olarak fiilden önce geldiği için « écrites » biçiminde uyumlanır."
+  },
+  {
+    "id": "C1.1-FB-017",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Geçmiş zaman ortacını doğru biçimde yazın: « Elles se sont ___ (téléphoner) avant d'arrêter une position commune. »",
+    "acceptedAnswers": ["téléphoné"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Téléphoner à quelqu'un » dolaylı nesne (COI) aldığından karşılıklı dönüşlü yapıda ortaç değişmez kalır: « téléphoné »."
+  },
+  {
+    "id": "C1.1-FB-018",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Geçmiş zaman ortacını doğru biçimde yazın: « Des concessions majeures, les deux parties en ont ___ (consentir) dès l'ouverture du sommet. »",
+    "acceptedAnswers": ["consenti"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« En » zamiri COD işlevinde olduğunda geçmiş zaman ortacı çekimsiz kalır: « consenti »."
+  },
+  {
+    "id": "C1.1-FB-019",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Geçmiş zaman ortacını doğru biçimde yazın: « La nouvelle aile du musée qu'ils ont ___ (faire) édifier ouvrira en automne. »",
+    "acceptedAnswers": ["fait"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Bir mastar (« édifier ») tarafından takip edilen « fait » ortacı her zaman değişmezdir."
+  },
+  {
+    "id": "C1.1-FB-020",
+    "subLevel": "C1.1",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Geçmiş zaman ortacını doğru biçimde yazın: « Les déléguées se sont ___ (rendre) compte de l'omission trop tard. »",
+    "acceptedAnswers": ["rendu"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "« Se rendre compte de » deyiminde « compte » fiilden sonra gelen COD olduğu için « rendu » her zaman değişmez kalır."
+  },
+  {
+    "id": "C1.1-WO-001",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları doğru sıraya koyarak devrik cümleyi oluşturun («Belki de başkan bu karardan geri dönecektir»).",
+    "tokens": ["reviendra-t-il", "Peut-être", "le président", "décision", "sur", "cette", "."],
+    "correctOrder": ["Peut-être", "le président", "reviendra-t-il", "sur", "cette", "décision", "."],
+    "explanation": "« Peut-être » cümle başında olduğunda isim özne korunur ve fiilden sonra « -t-il » eklenerek karmaşık devriklik kurulur."
+  },
+  {
+    "id": "C1.1-WO-002",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak karmaşık devriklik içeren cümleyi kurun («Bakan konuşmasını bitirir bitirmez oylama başladı»).",
+    "tokens": ["que", "eut-elle", "À peine", "la ministre", "achevé", "son allocution", "le vote", "commença", "."],
+    "correctOrder": ["À peine", "la ministre", "eut-elle", "achevé", "son allocution", "que", "le vote", "commença", "."],
+    "explanation": "« À peine ... que » kalıbında isim özne + « eut-elle achevé » devrik yapısı ve ardından « que » bağlacı kullanılır."
+  },
+  {
+    "id": "C1.1-WO-003",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Yine de bölgelerin yeterli bütçeye sahip olması gerekir» cümlesini kurun.",
+    "tokens": ["que", "faut-il", "Encore", "les régions", "disposent", "de crédits", "suffisants", "."],
+    "correctOrder": ["Encore", "faut-il", "que", "les régions", "disposent", "de crédits", "suffisants", "."],
+    "explanation": "« Encore faut-il que » kalıbı zorunlu devriklik ve yan cümlede subjonctif (« disposent ») gerektirir."
+  },
+  {
+    "id": "C1.1-WO-004",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu nedenle incelemeyi ertelemeyi ihtiyatlı bulduk» cümlesini oluşturun.",
+    "tokens": ["prudent", "Aussi", "avons-nous", "jugé", "de", "différer", "l'expertise", "."],
+    "correctOrder": ["Aussi", "avons-nous", "jugé", "prudent", "de", "différer", "l'expertise", "."],
+    "explanation": "Cümle başındaki « aussi » (= bu yüzden) zamir özneyle « avons-nous » devrikliğini tetikler."
+  },
+  {
+    "id": "C1.1-WO-005",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Muhtemelen bu anlaşma ticareti istikrara kavuşturacaktır» cümlesini kurun.",
+    "tokens": ["de", "cet accord", "Sans doute", "permettra-t-il", "stabiliser", "les échanges", "."],
+    "correctOrder": ["Sans doute", "cet accord", "permettra-t-il", "de", "stabiliser", "les échanges", "."],
+    "explanation": "« Sans doute » ile başlayan cümlede isim özne yinelenerek « permettra-t-il » devrikliği yapılır."
+  },
+  {
+    "id": "C1.1-WO-006",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Arabulucular boşuna diplomatik bir çıkış yolu aradı» cümlesini oluşturun.",
+    "tokens": ["ont-ils", "En vain", "les médiateurs", "cherché", "une issue", "diplomatique", "."],
+    "correctOrder": ["En vain", "les médiateurs", "ont-ils", "cherché", "une issue", "diplomatique", "."],
+    "explanation": "« En vain » cümle başında olduğunda isim özneyle « les médiateurs ont-ils » biçiminde karmaşık devriklik kurulur."
+  },
+  {
+    "id": "C1.1-WO-007",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Böylece son derece karmaşık geçen bir müzakere on yılı sona erdi» cümlesini kurun.",
+    "tokens": ["de négociations", "Ainsi", "s'acheva", "une décennie", "particulièrement", "complexes", "."],
+    "correctOrder": ["Ainsi", "s'acheva", "une décennie", "de négociations", "particulièrement", "complexes", "."],
+    "explanation": "« Ainsi » zarfı ardından geçişsiz/dönüşlü fiille doğrudan « s'acheva une décennie... » şeklinde basit devriklik yapılabilir."
+  },
+  {
+    "id": "C1.1-WO-008",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Şimdiye kadar imzaladığı en iyi denemedir» anlamında üstünlük cümlesi kurun.",
+    "tokens": ["qu'elle", "C'est", "le meilleur", "essai", "ait jamais", "signé", "."],
+    "correctOrder": ["C'est", "le meilleur", "essai", "qu'elle", "ait jamais", "signé", "."],
+    "explanation": "« Le meilleur ... que » üstünlük yapısından sonra yan cümlede subjonctif passé (« ait jamais signé ») kullanılır."
+  },
+  {
+    "id": "C1.1-WO-009",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu krizi çözebilecek tek kişi sizsiniz» cümlesini kurun.",
+    "tokens": ["qui", "Vous êtes", "la seule", "personne", "puisse", "dénouer", "cette crise", "."],
+    "correctOrder": ["Vous êtes", "la seule", "personne", "qui", "puisse", "dénouer", "cette crise", "."],
+    "explanation": "« La seule personne qui » sınırlayıcı ifadesinin ardından subjonctif (« puisse ») gelir."
+  },
+  {
+    "id": "C1.1-WO-010",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu anlatıyı doğrulayabilecek hiçbir tanık yoktur» cümlesini oluşturun.",
+    "tokens": ["qui", "Il n'y a", "aucun", "témoin", "soit", "en mesure", "de confirmer", "ce récit", "."],
+    "correctOrder": ["Il n'y a", "aucun", "témoin", "qui", "soit", "en mesure", "de confirmer", "ce récit", "."],
+    "explanation": "« Il n'y a aucun ... qui » olumsuz yapısından sonra ilgi tümcesi subjonctif (« soit ») ile kurulur."
+  },
+  {
+    "id": "C1.1-WO-011",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Çok geç olmadan müdahale edelim» anlamında resmi bir cümle kurun.",
+    "tokens": ["ne", "Intervenons", "avant", "qu'il", "soit", "trop", "tard", "."],
+    "correctOrder": ["Intervenons", "avant", "qu'il", "ne", "soit", "trop", "tard", "."],
+    "explanation": "« Avant que » ardından standart C1 üslubunda « ne explétif » + subjonctif (« ne soit ») gelir."
+  },
+  {
+    "id": "C1.1-WO-012",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Sözlerinin çarpıtılmasından korktuğu için susuyor» cümlesini oluşturun.",
+    "tokens": ["que", "Elle", "se tait", "de peur", "ses propos", "ne soient", "détournés", "."],
+    "correctOrder": ["Elle", "se tait", "de peur", "que", "ses propos", "ne soient", "détournés", "."],
+    "explanation": "« De peur que » bağlacından sonra pekiştirici « ne explétif » ve subjonctif (« ne soient détournés ») kullanılır."
+  },
+  {
+    "id": "C1.1-WO-013",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Beklenmedik bir durum çıkmadıkça oturumu sürdüreceğiz» cümlesini kurun.",
+    "tokens": ["ne", "Nous", "maintiendrons", "la séance", "à moins qu'un", "imprévu", "survienne", "."],
+    "correctOrder": ["Nous", "maintiendrons", "la séance", "à moins qu'un", "imprévu", "ne", "survienne", "."],
+    "explanation": "« À moins que » kalıbı resmi dilde « ne explétif » + subjonctif (« ne survienne ») ile tamamlanır."
+  },
+  {
+    "id": "C1.1-WO-014",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Müdire hanım bunu bize seminerin açılışında açıkladı» cümlesini kurun.",
+    "tokens": ["nous", "La directrice", "l'a", "expliqué", "dès", "l'ouverture", "du séminaire", "."],
+    "correctOrder": ["La directrice", "nous", "l'a", "expliqué", "dès", "l'ouverture", "du séminaire", "."],
+    "explanation": "Çift zamir sıralamasında « nous » dolaylı zamiri « l' » (le) dolaysız zamirinden önce gelir."
+  },
+  {
+    "id": "C1.1-WO-015",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bu arşivler ilginizi çekiyorsa onları size göndereceğim» cümlesini kurun.",
+    "tokens": ["vous", "Si", "ces archives", "vous intéressent,", "je", "les", "enverrai", "."],
+    "correctOrder": ["Si", "ces archives", "vous intéressent,", "je", "vous", "les", "enverrai", "."],
+    "explanation": "« Je vous les enverrai » yapısında 2. çoğul zamir « vous », 3. çoğul « les » zamirinin önünde yer alır."
+  },
+  {
+    "id": "C1.1-WO-016",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Bunu ona hiçbir bahaneyle tekrarlamayın» anlamında olumsuz emir cümlesi kurun.",
+    "tokens": ["lui", "Ne", "le", "répétez", "sous", "aucun", "prétexte", "."],
+    "correctOrder": ["Ne", "le", "lui", "répétez", "sous", "aucun", "prétexte", "."],
+    "explanation": "Olumsuz emir kipinde zamirler fiilin önüne geçer ve « le » daima « lui »den önce gelir: « Ne le lui répétez... »."
+  },
+  {
+    "id": "C1.1-WO-017",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Kendine yazdığı mektuplar büyük bir berraklık yansıtıyor» cümlesini kurun.",
+    "tokens": ["s'est", "Les lettres", "qu'elle", "écrites", "reflètent", "une", "grande lucidité", "."],
+    "correctOrder": ["Les lettres", "qu'elle", "s'est", "écrites", "reflètent", "une", "grande lucidité", "."],
+    "explanation": "« Les lettres » dişil çoğul COD olarak önde bulunduğu için « écrites » ortacı onunla uyumlanır."
+  },
+  {
+    "id": "C1.1-WO-018",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Zorluklara gelince, bundan çok daha fazlasını aştık» cümlesini oluşturun.",
+    "tokens": ["en", "Des", "difficultés,", "nous", "avons", "surmonté", "bien d'autres", "."],
+    "correctOrder": ["Des", "difficultés,", "nous", "en", "avons", "surmonté", "bien d'autres", "."],
+    "explanation": "« En » zamiri doğrudan nesne olduğunda geçmiş zaman ortacı « surmonté » değişmez kalır."
+  },
+  {
+    "id": "C1.1-WO-019",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Oylattıkları yasalar yürürlüğe giriyor» anlamındaki cümleyi kurun.",
+    "tokens": ["fait", "Les lois", "qu'ils", "ont", "voter", "entrent", "en vigueur", "."],
+    "correctOrder": ["Les lois", "qu'ils", "ont", "fait", "voter", "entrent", "en vigueur", "."],
+    "explanation": "« Faire + mastar » (« ont fait voter ») yapısında « fait » her zaman çekimsiz kalır."
+  },
+  {
+    "id": "C1.1-WO-020",
+    "subLevel": "C1.1",
+    "type": "word_order",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Parçaları sıralayarak «Şarkı söylerken dinlediğim kadın sanatçılar olağanüstüydü» cümlesini kurun.",
+    "tokens": ["entendues", "Les cantatrices", "que", "j'ai", "chanter", "étaient", "exceptionnelles", "."],
+    "correctOrder": ["Les cantatrices", "que", "j'ai", "entendues", "chanter", "étaient", "exceptionnelles", "."],
+    "explanation": "« Les cantatrices » mastarın (« chanter ») eylemini bizzat gerçekleştiren öznesi olduğu için « entendues » dişil çoğul olarak uyumlanır."
+  },
+  {
+    "id": "C1.1-MT-001",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Devrik cümle başlangıçlarını uygun devamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Peut-être le sénat", "right": "adoptera-t-il cet amendement." },
+      { "left": "À peine eut-il signé", "right": "que les débats reprirent." },
+      { "left": "Aussi avons-nous", "right": "privilégié une démarche prudente." },
+      { "left": "Encore faut-il", "right": "que chacun respecte le règlement." }
+    ],
+    "explanation": "Fransızcada cümle başı zarfları (peut-être, à peine, aussi, encore) sırasıyla karmaşık ya da basit özne devrikliği gerektirir."
+  },
+  {
+    "id": "C1.1-MT-002",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Üslup devrikliklerini doğru özne-yüklem biçimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Sans doute saura-t-elle", "right": "dissiper ce malentendu." },
+      { "left": "En vain ont-ils cherché", "right": "une issue à cette impasse." },
+      { "left": "Rarement a-t-on vu", "right": "un consensus aussi rapide." },
+      { "left": "Du moins convient-il", "right": "de préserver l'équilibre budgétaire." }
+    ],
+    "explanation": "« Sans doute, en vain, rarement, du moins » cümle başında zamir özneyle devrik dizilim oluşturur."
+  },
+  {
+    "id": "C1.1-MT-003",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "« Peut-être » ve « peut-être que » ayrımlarını doğru yapılarla eşleştirin.",
+    "pairs": [
+      { "left": "Peut-être que la presse", "right": "relayera cette tribune demain." },
+      { "left": "Peut-être la presse", "right": "relayera-t-elle cette tribune demain." },
+      { "left": "Sans doute que le jury", "right": "rendra son verdict ce soir." },
+      { "left": "Sans doute le jury", "right": "rendra-t-il son verdict ce soir." }
+    ],
+    "explanation": "« Peut-être que » ve « sans doute que » düz söz dizimi alırken « que » olmadığında karmaşık devriklik yapılır."
+  },
+  {
+    "id": "C1.1-MT-004",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Üstünlük ve sınırlayıcı ifadeleri uygun subjonctif çekimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "C'est la seule mesure qui", "right": "puisse freiner la crise." },
+      { "left": "C'est le meilleur roman qu'elle", "right": "ait jamais publié." },
+      { "left": "Il n'y a personne qui", "right": "sache déchiffrer ce code." },
+      { "left": "Ce sont les pires erreurs qu'ils", "right": "aient commises jusqu'ici." }
+    ],
+    "explanation": "« Le seul, la meilleure, personne, le premier » gibi yapılardan sonraki ilgi cümlelerinde subjonctif kullanılır."
+  },
+  {
+    "id": "C1.1-MT-005",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bağlaçları « ne explétif » gerektirip gerektirmemelerine göre eşleştirin.",
+    "pairs": [
+      { "left": "Avant que le délai", "right": "n'expire, déposez le dossier." },
+      { "left": "De peur qu'un retard", "right": "ne compromette l'accord." },
+      { "left": "Sans que personne", "right": "ait remarqué l'anomalie." },
+      { "left": "À moins qu'une clause", "right": "n'interdise cette cession." }
+    ],
+    "explanation": "« Avant que, de peur que, à moins que » resmi dilde « ne explétif » alırken « sans que » almaz."
+  },
+  {
+    "id": "C1.1-MT-006",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Korku ve önleme fiillerinin olumlu/olumsuz durumlarını doğru devamla eşleştirin.",
+    "pairs": [
+      { "left": "Je crains que le climat", "right": "ne se dégrade rapidement." },
+      { "left": "Je ne crains pas que ce choix", "right": "nuise à notre image." },
+      { "left": "Évitons que cette rumeur", "right": "ne prenne de l'ampleur." },
+      { "left": "Elle est plus tenace que", "right": "je ne l'avais imaginé." }
+    ],
+    "explanation": "Olumlu korku/önleme fiilleri ile eşitsizlik karşılaştırmalarında « ne explétif » kullanılır; ana fiil olumsuzsa « ne » düşer."
+  },
+  {
+    "id": "C1.1-MT-007",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "İsim öbeklerini doğru çift zamir karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "envoyer la note au doyen", "right": "la lui envoyer" },
+      { "left": "offrir des fleurs aux lauréats", "right": "leur en offrir" },
+      { "left": "déposer les archives au sous-sol", "right": "les y déposer" },
+      { "left": "confier ces secrets à nous", "right": "nous les confier" }
+    ],
+    "explanation": "Çift zamirlerde « me/te/nous/vous » -> « le/la/les » -> « lui/leur » -> « y » -> « en » sırası izlenir."
+  },
+  {
+    "id": "C1.1-MT-008",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Olumlu ve olumsuz emir kipindeki çift zamir kalıplarını eşleştirin.",
+    "pairs": [
+      { "left": "Expliquer cela à moi (emir)", "right": "Expliquez-le-moi !" },
+      { "left": "Parler de ce sujet à moi (emir)", "right": "Parlez-m'en !" },
+      { "left": "Ne pas remettre la clé à eux", "right": "Ne la leur remettez pas." },
+      { "left": "Conduire les invités à la salle (emir)", "right": "Conduisez-les-y !" }
+    ],
+    "explanation": "Olumlu emir kipinde zamirler fiilden sonra tire ile bağlanırken olumsuz emir kipinde fiilin önüne geçer."
+  },
+  {
+    "id": "C1.1-MT-009",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Dönüşlü fiillerin ortaç uyum kurallarını örnekleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Les lettres qu'elles se sont", "right": "écrites pendant la guerre." },
+      { "left": "Ces deux romanciers se sont", "right": "écrit toute leur vie." },
+      { "left": "Les ministres se sont", "right": "succédé à un rythme effréné." },
+      { "left": "Elles se sont vite", "right": "aperçues de cette erreur." }
+    ],
+    "explanation": "Dönüşlü fiillerde önde COD varsa ortaç uyumlanır (« écrites »); COI varsa değişmez (« écrit, succédé »); özünde dönüşlülerde özneye uyar (« aperçues »)."
+  },
+  {
+    "id": "C1.1-MT-010",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Mastarlı yapılarda geçmiş zaman ortacı uyumunu doğru örnekle eşleştirin.",
+    "pairs": [
+      { "left": "La violoniste que j'ai", "right": "entendue jouer ce soir" },
+      { "left": "La sonate que j'ai", "right": "entendu jouer ce soir" },
+      { "left": "Les bâtiments qu'il a", "right": "fait restaurer en 2022" },
+      { "left": "Les témoins qu'elle a", "right": "vus quitter la salle" }
+    ],
+    "explanation": "« Entendre/voir + mastar » yapısında öndeki zamir mastarın öznesiyse uyum olur, nesnesiyse olmaz; « faire + mastar » ise asla uyumlanmaz."
+  },
+  {
+    "id": "C1.1-MT-011",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« En » zamiri ve öndeki COD ayrımlarını doğru ortaçla eşleştirin.",
+    "pairs": [
+      { "left": "Des erreurs, nous en avons", "right": "commis par négligence." },
+      { "left": "Les leçons que j'en ai", "right": "tirées sont précieuses." },
+      { "left": "Des réformes, il en a", "right": "initié dès mars." },
+      { "left": "Les réformes qu'il a", "right": "initiées portent leurs fruits." }
+    ],
+    "explanation": "« En » tek başına COD iken ortaç değişmez kalır; önde ayrıca bir « que » COD zamiri varsa ortaç o isme göre çekilir."
+  },
+  {
+    "id": "C1.1-MT-012",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "« Se rendre compte » ve bedensel dönüşlü fiillerin ortaç uyumlarını eşleştirin.",
+    "pairs": [
+      { "left": "La main qu'elle s'est", "right": "brûlée guérit vite." },
+      { "left": "Elle s'est", "right": "coupé le doigt par mégarde." },
+      { "left": "Elles s'en sont", "right": "rendu compte aussitôt." },
+      { "left": "Les gants qu'il s'est", "right": "achetés sont chauds." }
+    ],
+    "explanation": "Dönüşlü fiilde COD fiilden sonra geliyorsa (« le doigt », « compte ») ortaç değişmez; COD öndeyse uyumlanır."
+  },
+  {
+    "id": "C1.1-MT-013",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Kaynaştırma harfi « -t- » kurallarını doğru devrik biçimlerle eşleştirin.",
+    "pairs": [
+      { "left": "Fiil sesliyle bitiyor (il/elle/on)", "right": "Semble-t-il convaincu ?" },
+      { "left": "Fiil « t » ile bitiyor (il/elle/on)", "right": "Convient-il d'agir ?" },
+      { "left": "Fiil « d » ile bitiyor (il/elle/on)", "right": "Comprend-on son refus ?" },
+      { "left": "Gelecek zaman 3. tekil şahıs", "right": "Pourra-t-elle témoigner ?" }
+    ],
+    "explanation": "Yalnızca sesli (veya « c ») ile biten 3. tekil şahıs çekimlerinde « il/elle/on » önüne « -t- » eklenir; « t » veya « d » ile bitenlerde eklenmez."
+  },
+  {
+    "id": "C1.1-MT-014",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Edebi ve resmi bağlaçların zaman/üslup gereksinimlerini eşleştirin.",
+    "pairs": [
+      { "left": "À peine fut-il parti", "right": "que l'alerte retentit." },
+      { "left": "Non seulement il accepta,", "right": "mais encore il finança le projet." },
+      { "left": "Toujours est-il que", "right": "la preuve demeure introuvable." },
+      { "left": "Peut-être conviendrait-il", "right": "de suspendre l'audience." }
+    ],
+    "explanation": "« À peine ... que » devriklik isterken « toujours est-il que » düz söz dizimiyle devam eder."
+  },
+  {
+    "id": "C1.1-MT-015",
+    "subLevel": "C1.1",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "C1 sözdizimi kalıplarını söylem işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Encore faut-il prouver ce lien.", "right": "Önemli bir ön koşul veya kısıt ekleme" },
+      { "left": "Aussi avons-nous suspendu l'envoi.", "right": "Mantıksal sonuç bildirme" },
+      { "left": "De crainte qu'il ne se ravise...", "right": "Öngörülen bir riski önleme" },
+      { "left": "C'est le seul texte qui vaille.", "right": "Tek geçerli seçeneği vurgulama" }
+    ],
+    "explanation": "C1 düzeyinde devrik yapılar ve kipler, cümleye nedensellik, kısıtlama veya kesinlik nüansı kazandırır."
+  },
+  {
+    "id": "C1.1-ES-001",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Peut-être",
+      "le rapporteur va-il",
+      "présenter ses conclusions",
+      "dès l'ouverture de la séance."
+    ],
+    "errorIndex": 1,
+    "correction": "le rapporteur va-t-il",
+    "explanation": "Sesli harfle biten « va » fiiliyle 3. tekil zamir « il » arasına kaynaştırma harfi « -t- » konmalıdır: « va-t-il »."
+  },
+  {
+    "id": "C1.1-ES-002",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "À peine l'assemblée",
+      "eut-elle voté le texte",
+      "quand l'opposition",
+      "saisit le Conseil constitutionnel."
+    ],
+    "errorIndex": 2,
+    "correction": "que l'opposition",
+    "explanation": "« À peine ... que » kalıbında ikinci cümlecik mutlaka « que » bağlacıyla başlar, « quand » kullanılmaz."
+  },
+  {
+    "id": "C1.1-ES-003",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Elle est aujourd'hui",
+      "la seule chercheuse",
+      "au sein du laboratoire",
+      "qui sait maîtriser ce procédé."
+    ],
+    "errorIndex": 3,
+    "correction": "qui sache maîtriser ce procédé.",
+    "explanation": "« La seule ... qui » sınırlayıcı yapısından sonraki ilgi cümlesinde « savoir » fiili subjonctif (« sache ») kipinde çekilir."
+  },
+  {
+    "id": "C1.1-ES-004",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Le protocole fut signé",
+      "sans que les syndicats",
+      "n'aient été informés",
+      "des clauses annexes."
+    ],
+    "errorIndex": 2,
+    "correction": "aient été informés",
+    "explanation": "« Sans que » zaten olumsuzluk bildirdiği için yanında pekiştirici « ne explétif » kullanılmaz."
+  },
+  {
+    "id": "C1.1-ES-005",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Cette lettre de mission",
+      "est signée et prête",
+      "depuis mardi dernier :",
+      "remettez-lui-la sans tarder."
+    ],
+    "errorIndex": 3,
+    "correction": "remettez-la-lui sans tarder.",
+    "explanation": "Olumlu emir kipinde 3. şahıs dolaysız zamiri (« la ») dolaylı zamirden (« lui ») önce gelir: « remettez-la-lui »."
+  },
+  {
+    "id": "C1.1-ES-006",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les cinq rectrices",
+      "qui se sont succédées",
+      "à la tête de l'académie",
+      "ont défendu ce programme."
+    ],
+    "errorIndex": 1,
+    "correction": "qui se sont succédé",
+    "explanation": "« Succéder à » dolaylı nesne aldığı için « se succéder » fiilinin geçmiş zaman ortacı daima değişmez kalır."
+  },
+  {
+    "id": "C1.1-ES-007",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Les nouvelles résidences",
+      "que la mairie a faites",
+      "construire près du fleuve",
+      "seront livrées en juin."
+    ],
+    "errorIndex": 1,
+    "correction": "que la mairie a fait",
+    "explanation": "Ardından mastar (« construire ») gelen « fait » ortacı öndeki nesneyle hiçbir zaman uyumlanmaz."
+  },
+  {
+    "id": "C1.1-ES-008",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "S'étant rendues compte",
+      "de l'écart comptable",
+      "dissimulé dans l'annexe,",
+      "les auditrices ont alerté le conseil."
+    ],
+    "errorIndex": 0,
+    "correction": "S'étant rendu compte",
+    "explanation": "« Se rendre compte de » deyiminde « compte » fiil sonrası COD olduğu için « rendu » ortacı değişmez."
+  },
+  {
+    "id": "C1.1-ES-009",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Aussi nous avons",
+      "décidé de reporter",
+      "la publication du rapport",
+      "à la session d'automne."
+    ],
+    "errorIndex": 0,
+    "correction": "Aussi avons-nous",
+    "explanation": "« Bu nedenle » anlamındaki « aussi » cümle başında olduğunda özne-yüklem devrikliği (« avons-nous ») gerekir."
+  },
+  {
+    "id": "C1.1-ES-010",
+    "subLevel": "C1.1",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi veya söz dizimi hatası içeren bölümü seçin.",
+    "segments": [
+      "Des réformes ambitieuses,",
+      "le nouveau ministère",
+      "en a déjà engagées",
+      "dès le premier trimestre."
+    ],
+    "errorIndex": 2,
+    "correction": "en a déjà engagé",
+    "explanation": "« En » zamiri COD görevinde olduğunda geçmiş zaman ortacı çekimsiz (« engagé ») kalır."
+  },
+  {
+    "id": "C1.1-DR-001",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "A : « Le projet de loi vient d'obtenir l'aval du comité technique. »\nB : « Certes, encore faut-il que le ministère des Finances débloque les crédits nécessaires avant l'automne. »",
+    "prompt": "B kişisi « encore faut-il que... » yapısıyla neyi vurgulamaktadır?",
+    "options": [
+      "Finansman zaten onaylandığı için yasanın kesinleştiğini",
+      "Teknik komitenin projeyi reddettiğini",
+      "Teknik onayın yeterli olmadığını, sonbahardan önce bütçe kaynağının da açılması gerektiğini",
+      "Sonbahardan önce hiçbir adım atılmayacağını"
+    ],
+    "correctIndex": 2,
+    "explanation": "« Encore faut-il que... » kalıbı, belirtilen olumlu gelişmeye karşın gerçekleşmesi gereken kritik bir ek koşulu vurgular."
+  },
+  {
+    "id": "C1.1-DR-002",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« À peine la circulaire eut-elle été diffusée que plusieurs syndicats dénoncèrent un manque flagrant de concertation préalable. »",
+    "prompt": "Bu cümleden çıkarılacak en doğru anlam nedir?",
+    "options": [
+      "Genelge yayımlanmadan önce sendikalarla uzun süre uzlaşılmıştır.",
+      "Genelge yayımlanır yayımlanmaz sendikalar önceden danışılmadığı gerekçesiyle tepki göstermiştir.",
+      "Sendikalar genelgeyi haftalar sonra fark etmiştir.",
+      "Genelge tepkiler üzerine hiç yayımlanmamıştır."
+    ],
+    "correctIndex": 1,
+    "explanation": "« À peine ... que » iki olayın hemen art arda gerçekleştiğini, üstelik sendikaların danışma eksikliğini eleştirdiğini gösterir."
+  },
+  {
+    "id": "C1.1-DR-003",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu penses vraiment que le directeur acceptera nos amendements ? »\nB : « Peut-être les acceptera-t-il, à moins qu'il ne craigne un précédent pour les autres filiales. »",
+    "prompt": "B kişisinin yanıtı hangi anlamı taşımaktadır?",
+    "options": [
+      "Müdürün değişiklikleri kesinlikle reddedeceğini düşünmektedir.",
+      "Müdürün değişiklikleri zaten onayladığını söylemektedir.",
+      "Diğer şubelerin de aynı değişiklikleri yaptığını iddia etmektedir.",
+      "Diğer şubeler için emsal oluşturmasından çekinmediği sürece müdürün değişiklikleri kabul edebileceğini belirtmektedir."
+    ],
+    "correctIndex": 3,
+    "explanation": "« À moins qu'il ne craigne » (« ne explétif » içerir, olumsuz değildir) « ...den korkmadığı sürece » anlamına gelir."
+  },
+  {
+    "id": "C1.1-DR-004",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les cantatrices que j'ai entendues interpréter cet opéra hier soir ont ému la salle ; quant aux airs que j'ai entendu chanter en bis, ils étaient inédits. »",
+    "prompt": "Cümledeki ortaç uyumlarına (« entendues » vs « entendu ») dayanarak aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "İkinci bölümde seslendirilen aryalar sanatçılar tarafından değil, dinleyiciler tarafından bestelenmiştir.",
+      "İkinci bölümdeki « entendu » yazım hatasıdır çünkü « airs » eril çoğuldur.",
+      "İlk bölümde sahnede şarkı söyleyen kadın sanatçılar kastedilirken ikinci bölümde dinlenen şarkılar kastedilmektedir.",
+      "Her iki bölümde de opera orkestrasının şefinden söz edilmektedir."
+    ],
+    "correctIndex": 2,
+    "explanation": "« Les cantatrices que j'ai entendues interpréter » sanatçıların şarkı söylediğini, « les airs que j'ai entendu chanter » ise aryaların söylendiğini belirtir."
+  },
+  {
+    "id": "C1.1-DR-005",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Pourquoi n'avez-vous pas transmis ces pièces comptables au vérificateur ? »\nB : « Mais je les lui ai remises dès lundi, de crainte qu'il ne clôture le rapport sans elles ! »",
+    "prompt": "B kişisi neden belgeleri pazartesi günü teslim etmiştir?",
+    "options": [
+      "Denetçi belgeleri artık görmek istemediği için",
+      "Belgeleri henüz hazırlayamadığı için",
+      "Raporun pazartesi günü zaten kapandığını düşündüğü için",
+      "Denetçinin raporu bu belgeler olmadan kapatmasından endişe ettiği için"
+    ],
+    "correctIndex": 3,
+    "explanation": "« De crainte qu'il ne clôture » korkulan durumun gerçekleşmesini önlemek için önlem alındığını ifade eder; « les lui » ise « belgeleri ona » demektir."
+  },
+  {
+    "id": "C1.1-DR-006",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les divergences méthodologiques s'accentuaient ; aussi la présidente décida-t-elle de suspendre la table ronde sans qu'aucun communiqué fût publié. »",
+    "prompt": "Metne göre başkan neden yuvarlak masa toplantısını askıya almıştır ve sonuç ne olmuştur?",
+    "options": [
+      "Yöntem ayrılıkları derinleştiği için toplantıyı durdurmuş ve hiçbir bildiri yayımlanmamıştır.",
+      "Toplantı başarıyla tamamlandığı için ortak bir bildiri yayımlanmıştır.",
+      "Başkan yalnızca basın bildirisi yayımlamak amacıyla ara vermiştir.",
+      "Yöntem ayrılıkları çözüldüğü için oturum erken bitmiştir."
+    ],
+    "correctIndex": 0,
+    "explanation": "« Aussi » burada « bu yüzden » anlamındadır ve « sans qu'aucun communiqué fût publié » hiçbir bildirinin yayımlanmadığını gösterir."
+  },
+  {
+    "id": "C1.1-DR-007",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Ce dossier est-il vraiment si complexe ? »\nB : « C'est le plus épineux que notre cabinet ait jamais eu à instruire ; ne le lui confiez donc pas à la légère. »",
+    "prompt": "B kişisinin tavsiyesi nedir?",
+    "options": [
+      "Dosyayı kolay olduğu için hemen bir stajyere vermeyi önermektedir.",
+      "Dosyanın büronun gördüğü en çetrefilli dava olduğunu söyleyip ona gelişigüzel devredilmemesi uyarısında bulunmaktadır.",
+      "Büronun bu davayı incelemekten vazgeçtiğini bildirmektedir.",
+      "Dosyanın daha önce çözüldüğünü hatırlatmaktadır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Üstünlük + subjonctif (« le plus épineux que ... ait jamais eu ») en zorlu vaka vurgusu yapar; « ne le lui confiez pas à la légère » hafife alarak devretmeyin uyarısıdır."
+  },
+  {
+    "id": "C1.1-DR-008",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Sans doute ces réserves paraissent-elles excessives aux promoteurs du projet ; toujours est-il que la cour des comptes en a retenu la quasi-totalité. »",
+    "prompt": "Yazar bu iki cümle arasında nasıl bir denge kurmaktadır?",
+    "options": [
+      "Sayıştayın tüm çekinceleri reddettiğini savunmaktadır.",
+      "Proje sahiplerinin Sayıştay ile aynı fikirde olduğunu belirtmektedir.",
+      "Proje sahiplerinin çekinceleri aşırı bulabileceğini kabul etse de Sayıştayın bunların neredeyse tamamını dikkate aldığını vurgulamaktadır.",
+      "Çekincelerin tamamen temelsiz olduğunu ileri sürmektedir."
+    ],
+    "correctIndex": 2,
+    "explanation": "« Sans doute ... toujours est-il que » yapısı bir olasılığı/karşı görüşü teslim ettikten sonra asıl olguyu vurgular."
+  },
+  {
+    "id": "C1.1-DR-009",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Les deux écrivaines s'étaient longuement écrit durant la décennie ; pourtant, lorsqu'elles se rencontrèrent enfin, elles ne se reconnurent pas d'emblée. »",
+    "prompt": "Cümleden çıkarılacak doğru bilgi hangisidir?",
+    "options": [
+      "İki yazar on yıl boyunca düzenli mektuplaşmış ancak ilk karşılaşmalarında hemen birbirlerini tanıyamamıştır.",
+      "İki yazar birbirlerine hiç mektup yazmamıştır.",
+      "Karşılaştıkları anda birbirlerini derhal tanımışlardır.",
+      "Mektupları başka bir yazar adına yazmışlardır."
+    ],
+    "correctIndex": 0,
+    "explanation": "« S'étaient longuement écrit » karşılıklı yazışmayı (değişmez ortaç), « ne se reconnurent pas d'emblée » ise ilk anda tanımamayı anlatır."
+  },
+  {
+    "id": "C1.1-DR-010",
+    "subLevel": "C1.1",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu crois qu'ils ont engagé de véritables réformes structurelles ? »\nB : « Des promesses, ils en ont fait beaucoup ; quant aux réformes concrètes, en vain les attend-on depuis deux ans. »",
+    "prompt": "B kişisinin tutumu nasıl özetlenebilir?",
+    "options": [
+      "Yapısal reformların başarıyla tamamlandığından memnundur.",
+      "Çok sayıda vaat verildiğini ancak somut reformların iki yıldır boşuna beklendiğini eleştirel biçimde belirtmektedir.",
+      "İki yıl daha vaat beklemek gerektiğini savunmaktadır.",
+      "Reformların zaten iki yıl önce yapıldığını düşünmektedir."
+    ],
+    "correctIndex": 1,
+    "explanation": "« En ont fait » ve « en vain les attend-on » yapıları, bol vaat ama somut sonuç yokluğu eleştirisini taşır."
+  }
+]

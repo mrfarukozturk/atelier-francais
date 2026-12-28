@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
-import { CheckCircle2 } from 'lucide-react';
+import { Award, CheckCircle2 } from 'lucide-react';
+import { TOTAL_PLACEMENT_POOL_SIZE } from './data/placementBank';
+import type { PlacementTestResult } from './data/placementBank/engine';
 import { QUESTION_BANK } from './data/questionBank';
 import { ALL_TOPICS_REGISTRY, PACKAGE_TOPICS, VERB_TOPICS } from './data/topics';
 import {
@@ -20,6 +22,7 @@ import {
   prepareQuestion,
 } from './utils/testEngine';
 import { AppView, Header } from './components/Header';
+import { PlacementTestView } from './components/placement/PlacementTestView';
 import { QuestionTypesGallery } from './components/QuestionTypesGallery';
 import { TestConfigurator } from './components/TestConfigurator';
 import { TestHistoryView } from './components/TestHistoryView';
@@ -36,10 +39,22 @@ interface ActiveSession {
 }
 
 const HISTORY_STORAGE_KEY = 'atelier-francais-history-v1';
+const PLACEMENT_HISTORY_STORAGE_KEY = 'atelier-francais-placement-history-v1';
 
 function loadSavedHistory(): TestResult[] {
   try {
     const raw = window.localStorage.getItem(HISTORY_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function loadSavedPlacementHistory(): PlacementTestResult[] {
+  try {
+    const raw = window.localStorage.getItem(PLACEMENT_HISTORY_STORAGE_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? parsed : [];
@@ -53,6 +68,7 @@ export function App() {
   const [stage, setStage] = useState<WorkspaceStage>('setup');
   const [browseTab, setBrowseTab] = useState<TopicBrowseTab>('packages');
   const [onlyReadyVerbs, setOnlyReadyVerbs] = useState<boolean>(true);
+  const [isPlacementRunning, setIsPlacementRunning] = useState<boolean>(false);
 
   // Topic & filter state
   const [selectedTopicId, setSelectedTopicId] = useState<string>(PACKAGE_TOPICS[0].id);
@@ -69,6 +85,11 @@ export function App() {
   const [activeSession, setActiveSession] = useState<ActiveSession | null>(null);
   const [latestResult, setLatestResult] = useState<TestResult | null>(null);
   const [history, setHistory] = useState<TestResult[]>(() => loadSavedHistory());
+  const [placementHistory, setPlacementHistory] = useState<PlacementTestResult[]>(() =>
+    loadSavedPlacementHistory()
+  );
+  const [inspectPlacementResult, setInspectPlacementResult] =
+    useState<PlacementTestResult | null>(null);
 
   useEffect(() => {
     try {
@@ -77,6 +98,17 @@ export function App() {
       // Ignorer si le stockage local est plein
     }
   }, [history]);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(
+        PLACEMENT_HISTORY_STORAGE_KEY,
+        JSON.stringify(placementHistory.slice(0, 20))
+      );
+    } catch {
+      // Ignorer si le stockage local est plein
+    }
+  }, [placementHistory]);
 
   const topicCountsIndex = useMemo(
     () => buildTopicTypeCountsIndex(QUESTION_BANK),
@@ -217,7 +249,9 @@ export function App() {
     setStage('running');
   }
 
-  const isTestActive = activeView === 'workspace' && stage === 'running';
+  const isStudyTestActive = activeView === 'workspace' && stage === 'running';
+  const isTestActive = isStudyTestActive || (activeView === 'placement' && isPlacementRunning);
+
   const sessionTopic = activeSession
     ? ALL_TOPICS_REGISTRY.find((t) => t.id === activeSession.topicId) ?? selectedTopic
     : selectedTopic;
@@ -225,6 +259,9 @@ export function App() {
   const canRestartLatestTopic = latestResult
     ? getTopicQuestionPool(QUESTION_BANK, latestResult.topicId, selectedTypes).length > 0
     : false;
+
+  const totalQuestionPool = QUESTION_BANK.length + TOTAL_PLACEMENT_POOL_SIZE;
+  const totalHistoryCount = history.length + placementHistory.length;
 
   return (
     <div className="app-shell">
@@ -237,8 +274,8 @@ export function App() {
           }
         }}
         isTestActive={isTestActive}
-        questionCount={QUESTION_BANK.length}
-        historyCount={history.length}
+        questionCount={totalQuestionPool}
+        historyCount={totalHistoryCount}
       />
 
       <main className="main-content">
@@ -254,17 +291,27 @@ export function App() {
                   <strong>Verbes (500)</strong>.
                 </span>
               </div>
-              <button
-                type="button"
-                className="notice-link-btn"
-                onClick={() =>
-                  handleChangeBrowseTab(browseTab === 'packages' ? 'verbs' : 'packages')
-                }
-              >
-                {browseTab === 'packages'
-                  ? `Voir les verbes (${readyVerbCount})`
-                  : 'Voir les packs'}
-              </button>
+              <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  className="notice-link-btn"
+                  onClick={() => setActiveView('placement')}
+                >
+                  <Award size={13} style={{ verticalAlign: 'middle', marginRight: '4px' }} />
+                  Test de niveau (A1–C2)
+                </button>
+                <button
+                  type="button"
+                  className="notice-link-btn"
+                  onClick={() =>
+                    handleChangeBrowseTab(browseTab === 'packages' ? 'verbs' : 'packages')
+                  }
+                >
+                  {browseTab === 'packages'
+                    ? `Voir les verbes (${readyVerbCount})`
+                    : 'Voir les packs'}
+                </button>
+              </div>
             </div>
 
             <div className="setup-grid">
@@ -324,17 +371,41 @@ export function App() {
           />
         )}
 
+        {activeView === 'placement' && (
+          <PlacementTestView
+            latestResult={placementHistory[0] ?? null}
+            onSaveResult={(result) => setPlacementHistory((prev) => [result, ...prev])}
+            onOpenStudyWithLevel={(level) => {
+              setLevelFilter(level);
+              setBrowseTab('packages');
+              setStage('setup');
+              setActiveView('workspace');
+            }}
+            onRunningChange={setIsPlacementRunning}
+            externalResultToInspect={inspectPlacementResult}
+            onConsumedExternalInspect={() => setInspectPlacementResult(null)}
+          />
+        )}
+
         {activeView === 'question-types' && <QuestionTypesGallery />}
 
         {activeView === 'history' && (
           <TestHistoryView
             history={history}
+            placementHistory={placementHistory}
             onInspectResult={(result) => {
               setLatestResult(result);
               setStage('results');
               setActiveView('workspace');
             }}
-            onClearHistory={() => setHistory([])}
+            onInspectPlacementResult={(result) => {
+              setInspectPlacementResult(result);
+              setActiveView('placement');
+            }}
+            onClearHistory={() => {
+              setHistory([]);
+              setPlacementHistory([]);
+            }}
           />
         )}
       </main>

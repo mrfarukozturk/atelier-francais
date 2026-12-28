@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "A2.3-MC-001",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Excusez-moi, madame, ___ m'indiquer où se trouve le service des admissions ?",
+    "options": ["vous pouvez pas", "pourriez-vous", "pouvez-vous pas", "voudriez-vous que"],
+    "correctIndex": 1,
+    "explanation": "Resmi veya kibar rica cümlelerinde «pouvoir» fiilinin conditionnel présent çekimi «pourriez-vous» tercih edilir."
+  },
+  {
+    "id": "A2.3-MC-002",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "L'année prochaine, ___ faire un stage dans une entreprise d'architecture à Lyon.",
+    "options": ["j'aimais", "j'ai aimé", "j'aimerais", "j'aime pas"],
+    "correctIndex": 2,
+    "explanation": "Geleceğe yönelik bir dilek veya hedefi kibar biçimde ifade etmek için «j'aimerais + mastar» (conditionnel présent) kullanılır."
+  },
+  {
+    "id": "A2.3-MC-003",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Tu as l'air débordé ; ___ t'aider à porter ces cartons jusqu'à ta voiture ?",
+    "options": ["je voulais", "tu voudrais", "j'aimais", "est-ce que je pourrais"],
+    "correctIndex": 3,
+    "explanation": "Yardım teklif ederken veya izin isterken «est-ce que je pourrais + mastar» nazik bir kalıptır."
+  },
+  {
+    "id": "A2.3-MC-004",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Quand nous sommes arrivés à l'aéroport, notre vol ___ déjà ___.",
+    "options": ["était / décollé", "avait / décollé", "a / décollé", "est / décollé"],
+    "correctIndex": 1,
+    "explanation": "Geçmişteki başka bir olaydan (sommes arrivés) daha önce gerçekleşmiş eylem plus-que-parfait (avait décollé) ile anlatılır."
+  },
+  {
+    "id": "A2.3-MC-005",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Léa était déçue : ses amis ___ déjà ___ quand elle est entrée au restaurant.",
+    "options": ["étaient / partis", "sont / partis", "avaient / partis", "étaient / parti"],
+    "correctIndex": 0,
+    "explanation": "«Partir» fiili plus-que-parfait'de «être» yardımcı fiilinin imparfait çekimi (étaient) ve çoğul uyumu (partis) ile kurulur."
+  },
+  {
+    "id": "A2.3-MC-006",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ce matin-là, il faisait grand soleil et les oiseaux chantaient ; soudain, un gros nuage ___ le ciel.",
+    "options": ["couvrait", "a couvert", "avait couvert", "couvrira"],
+    "correctIndex": 1,
+    "explanation": "Arka plan betimlemesi imparfait (faisait, chantaient) ile yapılırken aniden gerçekleşen olay («soudain») passé composé (a couvert) ile verilir."
+  },
+  {
+    "id": "A2.3-MC-007",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Avant son déménagement à Nantes, Karim ___ toujours ___ dans une petite ville.",
+    "options": ["a / vécu", "était / vécu", "avait / vécu", "vivait / déjà"],
+    "correctIndex": 2,
+    "explanation": "Taşınma anından önceki yaşam deneyimi plus-que-parfait (avait vécu) ile vurgulanır."
+  },
+  {
+    "id": "A2.3-MC-008",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Hier, quand le directeur est entré, toute l'équipe ___ le dossier du client.",
+    "options": ["a préparé", "prépare", "avait préparé", "préparait"],
+    "correctIndex": 3,
+    "explanation": "Müdür içeri girdiği anda sürmekte olan eylem imparfait (préparait) ile anlatılır."
+  },
+  {
+    "id": "A2.3-MC-009",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "L'appartement était très calme ; ___, le loyer dépassait un peu notre budget.",
+    "options": ["cependant", "pendant que", "donc", "car"],
+    "correctIndex": 0,
+    "explanation": "İlk cümledeki olumlu duruma karşıtlık kuran bağlaç «cependant» (bununla birlikte / ancak) sözcüğüdür."
+  },
+  {
+    "id": "A2.3-MC-010",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Le médecin m'a prescrit du repos, ___ j'ai annulé mon voyage de cette semaine.",
+    "options": ["parce que", "donc", "pendant que", "cependant"],
+    "correctIndex": 1,
+    "explanation": "Sebebin ardından gelen sonucu bağlamak için «donc» (bu yüzden / dolayısıyla) bağlacı kullanılır."
+  },
+  {
+    "id": "A2.3-MC-011",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Pourquoi n'as-tu pas signé le bail ? — ___ le propriétaire n'avait pas encore réparé le chauffage.",
+    "options": ["Car", "Donc", "Parce que", "Alors"],
+    "correctIndex": 2,
+    "explanation": "«Pourquoi ?» sorusuna doğrudan yanıt verirken «Car» değil «Parce que» kullanılır."
+  },
+  {
+    "id": "A2.3-MC-012",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "___ je cuisinais le dîner, mon colocataire a mis la table sur le balcon.",
+    "options": ["Cependant", "Donc", "Car", "Pendant que"],
+    "correctIndex": 3,
+    "explanation": "Bir eylem sürerken aynı anda başka bir eylemin gerçekleştiğini «Pendant que» (...iken) bağlacı gösterir."
+  },
+  {
+    "id": "A2.3-MC-013",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Tu as répondu aux candidats ? — Oui, je ___ ai envoyé un courriel ce matin.",
+    "options": ["leur", "les", "lui", "en"],
+    "correctIndex": 0,
+    "explanation": "«Envoyer quelque chose à quelqu'un» yapısında çoğul kişiyi (aux candidats) karşılayan «leur» yardımcı fiil «ai»nin önüne gelir."
+  },
+  {
+    "id": "A2.3-MC-014",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Ces photos de vacances sont magnifiques ; où les ___ ?",
+    "options": ["as-tu pris", "as-tu prises", "a-t-il prises", "as-tu prise"],
+    "correctIndex": 1,
+    "explanation": "«Avoir» ile kurulan passé composé'de dolaysız nesne zamiri «les» (dişil çoğul «ces photos») fiilden önce geldiğinde ortaç uyum alır (prises)."
+  },
+  {
+    "id": "A2.3-MC-015",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Vous êtes allés à la mairie pour votre passeport ? — Oui, nous ___ sommes allés dès l'ouverture.",
+    "options": ["en", "lui", "y", "l'"],
+    "correctIndex": 2,
+    "explanation": "Bileşik zamanda «y» yer zamiri yardımcı fiil «sommes»un hemen önüne yerleşir (nous y sommes allés)."
+  },
+  {
+    "id": "A2.3-MC-016",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Il restait des croissants à la boulangerie ? — Oui, mais je n'___ ai acheté que deux.",
+    "options": ["y", "les", "leur", "en"],
+    "correctIndex": 3,
+    "explanation": "Sayıyla sınırlandırılmış «des croissants» nesnesinin yerini alan «en» zamiri yardımcı fiilin önüne gelir (je n'en ai acheté que deux)."
+  },
+  {
+    "id": "A2.3-MC-017",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Marc m'avait demandé mon avis, mais je ne ___ ai pas répondu tout de suite.",
+    "options": ["lui", "le", "l'", "leur"],
+    "correctIndex": 0,
+    "explanation": "«Répondre à quelqu'un» tekil kişi için dolaylı zamir «lui» alır ve olumsuz bileşik zamanda «ne» ile yardımcı fiil arasında yer alır."
+  },
+  {
+    "id": "A2.3-MC-018",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cette lettre de motivation, je l'ai ___ deux fois avant de la poster.",
+    "options": ["relire", "relue", "relu", "relus"],
+    "correctIndex": 1,
+    "explanation": "Dişil tekil «cette lettre» ismini karşılayan «l'» yardımcı fiilden önce geldiği için ortaç «relue» şeklinde dişil uyumu yapar."
+  },
+  {
+    "id": "A2.3-MC-019",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Avant de louer ce studio, nous devons verser un ___ de garantie au propriétaire.",
+    "options": ["loyer", "bail", "dépôt", "quartier"],
+    "correctIndex": 2,
+    "explanation": "Ev kiralarken mal sahibine verilen güvence bedeli «un dépôt de garantie» (depozito) olarak adlandırılır."
+  },
+  {
+    "id": "A2.3-MC-020",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Le pharmacien m'a demandé mon ___ pour pouvoir me donner ces antibiotiques.",
+    "options": ["carte vitale", "rendez-vous", "dossier", "ordonnance"],
+    "correctIndex": 3,
+    "explanation": "Eczaneden reçeteli ilaç alabilmek için doktorun yazdığı «ordonnance» (reçete) gereklidir."
+  },
+  {
+    "id": "A2.3-MC-021",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Pour postuler à cette offre d'emploi, veuillez joindre votre CV et une ___ de motivation.",
+    "options": ["lettre", "fiche", "note", "carte"],
+    "correctIndex": 0,
+    "explanation": "Fransızca iş başvurularında özgeçmişe eklenen niyet mektubu «une lettre de motivation»dır."
+  },
+  {
+    "id": "A2.3-MC-022",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Comme le chauffage ne fonctionne plus, le locataire a appelé le ___ pour réparer la chaudière.",
+    "options": ["facteur", "plombier", "boulanger", "serveur"],
+    "correctIndex": 1,
+    "explanation": "Kalorifer ve tesisat arızalarında çağrılan usta «le plombier» (tesisatçı)dır."
+  },
+  {
+    "id": "A2.3-MC-023",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Quand j'ai ouvert le réfrigérateur, j'ai vu que mon frère ___ le dernier yaourt.",
+    "options": ["mangeait", "a mangé", "avait mangé", "mangerait"],
+    "correctIndex": 2,
+    "explanation": "Buzdolabını açtığımda (passé composé) kardeşinin yoğurdu daha önceden yemiş bitirmiş olması plus-que-parfait (avait mangé) gerektirir."
+  },
+  {
+    "id": "A2.3-MC-024",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "La réunion a été reportée à jeudi, ___ les dossiers n'étaient pas encore prêts.",
+    "options": ["donc", "alors", "cependant", "car"],
+    "correctIndex": 3,
+    "explanation": "Cümle ortasında gerekçe ve neden açıklayan bağlaç «car» (çünkü) sözcüğüdür."
+  },
+  {
+    "id": "A2.3-MC-025",
+    "subLevel": "A2.3",
+    "type": "multiple_choice",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "À la réception d'un hôtel, votre chambre donne sur une rue très bruyante et vous souhaitez en changer poliment.",
+    "prompt": "Resepsiyon görevlisinden kibar bir şekilde oda değişikliği istemek için en uygun ifade hangisidir?",
+    "options": [
+      "Serait-il possible d'avoir une chambre plus calme, s'il vous plaît ?",
+      "Donnez-moi une autre chambre tout de suite.",
+      "J'ai changé de chambre hier parce que j'étais fatigué.",
+      "Vous ne devez pas me laisser dans cette rue."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conditionnel «Serait-il possible de...» yapısı otel veya hizmet ortamında son derece kibar bir rica biçimidir."
+  },
+  {
+    "id": "A2.3-FB-001",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Bonjour monsieur, je ___ (vouloir — kibar conditionnel présent: isterdim) réserver une table pour quatre personnes ce soir.",
+    "acceptedAnswers": ["voudrais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Kibar isteklerde «vouloir» fiilinin conditionnel présent çekimi «je voudrais» kullanılır."
+  },
+  {
+    "id": "A2.3-FB-002",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "S'il vous plaît, ___ (pouvoir — «vous» kibar rica, conditionnel présent) m'envoyer la facture par courriel ?",
+    "acceptedAnswers": ["pourriez-vous", "est-ce que vous pourriez"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Pouvoir» fiilinin «vous» öznesiyle conditionnel présent soru biçimi «pourriez-vous»tur."
+  },
+  {
+    "id": "A2.3-FB-003",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "pragmatics",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "J'___ (aimer — kibar dilek, conditionnel présent: isterdim) beaucoup visiter l'appartement demain après-midi.",
+    "acceptedAnswers": ["aimerais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "İstek veya beklentiyi yumuşak bir tonda iletmek için «j'aimerais + mastar» kullanılır."
+  },
+  {
+    "id": "A2.3-FB-004",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "À ta place, je ___ (devoir — conditionnel présent: ...malıyım / ...mem gerekir) consulter un spécialiste pour ce mal de dos.",
+    "acceptedAnswers": ["devrais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Devoir» fiilinin conditionnel présent çekimi «je devrais» öneri ve gereklilik bildirir."
+  },
+  {
+    "id": "A2.3-FB-005",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Quand la police est arrivée sur place, le voleur ___ (partir — plus-que-parfait: çoktan gitmişti) depuis longtemps.",
+    "acceptedAnswers": ["était parti"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Partir» fiilinin plus-que-parfait çekimi «être»in imparfait biçimi «était» ve ortaç «parti» ile kurulur."
+  },
+  {
+    "id": "A2.3-FB-006",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Elle a raté son entretien parce qu'elle ___ (oublier — plus-que-parfait: unutmuştu) de mettre son réveil.",
+    "acceptedAnswers": ["avait oublié"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Geçmişteki sonucun (a raté) öncesinde yaşanan neden plus-que-parfait (avait oublié) ile ifade edilir."
+  },
+  {
+    "id": "A2.3-FB-007",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Nous avons dû dîner au restaurant car nous n'___ (faire — olumsuz plus-que-parfait: yapmamıştık) pas les courses.",
+    "acceptedAnswers": ["avions fait"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Olumsuz «n' ... pas» arasında yer alan «avoir» imparfait (avions) ve ortaç «fait» plus-que-parfait oluşturur."
+  },
+  {
+    "id": "A2.3-FB-008",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Hier soir, pendant que je ___ (préparer — imparfait: hazırlıyordum) mes bagages, mon ami m'a appelé.",
+    "acceptedAnswers": ["préparais"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Kesintiye uğrayan arka plan eylemi imparfait «je préparais» ile anlatılır."
+  },
+  {
+    "id": "A2.3-FB-009",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Il pleuvait sans arrêt ; tout à coup, le vent ___ (souffler — passé composé: esmeye başladı / esti) violemment.",
+    "acceptedAnswers": ["a soufflé"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Tout à coup» (birdenbire) ile verilen ani değişiklik passé composé (a soufflé) gerektirir."
+  },
+  {
+    "id": "A2.3-FB-010",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le candidat avait une grande expérience ; ___ (bununla birlikte / ancak — tek kelimelik zıtlık bağlacı), il ne parlait pas espagnol.",
+    "acceptedAnswers": ["cependant"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Bununla birlikte / ancak» anlamındaki resmî karşıtlık bağlacı «cependant»tır."
+  },
+  {
+    "id": "A2.3-FB-011",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Le train a été supprimé, ___ (bu yüzden — 4 harfli sonuç bağlacı) nous avons dû prendre le car.",
+    "acceptedAnswers": ["donc"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Önceki olayın doğal sonucunu bağlayan kısa sonuç bağlacı «donc»tur."
+  },
+  {
+    "id": "A2.3-FB-012",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "___ (İken / Sırasında — «pendant ...» ile kurulan eş zamanlılık bağlacı) le locataire signait le contrat, l'agent préparait les clés.",
+    "acceptedAnswers": ["pendant que"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "İki paralel eylemin eş zamanlılığını göstermek için «pendant que» bağlacı kullanılır."
+  },
+  {
+    "id": "A2.3-FB-013",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu as reçu les factures d'électricité ? — Oui, je ___ (onları ödedim — payer, passé composé + «les» zamiri) ce matin.",
+    "acceptedAnswers": ["les ai payées"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dişil çoğul «les factures»u karşılayan «les» yardımcı fiil «ai»nin önüne gelir ve ortaç «payées» şeklinde uyum alır."
+  },
+  {
+    "id": "A2.3-FB-014",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ta directrice t'a demandé des explications ? — Oui, et je ___ (ona cevap verdim — répondre, passé composé + «lui» zamiri) par téléphone.",
+    "acceptedAnswers": ["lui ai répondu"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dolaylı nesne zamiri «lui» passé composé'de yardımcı fiil «ai»nin önünde yer alır ve ortaç «répondu» ile uyum yapmaz."
+  },
+  {
+    "id": "A2.3-FB-015",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Tu as acheté du pain ? — Oui, j'___ (ondan iki baget aldım — acheter, passé composé + «en» zamiri) deux baguettes.",
+    "acceptedAnswers": ["en ai acheté"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Miktar bildiren «en» zamiri yardımcı fiilin önüne gelir (j'en ai acheté) ve «en» ile ortaç cinsiyet/sayı uyumu almaz."
+  },
+  {
+    "id": "A2.3-FB-016",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Elle est déjà allée à la préfecture ? — Oui, elle ___ (oraya gitti — aller, passé composé + «y» zamiri) mardi dernier.",
+    "acceptedAnswers": ["y est allée"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "«Y» zamiri yardımcı fiil «est»in önüne geçer ve «elle» öznesiyle «allée» uyumu korunur."
+  },
+  {
+    "id": "A2.3-FB-017",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ces dossiers étaient sur ton bureau ; est-ce que tu ___ (onları yerleştirdin mi — ranger, passé composé + COD «les» zamiri) dans l'armoire ?",
+    "acceptedAnswers": ["les as rangés"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Eril çoğul «ces dossiers» yerine gelen «les» zamiri yardımcı fiilden önce yer aldığı için ortaç «rangés» -s alır."
+  },
+  {
+    "id": "A2.3-FB-018",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Ils ont dû annuler la réunion ___ (çünkü — «parce que» yerine 3 harfli tek kelimelik bağlaç) le directeur était malade.",
+    "acceptedAnswers": ["car"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "İki bağımsız cümle arasında neden açıklayan 3 harfli bağlaç «car»dır."
+  },
+  {
+    "id": "A2.3-FB-019",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "vocabulary",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Avant d'emménager, nous avons signé le ___ (kira sözleşmesi — eril tekil) à l'agence immobilière.",
+    "acceptedAnswers": ["bail", "contrat de location"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Fransızcada kira sözleşmesi «le bail» (veya «le contrat de location») olarak adlandırılır."
+  },
+  {
+    "id": "A2.3-FB-020",
+    "subLevel": "A2.3",
+    "type": "fill_blank",
+    "skill": "grammar",
+    "weight": 1,
+    "mode": "text",
+    "prompt": "Quand Claire est rentrée chez elle, ses parents ___ (se coucher — plus-que-parfait: yatmışlardı) déjà.",
+    "acceptedAnswers": ["s'étaient couchés"],
+    "caseSensitive": false,
+    "accentSensitive": true,
+    "explanation": "Dönüşlü fiilin plus-que-parfait çekimi «s'étaient» ve çoğul uyumlu ortaç «couchés» ile yapılır."
+  },
+  {
+    "id": "A2.3-WO-001",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Lütfen bu formu imzalayabilir misiniz?» anlamındaki kibar soruyu kurun.",
+    "tokens": ["formulaire,", "Pourriez-vous", "signer", "ce", "s'il", "vous", "plaît", "?"],
+    "correctOrder": ["Pourriez-vous", "signer", "ce", "formulaire,", "s'il", "vous", "plaît", "?"],
+    "explanation": "Kibar rica kalıbı «Pourriez-vous» ardından mastar fiil ve nesne gelir; cümle «s'il vous plaît» ile biter."
+  },
+  {
+    "id": "A2.3-WO-002",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Daha aydınlık bir daire kiralamak isterdim.» anlamındaki cümleyi kurun.",
+    "tokens": ["un", "J'aimerais", "appartement", "louer", "plus", "lumineux", "."],
+    "correctOrder": ["J'aimerais", "louer", "un", "appartement", "plus", "lumineux", "."],
+    "explanation": "«J'aimerais + mastar» dilek yapısının ardından sıfatıyla birlikte nesne öbeği gelir."
+  },
+  {
+    "id": "A2.3-WO-003",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«İstasyona vardığımda tren çoktan hareket etmişti.» anlamındaki cümleyi kurun.",
+    "tokens": ["à", "Quand", "la", "suis", "gare,", "je", "le", "arrivé", "train", "était", "déjà", "parti", "."],
+    "correctOrder": ["Quand", "je", "suis", "arrivé", "à", "la", "gare,", "le", "train", "était", "déjà", "parti", "."],
+    "explanation": "Varış anı passé composé ile, daha önce gerçekleşmiş trenin kalkışı ise plus-que-parfait (était déjà parti) ile kurulur."
+  },
+  {
+    "id": "A2.3-WO-004",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Anahtarlarımı evde unuttuğumu fark ettim.» anlamındaki cümleyi kurun.",
+    "tokens": ["mes", "J'ai", "remarqué", "que", "j'avais", "oublié", "clés", "à", "la", "maison", "."],
+    "correctOrder": ["J'ai", "remarqué", "que", "j'avais", "oublié", "mes", "clés", "à", "la", "maison", "."],
+    "explanation": "Fark etme anı passé composé (J'ai remarqué), unutma eylemi ise ondan önce gerçekleştiği için plus-que-parfait (j'avais oublié) alır."
+  },
+  {
+    "id": "A2.3-WO-005",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Onlara yeni çalışma saatlerini bildirdim.» anlamındaki cümleyi kurun.",
+    "tokens": ["les", "Je", "ai", "leur", "annoncé", "nouveaux", "horaires", "."],
+    "correctOrder": ["Je", "leur", "ai", "annoncé", "les", "nouveaux", "horaires", "."],
+    "explanation": "Bileşik zamanda dolaylı zamir «leur» yardımcı fiil «ai»nin önüne yerleşir."
+  },
+  {
+    "id": "A2.3-WO-006",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bu haberi ona henüz söylemedim.» anlamındaki olumsuz cümleyi kurun.",
+    "tokens": ["encore", "Je", "ne", "pas", "lui", "ai", "dit", "cette", "nouvelle", "."],
+    "correctOrder": ["Je", "ne", "lui", "ai", "pas", "encore", "dit", "cette", "nouvelle", "."],
+    "explanation": "Olumsuz bileşik zamanda «ne» + zamir «lui» + yardımcı fiil «ai» + «pas encore» + ortaç «dit» sıralanır."
+  },
+  {
+    "id": "A2.3-WO-007",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Ben raporları kontrol ederken meslektaşım müşteriyi aradı.» anlamındaki cümleyi kurun.",
+    "tokens": ["vérifiais", "Pendant", "les", "je", "que", "rapports,", "ma", "collègue", "a", "appelé", "le", "client", "."],
+    "correctOrder": ["Pendant", "que", "je", "vérifiais", "les", "rapports,", "ma", "collègue", "a", "appelé", "le", "client", "."],
+    "explanation": "«Pendant que» yan cümlesi süren eylemi (vérifiais), temel cümle ise yapılan işlemi (a appelé) anlatır."
+  },
+  {
+    "id": "A2.3-WO-008",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Hava soğuktu, ancak bütün sokaklar kalabalıktı.» anlamındaki cümleyi kurun.",
+    "tokens": ["froid,", "Il", "faisait", "cependant", "toutes", "les", "rues", "étaient", "animées", "."],
+    "correctOrder": ["Il", "faisait", "froid,", "cependant", "toutes", "les", "rues", "étaient", "animées", "."],
+    "explanation": "«Cependant» iki bağımsız betimleyici cümleyi karşıtlık ilişkisiyle birbirine bağlar."
+  },
+  {
+    "id": "A2.3-WO-009",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Pasaportumu yenilemek için konsolosluğa gitmek istiyorum.» anlamında «Je voudrais» ile cümle kurun.",
+    "tokens": ["aller", "Je", "voudrais", "au", "consulat", "pour", "renouveler", "mon", "passeport", "."],
+    "correctOrder": ["Je", "voudrais", "aller", "au", "consulat", "pour", "renouveler", "mon", "passeport", "."],
+    "explanation": "«Je voudrais aller» kibar istek yapısının ardından yer tamlayıcısı ve amaç bildiren «pour + mastar» gelir."
+  },
+  {
+    "id": "A2.3-WO-010",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«O, bu konudan hiç kimseye hiç bahsetmedi.» anlamında «en» zamiriyle olumsuz cümle kurun.",
+    "tokens": ["n'en", "Il", "jamais", "a", "parlé", "à", "personne", "."],
+    "correctOrder": ["Il", "n'en", "a", "jamais", "parlé", "à", "personne", "."],
+    "explanation": "«En» zamiri yardımcı fiil «a»nın önünde, «jamais» ise yardımcı fiil ile ortaç arasında yer alır."
+  },
+  {
+    "id": "A2.3-WO-011",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Randevuyu iptal ettik çünkü doktor hastalandı.» anlamında «car» ile cümle kurun.",
+    "tokens": ["annulé", "Nous", "avons", "le", "rendez-vous", "car", "le", "médecin", "est", "tombé", "malade", "."],
+    "correctOrder": ["Nous", "avons", "annulé", "le", "rendez-vous", "car", "le", "médecin", "est", "tombé", "malade", "."],
+    "explanation": "«Car» bağlacı ana cümlenin ardından gerekçeyi sunar."
+  },
+  {
+    "id": "A2.3-WO-012",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bize kahvaltının dahil olup olmadığını söyleyebilir misiniz?» anlamındaki soruyu kurun.",
+    "tokens": ["nous", "Pourriez-vous", "dire", "si", "le", "petit-déjeuner", "est", "inclus", "?"],
+    "correctOrder": ["Pourriez-vous", "nous", "dire", "si", "le", "petit-déjeuner", "est", "inclus", "?"],
+    "explanation": "«Pourriez-vous nous dire si...» kalıbı kibar bilgi sorma sorularında standarttır."
+  },
+  {
+    "id": "A2.3-WO-013",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Bu mektupları bu sabah postaladım.» anlamında «les» zamiriyle cümle kurun.",
+    "tokens": ["ai", "Je", "les", "postées", "ce", "matin", "."],
+    "correctOrder": ["Je", "les", "ai", "postées", "ce", "matin", "."],
+    "explanation": "Çoğul dişil nesne zamiri «les» yardımcı fiil «ai»nin önüne gelince ortaç «postées» şeklinde uyum sağlar."
+  },
+  {
+    "id": "A2.3-WO-014",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«İstasyon kapalıydı, bu yüzden taksi tuttuk.» anlamında «alors» ile cümle kurun.",
+    "tokens": ["fermée,", "La", "station", "était", "alors", "nous", "avons", "pris", "un", "taxi", "."],
+    "correctOrder": ["La", "station", "était", "fermée,", "alors", "nous", "avons", "pris", "un", "taxi", "."],
+    "explanation": "Geçmişteki durum imparfait (était fermée), buna bağlı alınan aksiyon «alors» ardından passé composé (avons pris) ile verilir."
+  },
+  {
+    "id": "A2.3-WO-015",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Geçen yıl oraya iki kez gittik.» anlamında «y» zamiriyle cümle kurun.",
+    "tokens": ["sommes", "Nous", "y", "allés", "deux", "fois", "l'année", "dernière", "."],
+    "correctOrder": ["Nous", "y", "sommes", "allés", "deux", "fois", "l'année", "dernière", "."],
+    "explanation": "«Y» yer zamiri yardımcı fiil «sommes»un hemen önüne gelir (Nous y sommes allés)."
+  },
+  {
+    "id": "A2.3-WO-016",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Oturduğum bina küçük ama çok sessiz.» anlamındaki cümleyi kurun.",
+    "tokens": ["est", "L'immeuble", "où", "j'habite", "petit", "mais", "très", "calme", "."],
+    "correctOrder": ["L'immeuble", "où", "j'habite", "est", "petit", "mais", "très", "calme", "."],
+    "explanation": "«L'immeuble où j'habite» öznesinin ardından «est petit mais très calme» yüklemi gelir."
+  },
+  {
+    "id": "A2.3-WO-017",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Çalışmaya başlamadan önce bir kahve içmiştik.» anlamındaki cümleyi kurun.",
+    "tokens": ["bu", "Nous", "avions", "un", "café", "avant", "de", "commencer", "à", "travailler", "."],
+    "correctOrder": ["Nous", "avions", "bu", "un", "café", "avant", "de", "commencer", "à", "travailler", "."],
+    "explanation": "Plus-que-parfait (avions bu) ardından zaman bildiren «avant de + mastar» yapısı gelir."
+  },
+  {
+    "id": "A2.3-WO-018",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Hemen bir ambulans çağırmamız gerekirdi.» anlamında «Il faudrait» ile cümle kurun.",
+    "tokens": ["une", "Il", "faudrait", "appeler", "ambulance", "tout", "de", "suite", "."],
+    "correctOrder": ["Il", "faudrait", "appeler", "une", "ambulance", "tout", "de", "suite", "."],
+    "explanation": "Conditionnel «Il faudrait + mastar» yumuşak ama net bir gereklilik önerisi sunar."
+  },
+  {
+    "id": "A2.3-WO-019",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Çocuklar bahçede oynarken aniden yağmur başladı.» anlamındaki cümleyi kurun.",
+    "tokens": ["jouaient", "Les", "enfants", "dans", "le", "jardin", "quand", "la", "pluie", "a", "commencé", "."],
+    "correctOrder": ["Les", "enfants", "jouaient", "dans", "le", "jardin", "quand", "la", "pluie", "a", "commencé", "."],
+    "explanation": "Süren oyun eylemi imparfait (jouaient), aniden başlayan yağmur ise passé composé (a commencé) ile ifade edilir."
+  },
+  {
+    "id": "A2.3-WO-020",
+    "subLevel": "A2.3",
+    "type": "word_order",
+    "skill": "syntax",
+    "weight": 1,
+    "prompt": "«Biraz daha yavaş konuşabilir misin?» anlamındaki kibar soruyu kurun.",
+    "tokens": ["un", "Tu", "pourrais", "parler", "peu", "plus", "lentement", "?"],
+    "correctOrder": ["Tu", "pourrais", "parler", "un", "peu", "plus", "lentement", "?"],
+    "explanation": "Günlük konuşmada «Tu pourrais + mastar... ?» nazik bir rica sorusudur."
+  },
+  {
+    "id": "A2.3-MT-001",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Bağlaçları cümlede kurdukları anlam ilişkisiyle eşleştirin.",
+    "pairs": [
+      { "left": "car / parce que", "right": "neden (sebep) belirtme" },
+      { "left": "donc / alors", "right": "sonuç belirtme" },
+      { "left": "cependant / mais", "right": "karşıtlık / zıtlık belirtme" },
+      { "left": "pendant que", "right": "eş zamanlılık belirtme" }
+    ],
+    "explanation": "Bağlaçlar cümleler arasında sebep, sonuç, karşıtlık ve eş zamanlılık ilişkisi kurar."
+  },
+  {
+    "id": "A2.3-MT-002",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Kibar conditionnel ifadelerini kullanım amaçlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "Je voudrais un renseignement.", "right": "Bilgi veya hizmet talebi" },
+      { "left": "Pourriez-vous répéter, s'il vous plaît ?", "right": "Kibar rica" },
+      { "left": "J'aimerais visiter l'Alsace.", "right": "Kişisel dilek / arzu" },
+      { "left": "Tu devrais prendre ce train.", "right": "Yumuşak tavsiye" }
+    ],
+    "explanation": "Conditionnel présent istek, kibar rica, kişisel arzu ve tavsiye ifadelerini yumuşatır."
+  },
+  {
+    "id": "A2.3-MT-003",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Passé composé soruları zamirli doğru yanıtlarla eşleştirin.",
+    "pairs": [
+      { "left": "Tu as vu cette exposition ?", "right": "Oui, je l'ai vue dimanche." },
+      { "left": "Vous avez répondu aux clients ?", "right": "Oui, nous leur avons répondu." },
+      { "left": "Il est allé à la poste ?", "right": "Oui, il y est allé ce matin." },
+      { "left": "Elle a acheté des croissants ?", "right": "Oui, elle en a acheté quatre." }
+    ],
+    "explanation": "Bileşik zamanlarda zamirler yardımcı fiilin önüne gelir; yalnızca COD zamirinde ortaç uyumu görülür."
+  },
+  {
+    "id": "A2.3-MT-004",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Anlatı cümlelerinin başlangıçlarını zaman mantığına uygun şekilde tamamlayın.",
+    "pairs": [
+      { "left": "Quand je suis sorti de l'immeuble,", "right": "il pleuvait déjà très fort." },
+      { "left": "Elle n'avait plus faim", "right": "parce qu'elle avait déjà dîné." },
+      { "left": "Je marchais dans la rue", "right": "quand j'ai croisé mon ancien professeur." },
+      { "left": "Nous avons raté le vol", "right": "donc nous avons réservé un billet pour demain." }
+    ],
+    "explanation": "Anlatıda arka plan imparfait, önceden biten eylem plus-que-parfait, ani olay ve sonuç passé composé ile verilir."
+  },
+  {
+    "id": "A2.3-MT-005",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Konut ve kiralama terimlerini tanımlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "le locataire", "right": "evi kiralayan kişi (kiracı)" },
+      { "left": "le propriétaire", "right": "mülkün sahibi" },
+      { "left": "les charges comprises", "right": "aidat ve ortak giderler dahil" },
+      { "left": "l'état des lieux", "right": "daire tesliminde yapılan hasar/durum tespiti" }
+    ],
+    "explanation": "Ev kiralama sürecinde kiracı, ev sahibi, giderler dahil ve durum tespiti tutanağı temel terimlerdir."
+  },
+  {
+    "id": "A2.3-MT-006",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "İş ve kariyer kavramlarını açıklamalarıyla eşleştirin.",
+    "pairs": [
+      { "left": "un stage", "right": "kısa süreli mesleki deneyim / staj" },
+      { "left": "un salaire", "right": "aylık ödenen maaş" },
+      { "left": "un congé maladie", "right": "hastalık nedeniyle alınan izin" },
+      { "left": "un entretien d'embauche", "right": "işe alım mülakatı" }
+    ],
+    "explanation": "İş yaşamı diyaloglarında staj, maaş, hastalık izni ve iş görüşmesi en sık geçen kavramlardır."
+  },
+  {
+    "id": "A2.3-MT-007",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Sağlık ve hastane terimlerini Türkçe karşılıklarıyla eşleştirin.",
+    "pairs": [
+      { "left": "une ordonnance", "right": "doktor reçetesi" },
+      { "left": "les urgences", "right": "hastane acil servisi" },
+      { "left": "une prise de sang", "right": "kan tahlili" },
+      { "left": "une allergie", "right": "alerji" }
+    ],
+    "explanation": "Sağlık kurumlarında reçete, acil servis, kan tahlili ve alerji temel sözcüklerdir."
+  },
+  {
+    "id": "A2.3-MT-008",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Resepsiyon ve seyahat sorunlarını en uygun kibar taleplerle eşleştirin.",
+    "pairs": [
+      { "left": "La climatisation ne marche pas.", "right": "Pourriez-vous envoyer un technicien ?" },
+      { "left": "J'ai perdu la clé de ma chambre.", "right": "Serait-il possible d'avoir un double ?" },
+      { "left": "Mon train est annulé.", "right": "Je voudrais échanger mon billet, s'il vous plaît." },
+      { "left": "Je pars très tôt demain.", "right": "Pourrais-je régler la note ce soir ?" }
+    ],
+    "explanation": "Seyahat aksaklıklarında sorunu belirtip conditionnel présent ile çözüm talep etmek A2.3 pragmatiğinin özüdür."
+  },
+  {
+    "id": "A2.3-MT-009",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Geçmişteki olay sıralamalarını doğru fiil çekimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Avant de partir en voyage,", "right": "nous avions vérifié tous les passeports." },
+      { "left": "Au moment où je suis entré,", "right": "tout le monde applaudissait." },
+      { "left": "Dès que le réveil a sonné,", "right": "il s'est levé tout de suite." },
+      { "left": "Quand il habitait à Lille,", "right": "il prenait le tramway chaque matin." }
+    ],
+    "explanation": "Öncelik plus-que-parfait, anlık süreklilik ve geçmiş alışkanlık imparfait, tamamlanmış olay passé composé gerektirir."
+  },
+  {
+    "id": "A2.3-MT-010",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "İş yeri ve e-posta kalıplarını işlevleriyle eşleştirin.",
+    "pairs": [
+      { "left": "Veuillez trouver ci-joint mon CV.", "right": "Ek dosya gönderme" },
+      { "left": "Je vous remercie par avance de votre réponse.", "right": "Önceden teşekkür etme" },
+      { "left": "Je reste à votre disposition pour tout renseignement.", "right": "Ek bilgi için hazır olduğunu belirtme" },
+      { "left": "Cordialement,", "right": "Resmi kapanış selamı" }
+    ],
+    "explanation": "Fransızca profesyonel e-postalarda ek bildirme, teşekkür, iletişim açıklığı ve kapanış ifadeleri kalıplaşmıştır."
+  },
+  {
+    "id": "A2.3-MT-011",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Eylem ve zamir eşleşmelerini bileşik zaman (passé composé) biçimleriyle eşleştirin.",
+    "pairs": [
+      { "left": "écrire une lettre à Paul", "right": "je lui ai écrit" },
+      { "left": "prendre ces photos", "right": "je les ai prises" },
+      { "left": "aller à la pharmacie", "right": "j'y suis allé" },
+      { "left": "boire du thé", "right": "j'en ai bu" }
+    ],
+    "explanation": "Bileşik zamanlarda lui/les/y/en zamirleri yardımcı fiilin önüne yerleşir; yalnızca «les» ile ortaç uyumu yapılır."
+  },
+  {
+    "id": "A2.3-MT-012",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Seyahat aksaklıklarını anlamlarıyla eşleştirin.",
+    "pairs": [
+      { "left": "une grève des transports", "right": "toplu taşıma grevi" },
+      { "left": "une correspondance manquée", "right": "kaçırılan aktarma" },
+      { "left": "un bagage égaré", "right": "kayıp / yanlış yere gitmiş bagaj" },
+      { "left": "un remboursement", "right": "ücret iadesi" }
+    ],
+    "explanation": "Yolculuk sırasında karşılaşılan grev, aktarma kaçırma, kayıp bavul ve iade terimleri pratik iletişimde önemlidir."
+  },
+  {
+    "id": "A2.3-MT-013",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümle çiftlerini doğru bağlaç seçimiyle eşleştirin.",
+    "pairs": [
+      { "left": "Il a beaucoup neigé,", "right": "donc les écoles sont fermées." },
+      { "left": "Je suis resté au bureau", "right": "pendant que mes collègues déjeunaient." },
+      { "left": "Le studio est cher ;", "right": "cependant, il est très bien situé." },
+      { "left": "Nous avons pris un parapluie", "right": "parce que le ciel était très gris." }
+    ],
+    "explanation": "Her bağlaç yalnızca mantıksal ilişkisine (sonuç, eş zamanlılık, karşıtlık, neden) uyan cümle çiftini bağlar."
+  },
+  {
+    "id": "A2.3-MT-014",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "pragmatics",
+    "weight": 1,
+    "prompt": "Ev kiralama görüşmesindeki soruları uygun yanıtlarla eşleştirin.",
+    "pairs": [
+      { "left": "L'appartement est-il meublé ?", "right": "Oui, il y a déjà un lit, un bureau et un canapé." },
+      { "left": "Le chauffage est-il individuel ?", "right": "Non, il est collectif et compris dans les charges." },
+      { "left": "Quand est-ce que le logement sera libre ?", "right": "À partir du premier octobre." },
+      { "left": "À combien s'élève le dépôt de garantie ?", "right": "Il correspond à un mois de loyer hors charges." }
+    ],
+    "explanation": "Kiralık ev görüşmelerinde eşyalı olup olmadığı, ısınma türü, müsaitlik tarihi ve depozito tutarı temel sorulardır."
+  },
+  {
+    "id": "A2.3-MT-015",
+    "subLevel": "A2.3",
+    "type": "matching",
+    "skill": "vocabulary",
+    "weight": 1,
+    "prompt": "Günlük sorun fiillerini uygun isimlerle eşleştirin.",
+    "pairs": [
+      { "left": "renouveler", "right": "son titre de séjour" },
+      { "left": "annuler", "right": "une réservation d'hôtel" },
+      { "left": "consulter", "right": "un médecin généraliste" },
+      { "left": "déposer", "right": "une candidature" }
+    ],
+    "explanation": "«Renouveler» (yenilemek), «annuler» (iptal etmek), «consulter» (muayene olmak) ve «déposer» (başvuru sunmak) önemli A2.3 fiilleridir."
+  },
+  {
+    "id": "A2.3-ES-001",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Quand je suis",
+      "arrivé à la fête,",
+      "Sophie a déjà",
+      "rentrée chez elle."
+    ],
+    "errorIndex": 2,
+    "correction": "Sophie était déjà",
+    "explanation": "«Rentrer» fiili «être» ile çekilir ve önceki olay olduğu için plus-que-parfait (était déjà rentrée) gerektirir."
+  },
+  {
+    "id": "A2.3-ES-002",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Ces belles chemises,",
+      "je les ai acheté",
+      "pendant mon séjour",
+      "dans la ville de Lyon."
+    ],
+    "errorIndex": 1,
+    "correction": "je les ai achetées",
+    "explanation": "«Avoir» ile çekilen fiilde dişil çoğul «les» (ces belles chemises) önde olduğu için ortaç «achetées» uyumu alır."
+  },
+  {
+    "id": "A2.3-ES-003",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Vous pourriez de",
+      "m'indiquer",
+      "le chemin de la gare,",
+      "s'il vous plaît ?"
+    ],
+    "errorIndex": 0,
+    "correction": "Pourriez-vous",
+    "explanation": "«Pouvoir» fiili mastarı «de» edatı olmadan doğrudan bağlar ve soruda kibar «Pourriez-vous» biçimi tercih edilir."
+  },
+  {
+    "id": "A2.3-ES-004",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Pourquoi es-tu",
+      "en retard ?",
+      "— Car j'ai raté",
+      "le métro."
+    ],
+    "errorIndex": 2,
+    "correction": "— Parce que j'ai raté",
+    "explanation": "«Pourquoi ?» sorusuna doğrudan yanıt verirken «Car» değil «Parce que» kullanılır."
+  },
+  {
+    "id": "A2.3-ES-005",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Nous",
+      "avons leur envoyé",
+      "tous les documents",
+      "ce matin."
+    ],
+    "errorIndex": 1,
+    "correction": "leur avons envoyé",
+    "explanation": "Bileşik zamanlarda «leur» zamiri yardımcı fiil «avons»un arkasında değil önünde yer alır (Nous leur avons envoyé)."
+  },
+  {
+    "id": "A2.3-ES-006",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Pendant que",
+      "j'ai dormi,",
+      "quelqu'un a frappé",
+      "à la porte."
+    ],
+    "errorIndex": 1,
+    "correction": "je dormais,",
+    "explanation": "Başka bir olayın araya girdiği süren eylem «Pendant que» ile birlikte imparfait (je dormais) olmalıdır."
+  },
+  {
+    "id": "A2.3-ES-007",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "J'aimerais d'habiter",
+      "dans un quartier",
+      "calme et proche",
+      "du grand parc."
+    ],
+    "errorIndex": 0,
+    "correction": "J'aimerais habiter",
+    "explanation": "«Aimer» (j'aimerais) fiili arkasından gelen mastar fiili edatsız doğrudan alır (J'aimerais habiter)."
+  },
+  {
+    "id": "A2.3-ES-008",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Il avait",
+      "beaucoup travaillé",
+      "toute la journée,",
+      "cependant il était épuisé."
+    ],
+    "errorIndex": 3,
+    "correction": "donc il était épuisé.",
+    "explanation": "Çok çalışmanın sonucu olan yorgunluk karşıtlık bağlacı «cependant» ile değil sonuç bağlacı «donc» ile bağlanmalıdır."
+  },
+  {
+    "id": "A2.3-ES-009",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Elle est",
+      "allée à la banque",
+      "et elle a y",
+      "déposé un chèque."
+    ],
+    "errorIndex": 2,
+    "correction": "et elle y a",
+    "explanation": "Bileşik zamanlarda «y» zamiri yardımcı fiil «a»nın önüne geçer (elle y a déposé)."
+  },
+  {
+    "id": "A2.3-ES-010",
+    "subLevel": "A2.3",
+    "type": "error_spot",
+    "skill": "grammar",
+    "weight": 1,
+    "prompt": "Cümlede dilbilgisi hatası içeren bölümü seçin.",
+    "segments": [
+      "Quand nous sommes",
+      "arrivés au cinéma,",
+      "le film",
+      "avait déjà commencé pas."
+    ],
+    "errorIndex": 3,
+    "correction": "n'avait pas encore commencé.",
+    "explanation": "Plus-que-parfait'de olumsuzluk yalnızca yardımcı fiil «avait»i sarar (n'avait pas encore commencé)."
+  },
+  {
+    "id": "A2.3-DR-001",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "À l'agence immobilière :\nA : « Bonjour, je cherche un deux-pièces près du métro, avec un balcon si possible. »",
+    "prompt": "Emlak danışmanının (B) kibar ve uygun yanıtı hangisidir?",
+    "options": [
+      "Bien sûr, quel serait votre budget mensuel maximum ?",
+      "Vous avez déjà signé le bail la semaine dernière.",
+      "N'y allez pas, les charges sont trop petites.",
+      "Il pleuvait quand j'ai visité la rue."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conditionnel «quel serait votre budget» ifadesiyle müşterinin aylık bütçesini nazikçe sormak en doğal profesyonel yanıttır."
+  },
+  {
+    "id": "A2.3-DR-002",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Bonjour madame Legrand, suite à votre appel, nous confirmons votre rendez-vous avec le docteur Moreau jeudi à 15 h 30. Cependant, veuillez apporter votre carte vitale et les résultats de votre prise de sang. »",
+    "prompt": "Bu mesaja göre Madame Legrand'dan ne istenmektedir?",
+    "options": [
+      "Randevusunu cuma gününe ertelemesi.",
+      "Sağlık kartını ve kan tahlili sonuçlarını yanında getirmesi.",
+      "Doktoru yeniden telefonla araması.",
+      "Kan tahlilini muayeneden sonra yaptırması."
+    ],
+    "correctIndex": 1,
+    "explanation": "Mesajda randevunun onaylandığı ancak sağlık kartı (carte vitale) ile kan tahlili sonuçlarının (prise de sang) getirilmesi gerektiği yazmaktadır."
+  },
+  {
+    "id": "A2.3-DR-003",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Au téléphone avec la réception de l'hôtel :\nA : « Allô, bonsoir. Notre train a du retard et nous arriverons seulement vers minuit. »",
+    "prompt": "Otel görevlisinin (B) en güven verici yanıtı hangisidir?",
+    "options": [
+      "Votre train est parti hier soir.",
+      "Nous avons déjà mangé votre dîner.",
+      "Pas de souci, je note votre arrivée tardive et je garde votre chambre.",
+      "Vous ne pourriez jamais entrer dans l'hôtel."
+    ],
+    "correctIndex": 2,
+    "explanation": "Geç varış bildiren misafire geç gelişin not edildiğini ve odanın tutulacağını söylemek en doğal otel yanıtıdır."
+  },
+  {
+    "id": "A2.3-DR-004",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Hier, lorsque Nora est revenue de son voyage à Bruxelles, elle s'est aperçue que son voisin avait arrosé ses plantes et relevé son courrier pendant son absence. Elle lui a donc offert une boîte de chocolats belges. »",
+    "prompt": "Nora komşusuna neden çikolata hediye etmiştir?",
+    "options": [
+      "Komşusu onu Brüksel'den havaalanına bıraktığı için.",
+      "Komşusu seyahate birlikte çıkmayı önerdiği için.",
+      "Evdeki tesisat arızasını kendisi tamir ettiği için.",
+      "Yokluğunda çiçeklerini sulayıp postalarını topladığı için."
+    ],
+    "correctIndex": 3,
+    "explanation": "«Avait arrosé ses plantes et relevé son courrier» ifadesi komşunun Nora yokken çiçekleri sulayıp postaları aldığını belirtir."
+  },
+  {
+    "id": "A2.3-DR-005",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Au bureau :\nA : « Tu as déjà transmis le rapport financier à la directrice ? »",
+    "prompt": "B kişisinin «Evet, ona bu sabah gönderdim.» anlamındaki doğru yanıtı hangisidir?",
+    "options": [
+      "Oui, je le lui ai envoyé dès neuf heures ce matin.",
+      "Oui, je l'ai envoyé lui ce matin.",
+      "Non, j'y suis allé sans rapport.",
+      "Oui, je lui envoie demain matin."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Je le lui ai envoyé» cümlesi hem «le rapport» nesnesini hem «à la directrice» dolaylı tümlecini yardımcı fiilin önünde doğru sıralar."
+  },
+  {
+    "id": "A2.3-DR-006",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Offre d'emploi : Nous recherchons un assistant administratif à temps partiel. Une bonne maîtrise de l'informatique est indispensable ; cependant, une expérience préalable n'est pas exigée car une formation sera assurée. »",
+    "prompt": "İş ilanına göre aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Adayların en az beş yıl iş deneyimine sahip olması şarttır.",
+      "Önceden iş deneyimi zorunlu değildir çünkü eğitim verilecektir.",
+      "Pozisyon tam zamanlıdır ve bilgisayar bilgisi gerekmez.",
+      "Başvuranlara hiçbir eğitim sağlanmayacaktır."
+    ],
+    "correctIndex": 1,
+    "explanation": "İlanda önceden deneyimin şart koşulmadığı ve eğitim verileceği («une formation sera assurée») açıkça belirtilmektedir."
+  },
+  {
+    "id": "A2.3-DR-007",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "Chez le médecin :\nA : « J'ai très mal au dos depuis que j'ai porté ces cartons lundi. Que me conseillez-vous ? »",
+    "prompt": "Doktorun (B) kibar tavsiye ve yönlendirme içeren yanıtı hangisidir?",
+    "options": [
+      "Vous avez porté les cartons pendant que vous dormiez.",
+      "J'aimerais que vous achetiez une nouvelle voiture.",
+      "Il faudrait éviter de porter des charges lourdes et faire quelques séances de kinésithérapie.",
+      "Votre appartement n'était pas encore meublé."
+    ],
+    "correctIndex": 2,
+    "explanation": "Doktor «Il faudrait éviter...» kalıbıyla ağır kaldırmaktan kaçınmayı ve fizik tedavi seanslarını önermektedir."
+  },
+  {
+    "id": "A2.3-DR-008",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Message de la SNCF : En raison d'une panne électrique, le train de 14 h 10 pour Nantes a été annulé. Vous pouvez donc utiliser votre billet sur le train suivant de 15 h 20 sans frais supplémentaires, ou demander un remboursement au guichet. »",
+    "prompt": "Duyuruya göre 14.10 Nantes treni yolcuları için hangisi geçerlidir?",
+    "options": [
+      "15.20 trenine binmek için ek ücret ödemek zorundadırlar.",
+      "Yalnızca sonraki gün başka bir şehre gidebilirler.",
+      "Bilet iadesi hiçbir koşulda yapılmamaktadır.",
+      "Biletlerini ek ücret ödemeden 15.20 treninde kullanabilir veya iade isteyebilirler."
+    ],
+    "correctIndex": 3,
+    "explanation": "Metinde yolcuların ek ücret ödemeden (sans frais supplémentaires) 15.20 trenini kullanabileceği ya da gişeden iade alabileceği yazmaktadır."
+  },
+  {
+    "id": "A2.3-DR-009",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "pragmatics",
+    "weight": 1,
+    "context": "A : « Tu viens à la réunion de présentation ? »\nB : « J'aimerais beaucoup, malheureusement j'ai déjà un rendez-vous chez le dentiste à la même heure. »",
+    "prompt": "B kişisinin yanıtından ne anlaşılır?",
+    "options": [
+      "Katılmak istemektedir ancak aynı saatte dişçi randevusu olduğu için gelemeyecektir.",
+      "Sunum toplantısına kesinlikle katılacaktır.",
+      "Dişçi randevusunu toplantı için iptal etmiştir.",
+      "Toplantıya dün zaten katılmıştır."
+    ],
+    "correctIndex": 0,
+    "explanation": "«J'aimerais beaucoup, malheureusement...» kalıbıyla isteğini belirtip çakışan randevu nedeniyle kibar bir reddetme yapmaktadır."
+  },
+  {
+    "id": "A2.3-DR-010",
+    "subLevel": "A2.3",
+    "type": "dialogue_reading",
+    "skill": "reading",
+    "weight": 1,
+    "context": "« Ce matin, j'avais mis mon réveil à sept heures parce que je devais passer un examen important. Pendant que je prenais mon petit-déjeuner, j'ai reçu un message : l'examen était reporté à lundi prochain à cause de la neige. »",
+    "prompt": "Anlatıcı kahvaltı yaparken ne öğrenmiştir?",
+    "options": [
+      "Sınavın aynı gün saat onda başlayacağını.",
+      "Kar nedeniyle sınavın gelecek pazartesiye ertelendiğini.",
+      "Alarmını kurmayı unuttuğu için sınavı kaçırdığını.",
+      "Sınavın tamamen iptal edilip yapılmayacağını."
+    ],
+    "correctIndex": 1,
+    "explanation": "Metinde «l'examen était reporté à lundi prochain à cause de la neige» denilerek sınavın kar yüzünden gelecek pazartesiye ertelendiği bildirilmektedir."
+  }
+]
